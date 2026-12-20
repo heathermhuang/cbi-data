@@ -11,11 +11,11 @@
     "basis": "Original compilation; linked publications retain their own rights"
   },
   "retrieval": {
-    "retrievedAt": "2026-11-14T11:40:00Z",
-    "lastAttempt": "2026-11-14T11:40:00Z",
-    "method": "browser_exported_auto_transcript",
-    "health": "not_monitored",
-    "hash": "06884f5417228cd4a7cf0816ef3bc4088d7bae0b85026077bfb226e5c52b9f94"
+    "retrievedAt": null,
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "direct_request_unavailable",
+    "health": "unavailable",
+    "hash": null
   },
   "manualReview": {
     "intervalDays": 7,

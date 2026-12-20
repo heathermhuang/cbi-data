@@ -12,8 +12,8 @@
   },
   "retrieval": {
     "retrievedAt": null,
-    "lastAttempt": "2026-10-25T08:26:36.066Z",
-    "method": "not_extracted",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "direct_request_unavailable",
     "health": "unavailable",
     "hash": null
   },
@@ -22,7 +22,7 @@
     "rationale": "Evidence interpretation requires editorial review; a successful fetch is not verification."
   },
   "reviewObservation": {
-    "date": "2026-10-24",
-    "method": "Dated claim review"
+    "date": "2026-12-20",
+    "method": "Reviewed indexed official material. Direct fetch unavailable. No access guarantee."
   }
 }

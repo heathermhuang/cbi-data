@@ -11,18 +11,18 @@
     "basis": "Original compilation; no upstream republication licence asserted"
   },
   "retrieval": {
-    "retrievedAt": "2026-10-25T08:26:36.066Z",
-    "lastAttempt": "2026-10-25T08:26:36.066Z",
-    "method": "retrieval_hash_only",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "public_page_read",
     "health": "available",
-    "hash": "d8a92ab8b38eb6673e38dd41b6b672be50cbc5b0c7554d00fce9b8334747574e"
+    "hash": "b6e55db9f6ed446c5232319719bc46c7341ad9fd643b19f8460f63b454a37d4d"
   },
   "manualReview": {
     "intervalDays": 14,
     "rationale": "Review exact claim and source applicability; retrieval success alone cannot refresh claims."
   },
   "reviewObservation": {
-    "date": "2026-10-13",
-    "method": "Rechecked relevant published claims; source-specific limits and conflicting terms remain explicit."
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   }
 }

@@ -11,18 +11,18 @@
     "basis": "CBI original compilation; upstream rights retained"
   },
   "retrieval": {
-    "retrievedAt": "2026-10-25T08:37:07.920Z",
-    "lastAttempt": "2026-10-25T08:37:07.920Z",
-    "method": "retrieval_hash_only",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "public_page_read",
     "health": "available",
-    "hash": "fa9a1872ede8ecad73fe0e26ca2b488b13ef6cbd52325abb5d5bda3d353e5edd"
+    "hash": "0a7b6705195e98391f3428fc144b314cbf910e3bc975c903335c4268181f640a"
   },
   "manualReview": {
     "intervalDays": 14,
     "rationale": "Evidence interpretation requires editorial review; a successful fetch is not verification."
   },
   "reviewObservation": {
-    "date": "2026-10-23",
-    "method": "Original dated account read. A reporting commitment is kept separate from an issued report, audited accounts or verified delivery performance."
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   }
 }

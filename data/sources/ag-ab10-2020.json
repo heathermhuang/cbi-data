@@ -11,13 +11,13 @@
     "basis": "Original CBI compilation; upstream rights retained"
   },
   "reviewObservation": {
-    "date": "2026-10-25",
-    "method": "Independent primary-source CBI review; legal document locators and limitations recorded"
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   },
   "retrieval": {
-    "retrievedAt": "2026-10-25T09:14:10.344Z",
-    "lastAttempt": "2026-10-25T09:14:10.344Z",
-    "method": "manual_pdf_review_required",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "official_pdf_read",
     "health": "available",
     "hash": "e4a9290694fd78a8ccfae6cb42729016aade4505a664001f5c2d2a037de82ecc"
   },

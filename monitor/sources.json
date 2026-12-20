@@ -7,6 +7,7 @@
         "follow-ag-eu-request"
       ],
       "claimIds": [
+        "cbi-atg-editorial-transition",
         "cbi-atg-editorial-update"
       ],
       "mode": "retrieval_monitor_with_manual_review",
@@ -18,24 +19,23 @@
         "ag"
       ],
       "claimIds": [
-        "cbi-atg-capitalType",
-        "cbi-atg-hold",
-        "cbi-atg-presence",
-        "cbi-atg-family",
-        "cbi-atg-caveat",
         "cbi-atg-alert",
-        "cbi-atg-processing",
-        "cbi-atg-presenceShort",
-        "cbi-atg-feeNote",
-        "cbi-atg-keyNote",
-        "cbi-atg-familyScenario",
-        "cbi-atg-passportDelivery",
-        "cbi-atg-routeType",
+        "cbi-atg-capitalType",
+        "cbi-atg-caveat",
+        "cbi-atg-family",
         "cbi-atg-family-amount",
-        "cbi-atg-routes",
-        "cbi-atg-legal-outcome",
+        "cbi-atg-familyScenario",
+        "cbi-atg-feeNote",
+        "cbi-atg-hold",
         "cbi-atg-intake-observation",
-        "cbi-atg-obligations"
+        "cbi-atg-legal-outcome",
+        "cbi-atg-obligations",
+        "cbi-atg-passportDelivery",
+        "cbi-atg-presence",
+        "cbi-atg-presenceShort",
+        "cbi-atg-processing",
+        "cbi-atg-routeType",
+        "cbi-atg-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -68,27 +68,19 @@
         "ag-ndf"
       ],
       "claimIds": [
-        "cbi-atg-capitalType",
-        "cbi-atg-hold",
-        "cbi-atg-presence",
-        "cbi-atg-family",
         "cbi-atg-caveat",
-        "cbi-atg-alert",
-        "cbi-atg-processing",
-        "cbi-atg-presenceShort",
-        "cbi-atg-feeNote",
-        "cbi-atg-keyNote",
-        "cbi-atg-familyScenario",
-        "cbi-atg-passportDelivery",
-        "cbi-atg-routeType",
-        "cbi-atg-family-amount",
-        "cbi-atg-routes",
-        "cbi-atg-legal-outcome",
-        "cbi-atg-intake-observation",
         "cbi-atg-cost-0",
         "cbi-atg-cost-1",
         "cbi-atg-cost-18",
-        "cbi-atg-cost-19"
+        "cbi-atg-cost-19",
+        "cbi-atg-family",
+        "cbi-atg-family-amount",
+        "cbi-atg-feeNote",
+        "cbi-atg-hold",
+        "cbi-atg-intake-observation",
+        "cbi-atg-presence",
+        "cbi-atg-presenceShort",
+        "cbi-atg-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -100,6 +92,7 @@
         "update-ag-property"
       ],
       "claimIds": [
+        "cbi-atg-editorial-transition",
         "cbi-atg-editorial-update",
         "cbi-atg-obligations"
       ],
@@ -112,33 +105,20 @@
         "ag-fees"
       ],
       "claimIds": [
-        "cbi-atg-capital",
-        "cbi-atg-capitalType",
-        "cbi-atg-hold",
-        "cbi-atg-presence",
-        "cbi-atg-family",
-        "cbi-atg-caveat",
-        "cbi-atg-alert",
-        "cbi-atg-processing",
-        "cbi-atg-presenceShort",
-        "cbi-atg-feeNote",
-        "cbi-atg-keyNote",
-        "cbi-atg-familyScenario",
-        "cbi-atg-passportDelivery",
-        "cbi-atg-routeType",
         "cbi-atg-amount",
-        "cbi-atg-family-amount",
-        "cbi-atg-routes",
-        "cbi-atg-legal-outcome",
-        "cbi-atg-intake-observation",
+        "cbi-atg-capital",
+        "cbi-atg-caveat",
         "cbi-atg-cost-1",
-        "cbi-atg-cost-2",
         "cbi-atg-cost-19",
+        "cbi-atg-cost-2",
         "cbi-atg-cost-20",
         "cbi-atg-cost-21",
         "cbi-atg-dated-single-fee-7",
-        "cbi-atg-scenario-item-32",
-        "cbi-atg-obligations"
+        "cbi-atg-family-amount",
+        "cbi-atg-feeNote",
+        "cbi-atg-obligations",
+        "cbi-atg-routes",
+        "cbi-atg-scenario-item-32"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -160,26 +140,7 @@
         "official-skn-process",
         "skn-presence"
       ],
-      "claimIds": [
-        "cbi-kna-capitalType",
-        "cbi-kna-hold",
-        "cbi-kna-presence",
-        "cbi-kna-family",
-        "cbi-kna-caveat",
-        "cbi-kna-alert",
-        "cbi-kna-processing",
-        "cbi-kna-presenceShort",
-        "cbi-kna-feeNote",
-        "cbi-kna-keyNote",
-        "cbi-kna-familyScenario",
-        "cbi-kna-passportDelivery",
-        "cbi-kna-routeType",
-        "cbi-kna-family-amount",
-        "cbi-kna-routes",
-        "cbi-kna-legal-outcome",
-        "cbi-kna-intake-observation",
-        "cbi-kna-process-stages"
-      ],
+      "claimIds": [],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
     },
@@ -198,26 +159,19 @@
         "skn-biometric"
       ],
       "claimIds": [
-        "cbi-kna-capitalType",
-        "cbi-kna-hold",
-        "cbi-kna-presence",
-        "cbi-kna-family",
         "cbi-kna-caveat",
-        "cbi-kna-alert",
-        "cbi-kna-processing",
-        "cbi-kna-presenceShort",
-        "cbi-kna-feeNote",
-        "cbi-kna-keyNote",
-        "cbi-kna-familyScenario",
-        "cbi-kna-passportDelivery",
-        "cbi-kna-routeType",
-        "cbi-kna-family-amount",
-        "cbi-kna-routes",
-        "cbi-kna-legal-outcome",
-        "cbi-kna-intake-observation",
         "cbi-kna-dated-single-fee-0",
         "cbi-kna-dated-single-fee-1",
         "cbi-kna-dated-single-fee-2",
+        "cbi-kna-family",
+        "cbi-kna-family-amount",
+        "cbi-kna-feeNote",
+        "cbi-kna-hold",
+        "cbi-kna-intake-observation",
+        "cbi-kna-presence",
+        "cbi-kna-presenceShort",
+        "cbi-kna-process-stages",
+        "cbi-kna-routes",
         "cbi-kna-scenario-item-32",
         "cbi-kna-scenario-item-33",
         "cbi-kna-scenario-item-34"
@@ -230,25 +184,7 @@
       "sourceIds": [
         "skn-transition"
       ],
-      "claimIds": [
-        "cbi-kna-capitalType",
-        "cbi-kna-hold",
-        "cbi-kna-presence",
-        "cbi-kna-family",
-        "cbi-kna-caveat",
-        "cbi-kna-alert",
-        "cbi-kna-processing",
-        "cbi-kna-presenceShort",
-        "cbi-kna-feeNote",
-        "cbi-kna-keyNote",
-        "cbi-kna-familyScenario",
-        "cbi-kna-passportDelivery",
-        "cbi-kna-routeType",
-        "cbi-kna-family-amount",
-        "cbi-kna-routes",
-        "cbi-kna-legal-outcome",
-        "cbi-kna-intake-observation"
-      ],
+      "claimIds": [],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
     },
@@ -257,9 +193,7 @@
       "sourceIds": [
         "official-skn-passport"
       ],
-      "claimIds": [
-        "cbi-kna-process-stages"
-      ],
+      "claimIds": [],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
     },
@@ -269,28 +203,27 @@
         "skn"
       ],
       "claimIds": [
+        "cbi-kna-alert",
+        "cbi-kna-amount",
         "cbi-kna-capital",
         "cbi-kna-capitalType",
-        "cbi-kna-hold",
-        "cbi-kna-presence",
-        "cbi-kna-family",
         "cbi-kna-caveat",
-        "cbi-kna-alert",
-        "cbi-kna-processing",
-        "cbi-kna-presenceShort",
-        "cbi-kna-feeNote",
-        "cbi-kna-keyNote",
-        "cbi-kna-familyScenario",
-        "cbi-kna-passportDelivery",
-        "cbi-kna-routeType",
-        "cbi-kna-amount",
-        "cbi-kna-family-amount",
-        "cbi-kna-routes",
-        "cbi-kna-legal-outcome",
-        "cbi-kna-intake-observation",
         "cbi-kna-dated-single-fee-0",
         "cbi-kna-dated-single-fee-1",
         "cbi-kna-dated-single-fee-2",
+        "cbi-kna-family",
+        "cbi-kna-family-amount",
+        "cbi-kna-familyScenario",
+        "cbi-kna-hold",
+        "cbi-kna-intake-observation",
+        "cbi-kna-legal-outcome",
+        "cbi-kna-passportDelivery",
+        "cbi-kna-presence",
+        "cbi-kna-presenceShort",
+        "cbi-kna-process-stages",
+        "cbi-kna-processing",
+        "cbi-kna-routeType",
+        "cbi-kna-routes",
         "cbi-kna-scenario-item-27",
         "cbi-kna-scenario-item-28",
         "cbi-kna-scenario-item-29",
@@ -305,26 +238,12 @@
         "skn-fees"
       ],
       "claimIds": [
-        "cbi-kna-capitalType",
-        "cbi-kna-hold",
-        "cbi-kna-presence",
-        "cbi-kna-family",
         "cbi-kna-caveat",
-        "cbi-kna-alert",
-        "cbi-kna-processing",
-        "cbi-kna-presenceShort",
-        "cbi-kna-feeNote",
-        "cbi-kna-keyNote",
-        "cbi-kna-familyScenario",
-        "cbi-kna-passportDelivery",
-        "cbi-kna-routeType",
-        "cbi-kna-family-amount",
-        "cbi-kna-routes",
-        "cbi-kna-legal-outcome",
-        "cbi-kna-intake-observation",
         "cbi-kna-dated-single-fee-0",
         "cbi-kna-dated-single-fee-1",
         "cbi-kna-dated-single-fee-2",
+        "cbi-kna-family-amount",
+        "cbi-kna-routes",
         "cbi-kna-scenario-item-31"
       ],
       "mode": "retrieval_monitor_with_manual_review",
@@ -367,31 +286,30 @@
         "official-gd-process"
       ],
       "claimIds": [
+        "cbi-grd-alert",
+        "cbi-grd-amount",
         "cbi-grd-capital",
         "cbi-grd-capitalType",
-        "cbi-grd-hold",
-        "cbi-grd-presence",
-        "cbi-grd-family",
         "cbi-grd-caveat",
-        "cbi-grd-alert",
-        "cbi-grd-processing",
-        "cbi-grd-presenceShort",
-        "cbi-grd-feeNote",
-        "cbi-grd-keyNote",
-        "cbi-grd-familyScenario",
-        "cbi-grd-passportDelivery",
-        "cbi-grd-routeType",
-        "cbi-grd-amount",
-        "cbi-grd-family-amount",
-        "cbi-grd-routes",
-        "cbi-grd-legal-outcome",
-        "cbi-grd-intake-observation",
-        "cbi-grd-process-stages",
         "cbi-grd-dated-single-fee-0",
         "cbi-grd-dated-single-fee-1",
         "cbi-grd-dated-single-fee-2",
         "cbi-grd-dated-single-fee-3",
         "cbi-grd-dated-single-fee-4",
+        "cbi-grd-family",
+        "cbi-grd-family-amount",
+        "cbi-grd-familyScenario",
+        "cbi-grd-feeNote",
+        "cbi-grd-hold",
+        "cbi-grd-intake-observation",
+        "cbi-grd-legal-outcome",
+        "cbi-grd-passportDelivery",
+        "cbi-grd-presence",
+        "cbi-grd-presenceShort",
+        "cbi-grd-process-stages",
+        "cbi-grd-processing",
+        "cbi-grd-routeType",
+        "cbi-grd-routes",
         "cbi-grd-scenario-item-29",
         "cbi-grd-scenario-item-30",
         "cbi-grd-scenario-item-31",
@@ -419,23 +337,16 @@
         "st-family"
       ],
       "claimIds": [
-        "cbi-stp-capitalType",
-        "cbi-stp-hold",
-        "cbi-stp-presence",
-        "cbi-stp-family",
-        "cbi-stp-caveat",
         "cbi-stp-alert",
-        "cbi-stp-processing",
-        "cbi-stp-presenceShort",
-        "cbi-stp-feeNote",
-        "cbi-stp-keyNote",
-        "cbi-stp-familyScenario",
-        "cbi-stp-passportDelivery",
-        "cbi-stp-routeType",
+        "cbi-stp-caveat",
+        "cbi-stp-family",
         "cbi-stp-family-amount",
-        "cbi-stp-routes",
-        "cbi-stp-legal-outcome",
-        "cbi-stp-intake-observation"
+        "cbi-stp-hold",
+        "cbi-stp-intake-observation",
+        "cbi-stp-keyNote",
+        "cbi-stp-presence",
+        "cbi-stp-presenceShort",
+        "cbi-stp-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -447,24 +358,22 @@
       ],
       "claimIds": [
         "cbi-stp-capitalType",
-        "cbi-stp-hold",
-        "cbi-stp-presence",
-        "cbi-stp-family",
         "cbi-stp-caveat",
-        "cbi-stp-alert",
-        "cbi-stp-processing",
-        "cbi-stp-presenceShort",
-        "cbi-stp-feeNote",
-        "cbi-stp-keyNote",
-        "cbi-stp-familyScenario",
-        "cbi-stp-passportDelivery",
-        "cbi-stp-routeType",
-        "cbi-stp-family-amount",
-        "cbi-stp-routes",
-        "cbi-stp-legal-outcome",
-        "cbi-stp-intake-observation",
+        "cbi-stp-cost-27",
         "cbi-stp-cost-8",
-        "cbi-stp-cost-27"
+        "cbi-stp-family",
+        "cbi-stp-family-amount",
+        "cbi-stp-familyScenario",
+        "cbi-stp-hold",
+        "cbi-stp-intake-observation",
+        "cbi-stp-keyNote",
+        "cbi-stp-legal-outcome",
+        "cbi-stp-passportDelivery",
+        "cbi-stp-presence",
+        "cbi-stp-presenceShort",
+        "cbi-stp-processing",
+        "cbi-stp-routeType",
+        "cbi-stp-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -475,25 +384,12 @@
         "st"
       ],
       "claimIds": [
-        "cbi-stp-capital",
-        "cbi-stp-capitalType",
-        "cbi-stp-hold",
-        "cbi-stp-presence",
-        "cbi-stp-family",
-        "cbi-stp-caveat",
-        "cbi-stp-alert",
-        "cbi-stp-processing",
-        "cbi-stp-presenceShort",
-        "cbi-stp-feeNote",
-        "cbi-stp-keyNote",
-        "cbi-stp-familyScenario",
-        "cbi-stp-passportDelivery",
-        "cbi-stp-routeType",
         "cbi-stp-amount",
+        "cbi-stp-capital",
+        "cbi-stp-caveat",
         "cbi-stp-family-amount",
-        "cbi-stp-routes",
-        "cbi-stp-legal-outcome",
-        "cbi-stp-intake-observation"
+        "cbi-stp-keyNote",
+        "cbi-stp-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -537,21 +433,10 @@
         "vu"
       ],
       "claimIds": [
-        "cbi-vut-capitalType",
-        "cbi-vut-hold",
-        "cbi-vut-presence",
-        "cbi-vut-alert",
-        "cbi-vut-processing",
-        "cbi-vut-presenceShort",
-        "cbi-vut-keyNote",
-        "cbi-vut-familyScenario",
-        "cbi-vut-passportDelivery",
-        "cbi-vut-routeType",
         "cbi-vut-amount",
         "cbi-vut-family-amount",
-        "cbi-vut-routes",
-        "cbi-vut-legal-outcome",
-        "cbi-vut-intake-observation"
+        "cbi-vut-keyNote",
+        "cbi-vut-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -565,29 +450,28 @@
       "claimIds": [
         "cbi-vut-capital",
         "cbi-vut-capitalType",
-        "cbi-vut-hold",
-        "cbi-vut-presence",
-        "cbi-vut-family",
         "cbi-vut-caveat",
-        "cbi-vut-alert",
-        "cbi-vut-processing",
-        "cbi-vut-presenceShort",
-        "cbi-vut-feeNote",
-        "cbi-vut-keyNote",
-        "cbi-vut-familyScenario",
-        "cbi-vut-passportDelivery",
-        "cbi-vut-routeType",
-        "cbi-vut-family-amount",
-        "cbi-vut-routes",
-        "cbi-vut-legal-outcome",
-        "cbi-vut-intake-observation",
-        "cbi-vut-cost-4",
-        "cbi-vut-cost-6",
-        "cbi-vut-cost-7",
         "cbi-vut-cost-23",
         "cbi-vut-cost-25",
         "cbi-vut-cost-26",
-        "cbi-vut-editorial-update"
+        "cbi-vut-cost-4",
+        "cbi-vut-cost-6",
+        "cbi-vut-cost-7",
+        "cbi-vut-editorial-update",
+        "cbi-vut-family",
+        "cbi-vut-family-amount",
+        "cbi-vut-familyScenario",
+        "cbi-vut-feeNote",
+        "cbi-vut-hold",
+        "cbi-vut-intake-observation",
+        "cbi-vut-keyNote",
+        "cbi-vut-legal-outcome",
+        "cbi-vut-passportDelivery",
+        "cbi-vut-presence",
+        "cbi-vut-presenceShort",
+        "cbi-vut-processing",
+        "cbi-vut-routeType",
+        "cbi-vut-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -599,12 +483,12 @@
       ],
       "claimIds": [
         "cbi-vut-capital",
-        "cbi-vut-family",
         "cbi-vut-caveat",
-        "cbi-vut-feeNote",
-        "cbi-vut-cost-5",
         "cbi-vut-cost-24",
-        "cbi-vut-editorial-update"
+        "cbi-vut-cost-5",
+        "cbi-vut-editorial-update",
+        "cbi-vut-family",
+        "cbi-vut-feeNote"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -617,26 +501,19 @@
       ],
       "claimIds": [
         "cbi-vut-capital",
-        "cbi-vut-capitalType",
-        "cbi-vut-hold",
-        "cbi-vut-presence",
-        "cbi-vut-family",
         "cbi-vut-caveat",
-        "cbi-vut-alert",
-        "cbi-vut-processing",
-        "cbi-vut-presenceShort",
-        "cbi-vut-feeNote",
-        "cbi-vut-keyNote",
-        "cbi-vut-familyScenario",
-        "cbi-vut-passportDelivery",
-        "cbi-vut-routeType",
-        "cbi-vut-family-amount",
-        "cbi-vut-routes",
-        "cbi-vut-legal-outcome",
-        "cbi-vut-intake-observation",
-        "cbi-vut-cost-4",
         "cbi-vut-cost-23",
-        "cbi-vut-editorial-update"
+        "cbi-vut-cost-4",
+        "cbi-vut-editorial-update",
+        "cbi-vut-family",
+        "cbi-vut-family-amount",
+        "cbi-vut-feeNote",
+        "cbi-vut-hold",
+        "cbi-vut-intake-observation",
+        "cbi-vut-keyNote",
+        "cbi-vut-presence",
+        "cbi-vut-presenceShort",
+        "cbi-vut-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -659,26 +536,26 @@
         "sv"
       ],
       "claimIds": [
+        "cbi-slv-alert",
+        "cbi-slv-amount",
         "cbi-slv-capital",
         "cbi-slv-capitalType",
-        "cbi-slv-hold",
-        "cbi-slv-presence",
-        "cbi-slv-family",
         "cbi-slv-caveat",
-        "cbi-slv-alert",
-        "cbi-slv-processing",
-        "cbi-slv-presenceShort",
-        "cbi-slv-feeNote",
-        "cbi-slv-keyNote",
-        "cbi-slv-familyScenario",
-        "cbi-slv-passportDelivery",
-        "cbi-slv-routeType",
-        "cbi-slv-amount",
-        "cbi-slv-family-amount",
-        "cbi-slv-routes",
-        "cbi-slv-legal-outcome",
-        "cbi-slv-intake-observation",
         "cbi-slv-editorial-update",
+        "cbi-slv-family",
+        "cbi-slv-family-amount",
+        "cbi-slv-familyScenario",
+        "cbi-slv-feeNote",
+        "cbi-slv-hold",
+        "cbi-slv-intake-observation",
+        "cbi-slv-keyNote",
+        "cbi-slv-legal-outcome",
+        "cbi-slv-passportDelivery",
+        "cbi-slv-presence",
+        "cbi-slv-presenceShort",
+        "cbi-slv-processing",
+        "cbi-slv-routeType",
+        "cbi-slv-routes",
         "cbi-slv-scenario-item-24",
         "cbi-slv-scenario-item-25"
       ],
@@ -731,31 +608,29 @@
         "dm"
       ],
       "claimIds": [
+        "cbi-dma-alert",
+        "cbi-dma-amount",
         "cbi-dma-capital",
         "cbi-dma-capitalType",
-        "cbi-dma-hold",
-        "cbi-dma-presence",
-        "cbi-dma-family",
         "cbi-dma-caveat",
-        "cbi-dma-alert",
-        "cbi-dma-processing",
-        "cbi-dma-presenceShort",
-        "cbi-dma-feeNote",
-        "cbi-dma-keyNote",
-        "cbi-dma-familyScenario",
-        "cbi-dma-passportDelivery",
-        "cbi-dma-routeType",
-        "cbi-dma-amount",
-        "cbi-dma-family-amount",
-        "cbi-dma-routes",
-        "cbi-dma-legal-outcome",
-        "cbi-dma-intake-observation",
-        "cbi-dma-cost-3",
         "cbi-dma-cost-22",
+        "cbi-dma-cost-3",
         "cbi-dma-dated-single-fee-2",
         "cbi-dma-dated-single-fee-3",
         "cbi-dma-dated-single-fee-4",
         "cbi-dma-dated-single-fee-5",
+        "cbi-dma-family",
+        "cbi-dma-family-amount",
+        "cbi-dma-familyScenario",
+        "cbi-dma-feeNote",
+        "cbi-dma-hold",
+        "cbi-dma-intake-observation",
+        "cbi-dma-legal-outcome",
+        "cbi-dma-passportDelivery",
+        "cbi-dma-presence",
+        "cbi-dma-presenceShort",
+        "cbi-dma-routeType",
+        "cbi-dma-routes",
         "cbi-dma-scenario-item-30",
         "cbi-dma-scenario-item-31",
         "cbi-dma-scenario-item-32",
@@ -771,23 +646,10 @@
         "dm-property"
       ],
       "claimIds": [
-        "cbi-dma-capitalType",
-        "cbi-dma-hold",
-        "cbi-dma-presence",
-        "cbi-dma-family",
         "cbi-dma-caveat",
-        "cbi-dma-alert",
-        "cbi-dma-processing",
-        "cbi-dma-presenceShort",
-        "cbi-dma-feeNote",
-        "cbi-dma-keyNote",
-        "cbi-dma-familyScenario",
-        "cbi-dma-passportDelivery",
-        "cbi-dma-routeType",
         "cbi-dma-family-amount",
-        "cbi-dma-routes",
-        "cbi-dma-legal-outcome",
-        "cbi-dma-intake-observation"
+        "cbi-dma-hold",
+        "cbi-dma-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -799,24 +661,17 @@
         "official-dm-process"
       ],
       "claimIds": [
-        "cbi-dma-capitalType",
-        "cbi-dma-hold",
-        "cbi-dma-presence",
-        "cbi-dma-family",
         "cbi-dma-caveat",
-        "cbi-dma-alert",
-        "cbi-dma-processing",
-        "cbi-dma-presenceShort",
-        "cbi-dma-feeNote",
-        "cbi-dma-keyNote",
-        "cbi-dma-familyScenario",
-        "cbi-dma-passportDelivery",
-        "cbi-dma-routeType",
+        "cbi-dma-family",
         "cbi-dma-family-amount",
-        "cbi-dma-routes",
-        "cbi-dma-legal-outcome",
+        "cbi-dma-feeNote",
+        "cbi-dma-hold",
         "cbi-dma-intake-observation",
-        "cbi-dma-process-stages"
+        "cbi-dma-presence",
+        "cbi-dma-presenceShort",
+        "cbi-dma-process-stages",
+        "cbi-dma-processing",
+        "cbi-dma-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -827,34 +682,33 @@
         "lc"
       ],
       "claimIds": [
+        "cbi-lca-alert",
+        "cbi-lca-amount",
         "cbi-lca-capital",
         "cbi-lca-capitalType",
-        "cbi-lca-hold",
-        "cbi-lca-presence",
-        "cbi-lca-family",
         "cbi-lca-caveat",
-        "cbi-lca-alert",
-        "cbi-lca-processing",
-        "cbi-lca-presenceShort",
-        "cbi-lca-feeNote",
-        "cbi-lca-keyNote",
-        "cbi-lca-familyScenario",
-        "cbi-lca-passportDelivery",
-        "cbi-lca-routeType",
-        "cbi-lca-amount",
-        "cbi-lca-family-amount",
-        "cbi-lca-routes",
-        "cbi-lca-legal-outcome",
-        "cbi-lca-intake-observation",
-        "cbi-lca-cost-9",
         "cbi-lca-cost-28",
+        "cbi-lca-cost-9",
+        "cbi-lca-family",
+        "cbi-lca-family-amount",
+        "cbi-lca-familyScenario",
+        "cbi-lca-feeNote",
+        "cbi-lca-hold",
+        "cbi-lca-intake-observation",
+        "cbi-lca-legal-outcome",
+        "cbi-lca-obligations",
+        "cbi-lca-passportDelivery",
+        "cbi-lca-presence",
+        "cbi-lca-presenceShort",
+        "cbi-lca-processing",
+        "cbi-lca-routeType",
+        "cbi-lca-routes",
         "cbi-lca-scenario-item-26",
         "cbi-lca-scenario-item-27",
         "cbi-lca-scenario-item-28",
         "cbi-lca-scenario-item-29",
         "cbi-lca-scenario-item-30",
-        "cbi-lca-scenario-item-31",
-        "cbi-lca-obligations"
+        "cbi-lca-scenario-item-31"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -865,15 +719,14 @@
         "lc-legislation-index"
       ],
       "claimIds": [
-        "cbi-lca-hold",
-        "cbi-lca-presence",
-        "cbi-lca-family",
-        "cbi-lca-caveat",
         "cbi-lca-alert",
+        "cbi-lca-caveat",
+        "cbi-lca-family",
+        "cbi-lca-hold",
+        "cbi-lca-obligations",
+        "cbi-lca-presence",
         "cbi-lca-presenceShort",
-        "cbi-lca-keyNote",
-        "cbi-lca-routes",
-        "cbi-lca-obligations"
+        "cbi-lca-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -885,20 +738,15 @@
         "update-lc-faq"
       ],
       "claimIds": [
-        "cbi-lca-capitalType",
-        "cbi-lca-processing",
-        "cbi-lca-feeNote",
-        "cbi-lca-familyScenario",
-        "cbi-lca-passportDelivery",
-        "cbi-lca-routeType",
-        "cbi-lca-family-amount",
-        "cbi-lca-legal-outcome",
-        "cbi-lca-intake-observation",
-        "cbi-lca-cost-9",
+        "cbi-lca-amount",
         "cbi-lca-cost-28",
+        "cbi-lca-cost-9",
+        "cbi-lca-editorial-transition",
         "cbi-lca-editorial-update",
+        "cbi-lca-family-amount",
         "cbi-lca-scenario-item-27",
-        "cbi-lca-scenario-item-29"
+        "cbi-lca-scenario-item-29",
+        "cbi-lca-scenario-item-31"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -909,16 +757,15 @@
         "lc-act-2025"
       ],
       "claimIds": [
-        "cbi-lca-hold",
-        "cbi-lca-presence",
-        "cbi-lca-family",
-        "cbi-lca-caveat",
         "cbi-lca-alert",
-        "cbi-lca-presenceShort",
-        "cbi-lca-keyNote",
-        "cbi-lca-routes",
+        "cbi-lca-caveat",
+        "cbi-lca-family",
+        "cbi-lca-financial-resources",
+        "cbi-lca-hold",
         "cbi-lca-obligations",
-        "cbi-lca-financial-resources"
+        "cbi-lca-presence",
+        "cbi-lca-presenceShort",
+        "cbi-lca-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -929,6 +776,7 @@
         "update-lc-report"
       ],
       "claimIds": [
+        "cbi-lca-editorial-transition",
         "cbi-lca-editorial-update"
       ],
       "mode": "retrieval_monitor_with_manual_review",
@@ -940,16 +788,23 @@
         "lc-regulations-2026"
       ],
       "claimIds": [
-        "cbi-lca-hold",
-        "cbi-lca-presence",
-        "cbi-lca-family",
-        "cbi-lca-caveat",
         "cbi-lca-alert",
-        "cbi-lca-presenceShort",
-        "cbi-lca-keyNote",
-        "cbi-lca-routes",
+        "cbi-lca-built-property-couple_two_children_under12-capital",
+        "cbi-lca-built-property-couple_two_children_under12-government_charge",
+        "cbi-lca-built-property-single_adult-capital",
+        "cbi-lca-built-property-single_adult-government_charge",
+        "cbi-lca-caveat",
+        "cbi-lca-family",
+        "cbi-lca-feeNote",
+        "cbi-lca-financial-resources",
+        "cbi-lca-hold",
         "cbi-lca-obligations",
-        "cbi-lca-financial-resources"
+        "cbi-lca-presence",
+        "cbi-lca-presenceShort",
+        "cbi-lca-routes",
+        "cbi-lca-scenario-item-27",
+        "cbi-lca-scenario-item-29",
+        "cbi-lca-scenario-item-31"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -972,20 +827,10 @@
         "vu-eu"
       ],
       "claimIds": [
-        "cbi-vut-capitalType",
-        "cbi-vut-hold",
-        "cbi-vut-presence",
         "cbi-vut-alert",
-        "cbi-vut-processing",
-        "cbi-vut-presenceShort",
-        "cbi-vut-keyNote",
-        "cbi-vut-familyScenario",
-        "cbi-vut-passportDelivery",
-        "cbi-vut-routeType",
         "cbi-vut-family-amount",
+        "cbi-vut-keyNote",
         "cbi-vut-routes",
-        "cbi-vut-legal-outcome",
-        "cbi-vut-intake-observation",
         "cbi-vut-travel-schengen-short-stay"
       ],
       "mode": "retrieval_monitor_with_manual_review",
@@ -997,30 +842,30 @@
         "nr"
       ],
       "claimIds": [
+        "cbi-nru-alert",
+        "cbi-nru-amount",
         "cbi-nru-capital",
         "cbi-nru-capitalType",
-        "cbi-nru-hold",
-        "cbi-nru-presence",
-        "cbi-nru-family",
         "cbi-nru-caveat",
-        "cbi-nru-alert",
-        "cbi-nru-processing",
-        "cbi-nru-presenceShort",
-        "cbi-nru-feeNote",
-        "cbi-nru-keyNote",
-        "cbi-nru-familyScenario",
-        "cbi-nru-passportDelivery",
-        "cbi-nru-routeType",
-        "cbi-nru-amount",
-        "cbi-nru-family-amount",
-        "cbi-nru-routes",
-        "cbi-nru-legal-outcome",
-        "cbi-nru-intake-observation",
         "cbi-nru-cost-10",
         "cbi-nru-cost-11",
         "cbi-nru-cost-12",
         "cbi-nru-cost-13",
         "cbi-nru-cost-14",
+        "cbi-nru-family",
+        "cbi-nru-family-amount",
+        "cbi-nru-familyScenario",
+        "cbi-nru-feeNote",
+        "cbi-nru-hold",
+        "cbi-nru-intake-observation",
+        "cbi-nru-keyNote",
+        "cbi-nru-legal-outcome",
+        "cbi-nru-passportDelivery",
+        "cbi-nru-presence",
+        "cbi-nru-presenceShort",
+        "cbi-nru-processing",
+        "cbi-nru-routeType",
+        "cbi-nru-routes",
         "cbi-nru-scenario-item-28",
         "cbi-nru-scenario-item-29",
         "cbi-nru-scenario-item-30",
@@ -1033,28 +878,21 @@
       "intervalDays": 14
     },
     {
-      "url": "https://www.ecu.gov.eg/ECI/FQA/List.aspx",
+      "url": "https://egyptcitizenship.gov.eg/ECI/FQA/List.aspx",
       "sourceIds": [
         "eg-faq"
       ],
       "claimIds": [
-        "cbi-egy-capitalType",
-        "cbi-egy-hold",
-        "cbi-egy-presence",
-        "cbi-egy-family",
         "cbi-egy-caveat",
-        "cbi-egy-alert",
-        "cbi-egy-processing",
-        "cbi-egy-presenceShort",
-        "cbi-egy-feeNote",
-        "cbi-egy-keyNote",
-        "cbi-egy-familyScenario",
-        "cbi-egy-passportDelivery",
-        "cbi-egy-routeType",
+        "cbi-egy-family",
         "cbi-egy-family-amount",
-        "cbi-egy-routes",
-        "cbi-egy-legal-outcome",
-        "cbi-egy-intake-observation"
+        "cbi-egy-feeNote",
+        "cbi-egy-hold",
+        "cbi-egy-intake-observation",
+        "cbi-egy-keyNote",
+        "cbi-egy-presence",
+        "cbi-egy-presenceShort",
+        "cbi-egy-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -1067,37 +905,40 @@
       "claimIds": [
         "cbi-egy-cost-15",
         "cbi-egy-cost-16",
-        "cbi-egy-editorial-update"
+        "cbi-egy-editorial-update",
+        "cbi-egy-feeNote",
+        "cbi-egy-passportDelivery",
+        "cbi-egy-processing"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
     },
     {
-      "url": "https://www.egyptcitizenship.gov.eg/ECI/InvestmentProgram/List.aspx",
+      "url": "https://egyptcitizenship.gov.eg/ECI/InvestmentProgram/List.aspx",
       "sourceIds": [
         "eg"
       ],
       "claimIds": [
+        "cbi-egy-alert",
+        "cbi-egy-amount",
         "cbi-egy-capital",
         "cbi-egy-capitalType",
-        "cbi-egy-hold",
-        "cbi-egy-presence",
-        "cbi-egy-family",
         "cbi-egy-caveat",
-        "cbi-egy-alert",
-        "cbi-egy-processing",
-        "cbi-egy-presenceShort",
-        "cbi-egy-feeNote",
-        "cbi-egy-keyNote",
-        "cbi-egy-familyScenario",
-        "cbi-egy-passportDelivery",
-        "cbi-egy-routeType",
-        "cbi-egy-amount",
+        "cbi-egy-cost-15",
+        "cbi-egy-family",
         "cbi-egy-family-amount",
-        "cbi-egy-routes",
-        "cbi-egy-legal-outcome",
+        "cbi-egy-familyScenario",
+        "cbi-egy-feeNote",
+        "cbi-egy-hold",
         "cbi-egy-intake-observation",
-        "cbi-egy-cost-15"
+        "cbi-egy-keyNote",
+        "cbi-egy-legal-outcome",
+        "cbi-egy-passportDelivery",
+        "cbi-egy-presence",
+        "cbi-egy-presenceShort",
+        "cbi-egy-processing",
+        "cbi-egy-routeType",
+        "cbi-egy-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -1107,17 +948,7 @@
       "sourceIds": [
         "lc-uk"
       ],
-      "claimIds": [
-        "cbi-lca-capitalType",
-        "cbi-lca-processing",
-        "cbi-lca-feeNote",
-        "cbi-lca-familyScenario",
-        "cbi-lca-passportDelivery",
-        "cbi-lca-routeType",
-        "cbi-lca-family-amount",
-        "cbi-lca-legal-outcome",
-        "cbi-lca-intake-observation"
-      ],
+      "claimIds": [],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
     },
@@ -1159,23 +990,12 @@
         "nr-imf"
       ],
       "claimIds": [
-        "cbi-nru-capitalType",
-        "cbi-nru-hold",
-        "cbi-nru-presence",
-        "cbi-nru-family",
         "cbi-nru-caveat",
-        "cbi-nru-alert",
-        "cbi-nru-processing",
-        "cbi-nru-presenceShort",
-        "cbi-nru-feeNote",
-        "cbi-nru-keyNote",
-        "cbi-nru-familyScenario",
-        "cbi-nru-passportDelivery",
-        "cbi-nru-routeType",
         "cbi-nru-family-amount",
-        "cbi-nru-routes",
-        "cbi-nru-legal-outcome",
-        "cbi-nru-intake-observation"
+        "cbi-nru-keyNote",
+        "cbi-nru-presence",
+        "cbi-nru-presenceShort",
+        "cbi-nru-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -1186,20 +1006,9 @@
         "imf-history"
       ],
       "claimIds": [
-        "cbi-vut-capitalType",
-        "cbi-vut-hold",
-        "cbi-vut-presence",
-        "cbi-vut-alert",
-        "cbi-vut-processing",
-        "cbi-vut-presenceShort",
-        "cbi-vut-keyNote",
-        "cbi-vut-familyScenario",
-        "cbi-vut-passportDelivery",
-        "cbi-vut-routeType",
         "cbi-vut-family-amount",
-        "cbi-vut-routes",
-        "cbi-vut-legal-outcome",
-        "cbi-vut-intake-observation"
+        "cbi-vut-keyNote",
+        "cbi-vut-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -1210,32 +1019,32 @@
         "tr"
       ],
       "claimIds": [
+        "cbi-tur-alert",
+        "cbi-tur-amount",
         "cbi-tur-capital",
         "cbi-tur-capitalType",
-        "cbi-tur-hold",
-        "cbi-tur-presence",
-        "cbi-tur-family",
         "cbi-tur-caveat",
-        "cbi-tur-alert",
-        "cbi-tur-processing",
-        "cbi-tur-presenceShort",
-        "cbi-tur-feeNote",
-        "cbi-tur-keyNote",
-        "cbi-tur-familyScenario",
-        "cbi-tur-passportDelivery",
-        "cbi-tur-routeType",
-        "cbi-tur-amount",
+        "cbi-tur-cost-17",
+        "cbi-tur-family",
         "cbi-tur-family-amount",
-        "cbi-tur-routes",
-        "cbi-tur-legal-outcome",
+        "cbi-tur-familyScenario",
+        "cbi-tur-feeNote",
+        "cbi-tur-hold",
         "cbi-tur-intake-observation",
-        "cbi-tur-cost-17"
+        "cbi-tur-keyNote",
+        "cbi-tur-legal-outcome",
+        "cbi-tur-passportDelivery",
+        "cbi-tur-presence",
+        "cbi-tur-presenceShort",
+        "cbi-tur-processing",
+        "cbi-tur-routeType",
+        "cbi-tur-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
     },
     {
-      "url": "https://www.sem.admin.ch/sem/en/home/publiservice/weisungen-kreisschreiben/visa/liste1_staatsangehoerigkeit/n.html",
+      "url": "https://www.sem.admin.ch/en/annex-ch-1-list-1-n",
       "sourceIds": [
         "ch-nauru-visa"
       ],
@@ -1251,23 +1060,9 @@
         "skn-reform"
       ],
       "claimIds": [
-        "cbi-kna-capitalType",
-        "cbi-kna-hold",
-        "cbi-kna-presence",
-        "cbi-kna-family",
         "cbi-kna-caveat",
-        "cbi-kna-alert",
-        "cbi-kna-processing",
-        "cbi-kna-presenceShort",
-        "cbi-kna-feeNote",
-        "cbi-kna-keyNote",
-        "cbi-kna-familyScenario",
-        "cbi-kna-passportDelivery",
-        "cbi-kna-routeType",
         "cbi-kna-family-amount",
-        "cbi-kna-routes",
-        "cbi-kna-legal-outcome",
-        "cbi-kna-intake-observation"
+        "cbi-kna-routes"
       ],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 14
@@ -1573,6 +1368,134 @@
       "statisticIds": [],
       "mode": "retrieval_monitor_with_manual_review",
       "intervalDays": 30
+    },
+    {
+      "url": "https://npc.govt.lc/files/documents/gazettesx/2024/7/Extraordinary%20Gazette%20July%209%2C%202024.pdf",
+      "sourceIds": [
+        "lc-si-106-2024"
+      ],
+      "claimIds": [
+        "cbi-lca-amount",
+        "cbi-lca-caveat",
+        "cbi-lca-cost-28",
+        "cbi-lca-cost-9",
+        "cbi-lca-family-amount",
+        "cbi-lca-feeNote"
+      ],
+      "mode": "retrieval_monitor_with_manual_review",
+      "intervalDays": 14
+    },
+    {
+      "url": "https://rstp.st/wp-content/uploads/2025/08/STP-CBI-Act-01082025-1.pdf",
+      "sourceIds": [
+        "st-decree-07-2025"
+      ],
+      "claimIds": [
+        "cbi-stp-cost-27",
+        "cbi-stp-cost-8",
+        "cbi-stp-feeNote",
+        "cbi-stp-processing-family",
+        "cbi-stp-processing-single"
+      ],
+      "mode": "retrieval_monitor_with_manual_review",
+      "intervalDays": 14
+    },
+    {
+      "url": "https://ab.gov.ag/press_release/2026/november/2026_nov_03-antigua_and_barbuda_independence_address.pdf",
+      "sourceIds": [
+        "transition-ag-address"
+      ],
+      "claimIds": [],
+      "mode": "retrieval_monitor_with_manual_review",
+      "intervalDays": 7
+    },
+    {
+      "url": "https://a.storyblok.com/f/176292/x/1a71fb0db6/press-release-a-b-secures-extended-timeline-for-cip.pdf",
+      "sourceIds": [
+        "transition-ag-timetable"
+      ],
+      "claimIds": [
+        "cbi-atg-caveat",
+        "cbi-atg-editorial-transition",
+        "cbi-atg-intake-observation",
+        "cbi-atg-keyNote"
+      ],
+      "mode": "retrieval_monitor_with_manual_review",
+      "intervalDays": 7
+    },
+    {
+      "url": "https://pressroomopm.gov.dm/statement-status-of-dominicas-citizenship-by-investment-programme-and-engagement-with-the-european-union/",
+      "sourceIds": [
+        "transition-dm-statement"
+      ],
+      "claimIds": [],
+      "mode": "retrieval_monitor_with_manual_review",
+      "intervalDays": 7
+    },
+    {
+      "url": "https://www.cbiu.gov.dm/dominica-sets-2030-transition-plan-for-its-citizenship-programme/",
+      "sourceIds": [
+        "transition-dm-timetable"
+      ],
+      "claimIds": [
+        "cbi-dma-caveat",
+        "cbi-dma-editorial-transition",
+        "cbi-dma-intake-observation",
+        "cbi-dma-keyNote"
+      ],
+      "mode": "retrieval_monitor_with_manual_review",
+      "intervalDays": 7
+    },
+    {
+      "url": "https://www.finance.gd/docs/2026/Mid_Year_Review_Report_2026.pdf",
+      "sourceIds": [
+        "transition-gd-fiscal-review"
+      ],
+      "claimIds": [],
+      "mode": "retrieval_monitor_with_manual_review",
+      "intervalDays": 7
+    },
+    {
+      "url": "https://imagrenada.gd/wp-content/uploads/2026/12/Circular-No-4-of-2026-Grenadas-Citizenship-by-Investment-Programme-%E2%80%93-European-Commission-Communication.pdf",
+      "sourceIds": [
+        "transition-gd-proposal"
+      ],
+      "claimIds": [
+        "cbi-grd-caveat",
+        "cbi-grd-editorial-transition",
+        "cbi-grd-intake-observation",
+        "cbi-grd-keyNote"
+      ],
+      "mode": "retrieval_monitor_with_manual_review",
+      "intervalDays": 7
+    },
+    {
+      "url": "https://a.storyblok.com/f/176292/x/9c136ccc47/saint_lucia-s_citizenship_by_investment_programme_-_discussion_with.pdf",
+      "sourceIds": [
+        "transition-lc-board"
+      ],
+      "claimIds": [
+        "cbi-lca-caveat",
+        "cbi-lca-editorial-transition",
+        "cbi-lca-intake-observation",
+        "cbi-lca-keyNote"
+      ],
+      "mode": "retrieval_monitor_with_manual_review",
+      "intervalDays": 7
+    },
+    {
+      "url": "https://www.sknis.gov.kn/2026/11/26/saint-kitts-and-nevis-secures-2030-wind-down-of-its-citizenship-by-investment-programme/",
+      "sourceIds": [
+        "transition-skn-timetable"
+      ],
+      "claimIds": [
+        "cbi-kna-caveat",
+        "cbi-kna-editorial-transition",
+        "cbi-kna-intake-observation",
+        "cbi-kna-keyNote"
+      ],
+      "mode": "retrieval_monitor_with_manual_review",
+      "intervalDays": 7
     }
   ]
 }

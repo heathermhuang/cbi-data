@@ -1,7 +1,7 @@
 [
   {
     "id": "cbi-atg-capital",
-    "revisionId": "cbi-atg-capital-36f9df5944125e12",
+    "revisionId": "cbi-atg-capital-3b10226d3b78d829",
     "subject": "cbi-atg",
     "predicate": "capital",
     "value": "US$230,000 NDF contribution",
@@ -15,9 +15,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -25,7 +25,7 @@
   },
   {
     "id": "cbi-atg-capitalType",
-    "revisionId": "cbi-atg-capitalType-cddb78a0e1929e2f",
+    "revisionId": "cbi-atg-capitalType-04af3a04a3c2121a",
     "subject": "cbi-atg",
     "predicate": "capitalType",
     "value": "Non-refundable contribution",
@@ -37,21 +37,11 @@
         "sourceId": "ag",
         "locator": "US$230,000 NDF; US$300,000 property; five days in first five years; family and screening.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-ndf",
-        "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -59,7 +49,7 @@
   },
   {
     "id": "cbi-atg-hold",
-    "revisionId": "cbi-atg-hold-fa3cbdd370f4fdb0",
+    "revisionId": "cbi-atg-hold-fc74ea7bf548a999",
     "subject": "cbi-atg",
     "predicate": "hold",
     "value": "Property alternative: US$300,000, held 5 years",
@@ -73,19 +63,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "ag-ndf",
         "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -93,7 +78,7 @@
   },
   {
     "id": "cbi-atg-presence",
-    "revisionId": "cbi-atg-presence-c2dd000d1a4605b8",
+    "revisionId": "cbi-atg-presence-d1689b0064ae1da1",
     "subject": "cbi-atg",
     "predicate": "presence",
     "value": "At least 5 days in first 5 calendar years after citizenship",
@@ -107,19 +92,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "ag-ndf",
         "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -127,7 +107,7 @@
   },
   {
     "id": "cbi-atg-family",
-    "revisionId": "cbi-atg-family-e95dc59541e8ae24",
+    "revisionId": "cbi-atg-family-6ec29c251f834868",
     "subject": "cbi-atg",
     "predicate": "family",
     "value": "Family allowed; dependants and government fees change total",
@@ -141,19 +121,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "ag-ndf",
         "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -161,14 +136,19 @@
   },
   {
     "id": "cbi-atg-caveat",
-    "revisionId": "cbi-atg-caveat-87271c8441112a73",
+    "revisionId": "cbi-atg-caveat-a2c3ba7cd127388d",
     "subject": "cbi-atg",
     "predicate": "caveat",
-    "value": "EU phase-out request; negotiations continue. Five-day obligation can affect retention of citizenship. Due diligence and processing are additional.",
+    "value": "Antigua and Barbuda agreed an extended timetable. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030. Five-day obligation can affect retention of citizenship. Due diligence and processing are additional.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
+      {
+        "sourceId": "transition-ag-timetable",
+        "locator": "Intake, processing and termination paragraphs of 2026-11-26 notice.",
+        "scope": "Antigua and Barbuda agreed an extended timetable."
+      },
       {
         "sourceId": "ag",
         "locator": "US$230,000 NDF; US$300,000 property; five days in first five years; family and screening.",
@@ -183,24 +163,19 @@
         "sourceId": "ag-ndf",
         "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "transition-ag-address",
-        "locator": "PDF pages 4–5: EU June 2028 request, Schengen risk and continuing negotiations.",
-        "scope": "Dated announced government position only; not a final closure instrument or travel guarantee."
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-atg-alert",
-    "revisionId": "cbi-atg-alert-e6ed6eb587cf0f38",
+    "revisionId": "cbi-atg-alert-86505b5c530de6e0",
     "subject": "cbi-atg",
     "predicate": "alert",
     "value": "",
@@ -212,21 +187,11 @@
         "sourceId": "ag",
         "locator": "US$230,000 NDF; US$300,000 property; five days in first five years; family and screening.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-ndf",
-        "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -234,7 +199,7 @@
   },
   {
     "id": "cbi-atg-processing",
-    "revisionId": "cbi-atg-processing-2209f907a58079a3",
+    "revisionId": "cbi-atg-processing-4d09f5216f1f5026",
     "subject": "cbi-atg",
     "predicate": "processing",
     "value": "Not published here",
@@ -246,21 +211,11 @@
         "sourceId": "ag",
         "locator": "US$230,000 NDF; US$300,000 property; five days in first five years; family and screening.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-ndf",
-        "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -268,7 +223,7 @@
   },
   {
     "id": "cbi-atg-presenceShort",
-    "revisionId": "cbi-atg-presenceShort-f207d8994aa659d3",
+    "revisionId": "cbi-atg-presenceShort-16254a62217d2a3d",
     "subject": "cbi-atg",
     "predicate": "presenceShort",
     "value": "5 days in first 5 years",
@@ -282,19 +237,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "ag-ndf",
         "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -302,7 +252,7 @@
   },
   {
     "id": "cbi-atg-feeNote",
-    "revisionId": "cbi-atg-feeNote-f8b4875f4a210a8c",
+    "revisionId": "cbi-atg-feeNote-80f07b7827841581",
     "subject": "cbi-atg",
     "predicate": "feeNote",
     "value": "Interview, document, agent and any enhanced checks are additional if applicable.",
@@ -326,9 +276,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -336,31 +286,31 @@
   },
   {
     "id": "cbi-atg-keyNote",
-    "revisionId": "cbi-atg-keyNote-b2bbb0c62554bce3",
+    "revisionId": "cbi-atg-keyNote-efa2fa019dab2924",
     "subject": "cbi-atg",
     "predicate": "keyNote",
-    "value": "EU phase-out request; negotiations continue.",
+    "value": "Antigua and Barbuda agreed an extended timetable. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "transition-ag-address",
-        "locator": "PDF pages 4–5: EU June 2028 request, Schengen risk and continuing negotiations.",
-        "scope": "Dated announced government position only; not a final closure instrument or travel guarantee."
+        "sourceId": "transition-ag-timetable",
+        "locator": "Intake, processing and termination paragraphs of 2026-11-26 notice.",
+        "scope": "Antigua and Barbuda agreed an extended timetable."
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-atg-familyScenario",
-    "revisionId": "cbi-atg-familyScenario-fbe576ee17a4a9d3",
+    "revisionId": "cbi-atg-familyScenario-bb849a2f9c1c0546",
     "subject": "cbi-atg",
     "predicate": "familyScenario",
     "value": "Principal, spouse and two children aged under 12; qualifying family only.",
@@ -372,21 +322,11 @@
         "sourceId": "ag",
         "locator": "US$230,000 NDF; US$300,000 property; five days in first five years; family and screening.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-ndf",
-        "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -394,7 +334,7 @@
   },
   {
     "id": "cbi-atg-passportDelivery",
-    "revisionId": "cbi-atg-passportDelivery-7665d78145a64c78",
+    "revisionId": "cbi-atg-passportDelivery-48ecd3a6ae8d033b",
     "subject": "cbi-atg",
     "predicate": "passportDelivery",
     "value": "No independently verified end-to-end passport delivery time",
@@ -406,21 +346,11 @@
         "sourceId": "ag",
         "locator": "US$230,000 NDF; US$300,000 property; five days in first five years; family and screening.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-ndf",
-        "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -428,7 +358,7 @@
   },
   {
     "id": "cbi-atg-routeType",
-    "revisionId": "cbi-atg-routeType-1ad1bef4fb809f0b",
+    "revisionId": "cbi-atg-routeType-2e8d0de77c2642bc",
     "subject": "cbi-atg",
     "predicate": "routeType",
     "value": "Contribution",
@@ -440,21 +370,11 @@
         "sourceId": "ag",
         "locator": "US$230,000 NDF; US$300,000 property; five days in first five years; family and screening.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-ndf",
-        "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -462,7 +382,7 @@
   },
   {
     "id": "cbi-atg-amount",
-    "revisionId": "cbi-atg-amount-193c3f816accc399",
+    "revisionId": "cbi-atg-amount-d8d1465be7006f27",
     "subject": "cbi-atg",
     "predicate": "amount",
     "value": {
@@ -479,9 +399,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -489,7 +409,7 @@
   },
   {
     "id": "cbi-atg-family-amount",
-    "revisionId": "cbi-atg-family-amount-b6cd751abfe01065",
+    "revisionId": "cbi-atg-family-amount-bcd660f7f2875b33",
     "subject": "cbi-atg",
     "predicate": "family_amount",
     "value": {
@@ -516,9 +436,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -528,7 +448,7 @@
   },
   {
     "id": "cbi-atg-routes",
-    "revisionId": "cbi-atg-routes-7499bc60ac6b7c4c",
+    "revisionId": "cbi-atg-routes-1fdc80c3550f6250",
     "subject": "cbi-atg",
     "predicate": "routes",
     "value": [
@@ -571,9 +491,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -581,7 +501,7 @@
   },
   {
     "id": "cbi-atg-legal-outcome",
-    "revisionId": "cbi-atg-legal-outcome-76c77ad53b925826",
+    "revisionId": "cbi-atg-legal-outcome-223127bf9d0a520f",
     "subject": "cbi-atg",
     "predicate": "legal_outcome",
     "value": "Citizenship through investment subject to government approval, naturalisation or registration, followed by a separate passport process.",
@@ -593,21 +513,11 @@
         "sourceId": "ag",
         "locator": "US$230,000 NDF; US$300,000 property; five days in first five years; family and screening.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-ndf",
-        "locator": "US$230,000 contribution; US$10,000 single processing; US$20,000 family processing.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -615,7 +525,7 @@
   },
   {
     "id": "cbi-atg-intake-observation",
-    "revisionId": "cbi-atg-intake-observation-d98691a262a76c46",
+    "revisionId": "cbi-atg-intake-observation-b608b7a0b99ff891",
     "subject": "cbi-atg",
     "predicate": "intake_observation",
     "value": {
@@ -626,16 +536,18 @@
     },
     "verification": "partial",
     "valueStatus": "known",
-    "conditions": [],
+    "conditions": [
+      "Antigua and Barbuda agreed an extended timetable. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030."
+    ],
     "evidence": [
+      {
+        "sourceId": "transition-ag-timetable",
+        "locator": "Intake, processing and termination paragraphs of 2026-11-26 notice.",
+        "scope": "Antigua and Barbuda agreed an extended timetable."
+      },
       {
         "sourceId": "ag",
         "locator": "US$230,000 NDF; US$300,000 property; five days in first five years; family and screening.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "ag-fees",
-        "locator": "NDF contribution, processing, due diligence and passport fees for principal and dependants.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
@@ -644,9 +556,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-20",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -657,7 +569,7 @@
   },
   {
     "id": "cbi-atg-travel-gbr",
-    "revisionId": "cbi-atg-travel-gbr-412bf9c1200b50e5",
+    "revisionId": "cbi-atg-travel-gbr-e7e852c0a60731c4",
     "subject": "cbi-atg",
     "predicate": "travel_gbr",
     "value": {
@@ -674,9 +586,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "UK visitor visa-national list, ordinary passports. Check ETA eligibility separately.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -687,7 +599,7 @@
   },
   {
     "id": "cbi-atg-travel-usa",
-    "revisionId": "cbi-atg-travel-usa-7a33450117eb48b0",
+    "revisionId": "cbi-atg-travel-usa-d8f6fb3852935ebf",
     "subject": "cbi-atg",
     "predicate": "travel_usa",
     "value": {
@@ -709,9 +621,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "State Department VWP list and applicable issuance suspensions. Exceptions depend on individual circumstances.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -722,7 +634,7 @@
   },
   {
     "id": "cbi-atg-travel-can",
-    "revisionId": "cbi-atg-travel-can-560a316fc9860aa2",
+    "revisionId": "cbi-atg-travel-can-ae641791cdb3a805",
     "subject": "cbi-atg",
     "predicate": "travel_can",
     "value": {
@@ -739,9 +651,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IRCC entry list and air eTA criteria. Preserve document, travel mode and status conditions.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -752,7 +664,7 @@
   },
   {
     "id": "cbi-atg-travel-schengen-short-stay",
-    "revisionId": "cbi-atg-travel-schengen-short-stay-73a303c7ebafb3ad",
+    "revisionId": "cbi-atg-travel-schengen-short-stay-b7573b14a279bd70",
     "subject": "cbi-atg",
     "predicate": "travel_schengen_short_stay",
     "value": {
@@ -769,9 +681,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "EU 2018/1806 annexes and qualifying footnotes. Separate visa policy from document recognition.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -782,7 +694,7 @@
   },
   {
     "id": "cbi-atg-cost-0",
-    "revisionId": "cbi-atg-cost-0-d8372f75a2ebdf36",
+    "revisionId": "cbi-atg-cost-0-13826f90a8eb934a",
     "subject": "cbi-atg",
     "predicate": "cost_0",
     "value": {
@@ -807,9 +719,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -817,7 +729,7 @@
   },
   {
     "id": "cbi-atg-cost-1",
-    "revisionId": "cbi-atg-cost-1-3589be1e521d232e",
+    "revisionId": "cbi-atg-cost-1-55d7562a52e04500",
     "subject": "cbi-atg",
     "predicate": "cost_1",
     "value": {
@@ -847,9 +759,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -857,7 +769,7 @@
   },
   {
     "id": "cbi-atg-cost-2",
-    "revisionId": "cbi-atg-cost-2-33ba7871dd24b98c",
+    "revisionId": "cbi-atg-cost-2-6a9b01f74ca68bd4",
     "subject": "cbi-atg",
     "predicate": "cost_2",
     "value": {
@@ -882,9 +794,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -892,7 +804,7 @@
   },
   {
     "id": "cbi-atg-cost-18",
-    "revisionId": "cbi-atg-cost-18-afdbec06e942127e",
+    "revisionId": "cbi-atg-cost-18-4a9aacdfd7675c5a",
     "subject": "cbi-atg",
     "predicate": "cost_18",
     "value": {
@@ -917,9 +829,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -927,7 +839,7 @@
   },
   {
     "id": "cbi-atg-cost-19",
-    "revisionId": "cbi-atg-cost-19-85dd76ada8f26776",
+    "revisionId": "cbi-atg-cost-19-54c647563697f76e",
     "subject": "cbi-atg",
     "predicate": "cost_19",
     "value": {
@@ -957,9 +869,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -967,7 +879,7 @@
   },
   {
     "id": "cbi-atg-cost-20",
-    "revisionId": "cbi-atg-cost-20-0b04811737fd9a05",
+    "revisionId": "cbi-atg-cost-20-2ddf947eafde1668",
     "subject": "cbi-atg",
     "predicate": "cost_20",
     "value": {
@@ -992,9 +904,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -1002,7 +914,7 @@
   },
   {
     "id": "cbi-atg-cost-21",
-    "revisionId": "cbi-atg-cost-21-00eb1e9b839ed3a4",
+    "revisionId": "cbi-atg-cost-21-a116ffb344154b6d",
     "subject": "cbi-atg",
     "predicate": "cost_21",
     "value": {
@@ -1027,9 +939,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -1057,7 +969,7 @@
         "cbi-real-estate-due-diligence",
         "citizenship-and-travel-policy-risk"
       ],
-      "checked": "2026-10-23"
+      "checked": "2026-12-20"
     },
     "verification": "partial",
     "valueStatus": "known",
@@ -1074,14 +986,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-23",
-    "reviewDueAt": "2026-11-06",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-23",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-atg-editorial-update-5cce7d1fe984d3f8"
+    "revisionId": "cbi-atg-editorial-update-50abff32f4c5dbab"
   },
   {
     "id": "cbi-atg-dated-single-fee-7",
@@ -1109,14 +1021,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-atg-dated-single-fee-7-4605cce1f35c0196"
+    "revisionId": "cbi-atg-dated-single-fee-7-ff8c0e81380e4cf9"
   },
   {
     "id": "cbi-atg-scenario-item-32",
@@ -1146,21 +1058,21 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-atg-scenario-item-32-8a264cd56400c3af"
+    "revisionId": "cbi-atg-scenario-item-32-8b154c08a0156362"
   },
   {
     "id": "cbi-atg-obligations",
     "subject": "cbi-atg",
     "predicate": "obligations",
     "value": {
-      "checked": "2026-10-25",
+      "checked": "2026-12-20",
       "afterApproval": [
         {
           "label": "Visits and citizenship retention",
@@ -1256,30 +1168,30 @@
         "scope": "Independent CBI primary-source review from 25 October 2026; older claims retain their own review dates."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-24",
-    "reviewMethod": "Migrated current independently reviewed CBI original factual compilation; primary document locators and scope retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [
       "Partial research; unresolved operational applicability, appointments, charges and document duties remain explicit."
     ],
-    "revisionId": "cbi-atg-obligations-ca986e8902c0462a"
+    "revisionId": "cbi-atg-obligations-fe80fb78998a3695"
   },
   {
     "id": "cbi-atg-editorial-transition",
-    "revisionId": "cbi-atg-editorial-transition-5fa6bda879a6d8a5",
+    "revisionId": "cbi-atg-editorial-transition-f6c28e70b03176d8",
     "subject": "cbi-atg",
     "predicate": "editorial_update",
     "value": {
-      "checked": "2026-11-14",
+      "checked": "2026-12-20",
       "items": [
         {
-          "label": "Government transition position",
-          "text": "In the Independence address dated 1 November 2026, Prime Minister Gaston Browne states that the EU formally requested phase-out of Antigua and Barbuda’s CBI programme by June 2028, putting Schengen visa-free access at risk. The address says the government is negotiating and seeking mutually acceptable solutions. The address is not a final closure agreement, an application cutoff or an actual visa suspension. It does not establish acceptance of a different transition date.",
-          "source": "transition-ag-address",
-          "checked": "2026-11-14"
+          "label": "Agreed timetable",
+          "text": "Antigua and Barbuda agreed an extended timetable. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030. This does not establish a change to destination entry rules.",
+          "source": "transition-ag-timetable",
+          "checked": "2026-12-20"
         },
         {
           "label": "Property and exit conditions",
@@ -1306,9 +1218,9 @@
     ],
     "evidence": [
       {
-        "sourceId": "transition-ag-address",
-        "locator": "PDF pages 4–5: EU June 2028 request, Schengen risk and continuing negotiations.",
-        "scope": "Primary-source statement and its express limits."
+        "sourceId": "transition-ag-timetable",
+        "locator": "Intake, processing and termination paragraphs of 2026-11-26 notice.",
+        "scope": "Antigua and Barbuda agreed an extended timetable."
       },
       {
         "sourceId": "update-ag-property",
@@ -1321,10 +1233,10 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates. New primary transition item reviewed on 14 November; inherited items keep their own dated scope and partial verification.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CIU contribution and processing tables, five-year renewal form and 26 November timetable. Property holds allow an approved substitution.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [

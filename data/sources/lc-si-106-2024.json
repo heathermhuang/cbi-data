@@ -15,14 +15,14 @@
     "rationale": "Review exact legal/operational scope; retrieval cannot refresh the factual review."
   },
   "retrieval": {
-    "retrievedAt": "2026-11-24T13:21:47Z",
-    "lastAttempt": "2026-11-24T13:21:47Z",
-    "method": "original_document_and_sha256",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "official_pdf_read",
     "health": "available",
     "hash": "bb9651620a3559363099bed6880d72710389765da23995099859733ab640ce9f"
   },
   "reviewObservation": {
-    "date": "2026-11-24",
-    "method": "Reviewed regulation 5 and the new Schedule 2 paragraph 1 for the NEF minimum."
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   }
 }

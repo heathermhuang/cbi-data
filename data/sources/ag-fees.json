@@ -11,18 +11,18 @@
     "basis": "Original compilation; no upstream republication licence asserted"
   },
   "retrieval": {
-    "retrievedAt": "2026-11-24T13:21:47Z",
-    "lastAttempt": "2026-11-24T13:21:47Z",
-    "method": "original_document_and_sha256",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "public_page_read",
     "health": "available",
-    "hash": "0984b41f98ba8438bdd312eae84173d155ad8e97e2d1b65bf173e583bfc1bba3"
+    "hash": "e320496c4d21e64659db9f7da9518d76113264acf08517701b63cb2e224b70d6"
   },
   "manualReview": {
     "intervalDays": 14,
     "rationale": "Review exact claim and source applicability; retrieval success alone cannot refresh claims."
   },
   "reviewObservation": {
-    "date": "2026-11-24",
-    "method": "Reviewed the NDF and UWI charges, age bands and passport fees for the six-person household example."
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   }
 }

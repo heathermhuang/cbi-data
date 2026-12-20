@@ -1,7 +1,7 @@
 [
   {
     "id": "cbi-kna-capital",
-    "revisionId": "cbi-kna-capital-a7cb981c3a348d98",
+    "revisionId": "cbi-kna-capital-5092f94a8cf7b767",
     "subject": "cbi-kna",
     "predicate": "capital",
     "value": "US$250,000 SISC contribution",
@@ -15,9 +15,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -25,7 +25,7 @@
   },
   {
     "id": "cbi-kna-capitalType",
-    "revisionId": "cbi-kna-capitalType-9c02e9ca413c24b5",
+    "revisionId": "cbi-kna-capitalType-39a34baacf414e1d",
     "subject": "cbi-kna",
     "predicate": "capitalType",
     "value": "Non-refundable contribution",
@@ -37,36 +37,11 @@
         "sourceId": "skn",
         "locator": "US$250,000 main applicant or family of four; interview and due diligence.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-biometric",
-        "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -74,7 +49,7 @@
   },
   {
     "id": "cbi-kna-hold",
-    "revisionId": "cbi-kna-hold-073cb376b8e96ce8",
+    "revisionId": "cbi-kna-hold-fbb60653c24051ab",
     "subject": "cbi-kna",
     "predicate": "hold",
     "value": "Contribution unrecoverable; approved investment alternatives exist",
@@ -88,34 +63,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "skn-biometric",
         "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -123,7 +78,7 @@
   },
   {
     "id": "cbi-kna-presence",
-    "revisionId": "cbi-kna-presence-03934ed3ec7ae928",
+    "revisionId": "cbi-kna-presence-7e7aef0b4c830355",
     "subject": "cbi-kna",
     "predicate": "presence",
     "value": "Mandatory biometric appointment at an approved collection centre.",
@@ -137,34 +92,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "skn-biometric",
         "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -172,7 +107,7 @@
   },
   {
     "id": "cbi-kna-family",
-    "revisionId": "cbi-kna-family-843b91714fd0efec",
+    "revisionId": "cbi-kna-family-185ad3ebaaa4269a",
     "subject": "cbi-kna",
     "predicate": "family",
     "value": "US$250,000 main applicant or family up to 4",
@@ -186,34 +121,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "skn-biometric",
         "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -234,16 +149,6 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "skn-fees",
         "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
@@ -259,28 +164,23 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "transition-skn-address",
-        "locator": "18:55–21:08: wind-down decision, negotiated timeline, existing lawful citizens and final application date.",
-        "scope": "Dated announced government position only; not a final closure instrument or travel guarantee."
-      },
-      {
         "sourceId": "transition-skn-timetable",
         "locator": "Application cutoff and processing paragraph in 26 November PMO statement",
         "scope": "Government-confirmed dated timetable; no approval, delivery or destination-entry guarantee."
       }
     ],
-    "reviewedAt": "2026-11-27",
-    "reviewDueAt": "2026-12-04",
-    "reviewMethod": "Original PMO statement published by SKNIS read for the application cutoff and processing timetable. Other facts retain their source dates.",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-11-27",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-caveat-f3bfe75f67e63bcb"
+    "revisionId": "cbi-kna-caveat-b17ddc2641091f33"
   },
   {
     "id": "cbi-kna-alert",
-    "revisionId": "cbi-kna-alert-846da9835dbb2509",
+    "revisionId": "cbi-kna-alert-57058747fd553958",
     "subject": "cbi-kna",
     "predicate": "alert",
     "value": "",
@@ -292,36 +192,11 @@
         "sourceId": "skn",
         "locator": "US$250,000 main applicant or family of four; interview and due diligence.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-biometric",
-        "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -329,7 +204,7 @@
   },
   {
     "id": "cbi-kna-processing",
-    "revisionId": "cbi-kna-processing-28df097c96358b53",
+    "revisionId": "cbi-kna-processing-1029cb5a7c56d731",
     "subject": "cbi-kna",
     "predicate": "processing",
     "value": "120–180 days to approval in principle (CIU target)",
@@ -341,36 +216,11 @@
         "sourceId": "skn",
         "locator": "US$250,000 main applicant or family of four; interview and due diligence.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-biometric",
-        "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -378,7 +228,7 @@
   },
   {
     "id": "cbi-kna-presenceShort",
-    "revisionId": "cbi-kna-presenceShort-857cc56aa2f4914f",
+    "revisionId": "cbi-kna-presenceShort-1cc066a048e77346",
     "subject": "cbi-kna",
     "predicate": "presenceShort",
     "value": "Biometrics appointment required",
@@ -392,34 +242,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "skn-biometric",
         "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -427,7 +257,7 @@
   },
   {
     "id": "cbi-kna-feeNote",
-    "revisionId": "cbi-kna-feeNote-323cb39ce2e82b96",
+    "revisionId": "cbi-kna-feeNote-c47351464d156c58",
     "subject": "cbi-kna",
     "predicate": "feeNote",
     "value": "Standard biometric fees are counted. A 10% discount requires qualifying bookings AND enrolment by 31 December 2026 and is not assumed. Agent, document and any unlisted charges remain extra.",
@@ -436,39 +266,14 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "skn",
-        "locator": "US$250,000 main applicant or family of four; interview and due diligence.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "skn-biometric",
         "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -489,18 +294,18 @@
         "scope": "Government-confirmed dated timetable; no approval, delivery or destination-entry guarantee."
       }
     ],
-    "reviewedAt": "2026-11-27",
-    "reviewDueAt": "2026-12-04",
-    "reviewMethod": "Original PMO statement published by SKNIS read for the application cutoff and processing timetable. Other facts retain their source dates.",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-11-27",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-keyNote-d7c8ea06e94a7264"
+    "revisionId": "cbi-kna-keyNote-4c03c37f5a77fa2c"
   },
   {
     "id": "cbi-kna-familyScenario",
-    "revisionId": "cbi-kna-familyScenario-7602b70504589e95",
+    "revisionId": "cbi-kna-familyScenario-ba3b54b74805dde7",
     "subject": "cbi-kna",
     "predicate": "familyScenario",
     "value": "Principal, spouse and two children aged under 12; qualifying family only.",
@@ -512,36 +317,11 @@
         "sourceId": "skn",
         "locator": "US$250,000 main applicant or family of four; interview and due diligence.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-biometric",
-        "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -549,7 +329,7 @@
   },
   {
     "id": "cbi-kna-passportDelivery",
-    "revisionId": "cbi-kna-passportDelivery-bfec06a90230c467",
+    "revisionId": "cbi-kna-passportDelivery-8a619b9ced0d94b7",
     "subject": "cbi-kna",
     "predicate": "passportDelivery",
     "value": "No independently verified end-to-end passport delivery time",
@@ -561,36 +341,11 @@
         "sourceId": "skn",
         "locator": "US$250,000 main applicant or family of four; interview and due diligence.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-biometric",
-        "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -598,7 +353,7 @@
   },
   {
     "id": "cbi-kna-routeType",
-    "revisionId": "cbi-kna-routeType-a68bbb4149729e87",
+    "revisionId": "cbi-kna-routeType-8567d2fe07470582",
     "subject": "cbi-kna",
     "predicate": "routeType",
     "value": "Contribution",
@@ -610,36 +365,11 @@
         "sourceId": "skn",
         "locator": "US$250,000 main applicant or family of four; interview and due diligence.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-biometric",
-        "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -647,7 +377,7 @@
   },
   {
     "id": "cbi-kna-amount",
-    "revisionId": "cbi-kna-amount-44cf98220d528546",
+    "revisionId": "cbi-kna-amount-a937e09c764db700",
     "subject": "cbi-kna",
     "predicate": "amount",
     "value": {
@@ -664,9 +394,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -674,7 +404,7 @@
   },
   {
     "id": "cbi-kna-family-amount",
-    "revisionId": "cbi-kna-family-amount-cd2ce8778892f2e0",
+    "revisionId": "cbi-kna-family-amount-1296c47bd995fc5d",
     "subject": "cbi-kna",
     "predicate": "family_amount",
     "value": {
@@ -688,16 +418,6 @@
       {
         "sourceId": "skn",
         "locator": "US$250,000 main applicant or family of four; interview and due diligence.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
@@ -716,9 +436,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -728,7 +448,7 @@
   },
   {
     "id": "cbi-kna-routes",
-    "revisionId": "cbi-kna-routes-865e2956c9b8602e",
+    "revisionId": "cbi-kna-routes-9c383774d7503276",
     "subject": "cbi-kna",
     "predicate": "routes",
     "value": [
@@ -749,16 +469,6 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "skn-fees",
         "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
@@ -774,9 +484,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -784,7 +494,7 @@
   },
   {
     "id": "cbi-kna-legal-outcome",
-    "revisionId": "cbi-kna-legal-outcome-39ec0149f82befce",
+    "revisionId": "cbi-kna-legal-outcome-6c8224422731a716",
     "subject": "cbi-kna",
     "predicate": "legal_outcome",
     "value": "Citizenship through investment subject to government approval, naturalisation or registration, followed by a separate passport process.",
@@ -796,36 +506,11 @@
         "sourceId": "skn",
         "locator": "US$250,000 main applicant or family of four; interview and due diligence.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-biometric",
-        "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -853,34 +538,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "skn-presence",
-        "locator": "Current page says no mandatory residence to maintain citizenship.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-transition",
-        "locator": "2026 transition and genuine-link framework; physical presence discussed.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-fees",
-        "locator": "Regulation25: USD250 processing per applicant. Contribution-route fees differ from property and public-benefit fees.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "skn-biometric",
         "locator": "Mandatory for new applications from14April2026. Standard fees: principal2500, second adult2000, under16 child1300; conditional10% enrolment-window discount ends31December2026.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "skn-reform",
-        "locator": "Residency reform announced; this announcement does not provide implemented stay-day/cohort rules.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "transition-skn-address",
-        "locator": "18:55–21:08: wind-down decision, negotiated timeline, existing lawful citizens and final application date.",
-        "scope": "Dated announced government position only; not a final closure instrument or travel guarantee."
       },
       {
         "sourceId": "transition-skn-timetable",
@@ -888,9 +548,9 @@
         "scope": "Government-confirmed dated timetable; no approval, delivery or destination-entry guarantee."
       }
     ],
-    "reviewedAt": "2026-11-27",
-    "reviewDueAt": "2026-12-04",
-    "reviewMethod": "Original PMO statement published by SKNIS read for the application cutoff and processing timetable. Other facts retain their source dates.",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-11-27",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -899,11 +559,11 @@
       "Publication of a route is not a successful live application or completed issuance observation.",
       "A government-confirmed timetable is not an approval, passport-delivery guarantee or an actual destination visa suspension."
     ],
-    "revisionId": "cbi-kna-intake-observation-85fa69702addee9c"
+    "revisionId": "cbi-kna-intake-observation-d73c60bf3c613778"
   },
   {
     "id": "cbi-kna-travel-gbr",
-    "revisionId": "cbi-kna-travel-gbr-c81917c3daa5d69b",
+    "revisionId": "cbi-kna-travel-gbr-16d03271e7aeced7",
     "subject": "cbi-kna",
     "predicate": "travel_gbr",
     "value": {
@@ -920,9 +580,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "UK visitor visa-national list, ordinary passports. Check ETA eligibility separately.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -933,7 +593,7 @@
   },
   {
     "id": "cbi-kna-travel-usa",
-    "revisionId": "cbi-kna-travel-usa-df9d4a246ec96816",
+    "revisionId": "cbi-kna-travel-usa-794c61b9870b4860",
     "subject": "cbi-kna",
     "predicate": "travel_usa",
     "value": {
@@ -950,9 +610,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "State Department VWP list and applicable issuance suspensions. Exceptions depend on individual circumstances.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -963,7 +623,7 @@
   },
   {
     "id": "cbi-kna-travel-can",
-    "revisionId": "cbi-kna-travel-can-8afbb972dc8589b0",
+    "revisionId": "cbi-kna-travel-can-766c6b87cf49a496",
     "subject": "cbi-kna",
     "predicate": "travel_can",
     "value": {
@@ -980,9 +640,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IRCC entry list and air eTA criteria. Preserve document, travel mode and status conditions.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -993,7 +653,7 @@
   },
   {
     "id": "cbi-kna-travel-schengen-short-stay",
-    "revisionId": "cbi-kna-travel-schengen-short-stay-bcd35945eb7e0c22",
+    "revisionId": "cbi-kna-travel-schengen-short-stay-d393c151949ff5d0",
     "subject": "cbi-kna",
     "predicate": "travel_schengen_short_stay",
     "value": {
@@ -1010,9 +670,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "EU 2018/1806 annexes and qualifying footnotes. Separate visa policy from document recognition.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -1031,12 +691,12 @@
         {
           "label": "Application sequence",
           "text": "An authorised agent submits the file. The CIU describes approval in principle before the qualifying investment, followed by the citizenship certificate.",
-          "source": "official-skn-process"
+          "source": "skn"
         },
         {
-          "label": "Dated passport-production estimate",
-          "text": "A 2 September 2026 notice described an initial four-to-six-week production period, starting at the later of 1 September or completed biometric enrolment. Delivery and agent charges are separate. Reconfirm the current production window; this is not total application time.",
-          "source": "official-skn-passport"
+          "label": "Passport timing",
+          "source": "skn-biometric",
+          "text": "Confirm enrolment and production timelines with the Citizenship Unit. The application decision window does not establish a current passport delivery time."
         }
       ],
       "agents": "official-skn-agents"
@@ -1046,24 +706,24 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "official-skn-process",
-        "locator": "Agent submission, approval in principle, subsequent qualifying investment and citizenship certificate.",
-        "scope": "Stated dated CBI claim only; no general legal clearance"
+        "sourceId": "skn",
+        "locator": "SISC application steps and decision window",
+        "scope": "Programme application only"
       },
       {
-        "sourceId": "official-skn-passport",
-        "locator": "Initial four-to-six-week passport-production lead time from the later of 1 September 2026 or completed enrolment, and separate delivery costs.",
-        "scope": "Stated dated CBI claim only; no general legal clearance"
+        "sourceId": "skn-biometric",
+        "locator": "Enrolment requirements",
+        "scope": "No current delivery estimate established"
       }
     ],
-    "reviewedAt": "2026-10-21",
-    "reviewDueAt": "2026-11-04",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
-    "observedAt": "2026-10-21",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC steps and biometric terms. Prior production estimate withdrawn pending confirmation.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-process-stages-d814f8abf7fe928a"
+    "revisionId": "cbi-kna-process-stages-3a39972d277f9ba1"
   },
   {
     "id": "cbi-kna-dated-single-fee-0",
@@ -1101,14 +761,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-dated-single-fee-0-f8c7a25b5144dc15"
+    "revisionId": "cbi-kna-dated-single-fee-0-558e7fabc455c6fa"
   },
   {
     "id": "cbi-kna-dated-single-fee-1",
@@ -1146,14 +806,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-dated-single-fee-1-fc0a326598cd4713"
+    "revisionId": "cbi-kna-dated-single-fee-1-bcab4dc9f6af5fa5"
   },
   {
     "id": "cbi-kna-dated-single-fee-2",
@@ -1191,14 +851,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-dated-single-fee-2-2e10a4dbcb551491"
+    "revisionId": "cbi-kna-dated-single-fee-2-2ef8372b99a858db"
   },
   {
     "id": "cbi-kna-scenario-item-27",
@@ -1228,14 +888,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-scenario-item-27-1eb9a9c9ae7d399d"
+    "revisionId": "cbi-kna-scenario-item-27-d804f3af3066043a"
   },
   {
     "id": "cbi-kna-scenario-item-28",
@@ -1265,14 +925,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-scenario-item-28-ec27a1219eb9feac"
+    "revisionId": "cbi-kna-scenario-item-28-8a8e1979302971da"
   },
   {
     "id": "cbi-kna-scenario-item-29",
@@ -1302,14 +962,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-scenario-item-29-421b3aa01b14215f"
+    "revisionId": "cbi-kna-scenario-item-29-0fb876a288bbed70"
   },
   {
     "id": "cbi-kna-scenario-item-30",
@@ -1339,14 +999,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-scenario-item-30-44765252db9ac866"
+    "revisionId": "cbi-kna-scenario-item-30-21fd66221e8e4ca9"
   },
   {
     "id": "cbi-kna-scenario-item-31",
@@ -1376,14 +1036,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-scenario-item-31-7da38ef57a29302d"
+    "revisionId": "cbi-kna-scenario-item-31-100378e10146ce55"
   },
   {
     "id": "cbi-kna-scenario-item-32",
@@ -1413,14 +1073,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-scenario-item-32-f40841bf32f3980d"
+    "revisionId": "cbi-kna-scenario-item-32-289e43857c1cb53b"
   },
   {
     "id": "cbi-kna-scenario-item-33",
@@ -1450,14 +1110,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-scenario-item-33-d85a4271fea760f5"
+    "revisionId": "cbi-kna-scenario-item-33-396e8dfb8366517b"
   },
   {
     "id": "cbi-kna-scenario-item-34",
@@ -1487,21 +1147,21 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-kna-scenario-item-34-d7a82a3a88d08046"
+    "revisionId": "cbi-kna-scenario-item-34-02a97adf185ab852"
   },
   {
     "id": "cbi-kna-editorial-transition",
     "subject": "cbi-kna",
     "predicate": "editorial_update",
     "value": {
-      "checked": "2026-11-27",
+      "checked": "2026-12-20",
       "items": [
         {
           "label": "Government-confirmed application cutoff",
@@ -1521,25 +1181,20 @@
     ],
     "evidence": [
       {
-        "sourceId": "transition-skn-address",
-        "locator": "18:55–21:08: wind-down decision, negotiated timeline, existing lawful citizens and final application date.",
-        "scope": "Primary-source statement and its express limits."
-      },
-      {
         "sourceId": "transition-skn-timetable",
         "locator": "Application cutoff and processing paragraph in 26 November PMO statement",
         "scope": "Government-confirmed dated timetable; no approval, delivery or destination-entry guarantee."
       }
     ],
-    "reviewedAt": "2026-11-27",
-    "reviewDueAt": "2026-12-04",
-    "reviewMethod": "Original PMO statement published by SKNIS read for the application cutoff and processing timetable. Other facts retain their source dates.",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "SISC terms, statutory regulation 25, biometric tariff and PMO timetable. No discount assumed or current passport delivery estimate established.",
     "observedAt": "2026-11-27",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [
       "No approval, passport-delivery or future destination-entry guarantee."
     ],
-    "revisionId": "cbi-kna-editorial-transition-1906dbef53ac3223"
+    "revisionId": "cbi-kna-editorial-transition-bb109d1a27e5a037"
   }
 ]

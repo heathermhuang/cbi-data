@@ -1,7 +1,7 @@
 [
   {
     "id": "cbi-slv-capital",
-    "revisionId": "cbi-slv-capital-c61814f57c22c246",
+    "revisionId": "cbi-slv-capital-6dc5c54852824c45",
     "subject": "cbi-slv",
     "predicate": "capital",
     "value": "US$1,000,000 in BTC or USDt",
@@ -15,9 +15,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -25,7 +25,7 @@
   },
   {
     "id": "cbi-slv-capitalType",
-    "revisionId": "cbi-slv-capitalType-45d9e112c4b0cf00",
+    "revisionId": "cbi-slv-capitalType-86a94e34b82540ed",
     "subject": "cbi-slv",
     "predicate": "capitalType",
     "value": "Programme payment / contribution",
@@ -39,9 +39,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -49,7 +49,7 @@
   },
   {
     "id": "cbi-slv-hold",
-    "revisionId": "cbi-slv-hold-e2737e838cbbe48c",
+    "revisionId": "cbi-slv-hold-e85edf995fec6349",
     "subject": "cbi-slv",
     "predicate": "hold",
     "value": "Payment after evaluation; US$999 deposit credited",
@@ -63,9 +63,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -73,7 +73,7 @@
   },
   {
     "id": "cbi-slv-presence",
-    "revisionId": "cbi-slv-presence-94c3a751e31f96e2",
+    "revisionId": "cbi-slv-presence-1f216376c9255f24",
     "subject": "cbi-slv",
     "predicate": "presence",
     "value": "Naturalisation must be authorised before passport; no guaranteed date in cited terms",
@@ -87,9 +87,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -97,7 +97,7 @@
   },
   {
     "id": "cbi-slv-family",
-    "revisionId": "cbi-slv-family-f628ef97f1c6ec67",
+    "revisionId": "cbi-slv-family-b61a50b2e97647d5",
     "subject": "cbi-slv",
     "predicate": "family",
     "value": "Principal, spouse and children under 18 may share the USD 1 m programme application. Portal states USD 999 administration per family member; the exact fee scope requires clarification.",
@@ -111,9 +111,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -121,7 +121,7 @@
   },
   {
     "id": "cbi-slv-caveat",
-    "revisionId": "cbi-slv-caveat-f927dc4b087acec9",
+    "revisionId": "cbi-slv-caveat-f3b6f9d5cdd39b3b",
     "subject": "cbi-slv",
     "predicate": "caveat",
     "value": "Portal offers 1,000 participants annually. Programme payment does not by itself confer nationality; eligibility and cryptocurrency payment rules apply.",
@@ -135,9 +135,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -145,7 +145,7 @@
   },
   {
     "id": "cbi-slv-alert",
-    "revisionId": "cbi-slv-alert-af3fa1063f2f8b10",
+    "revisionId": "cbi-slv-alert-8efa6f04b80dbc02",
     "subject": "cbi-slv",
     "predicate": "alert",
     "value": "",
@@ -159,9 +159,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -169,7 +169,7 @@
   },
   {
     "id": "cbi-slv-processing",
-    "revisionId": "cbi-slv-processing-1896e73513b96714",
+    "revisionId": "cbi-slv-processing-fbddec287019183e",
     "subject": "cbi-slv",
     "predicate": "processing",
     "value": "Up to 6 weeks: application approval target",
@@ -183,9 +183,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -193,7 +193,7 @@
   },
   {
     "id": "cbi-slv-presenceShort",
-    "revisionId": "cbi-slv-presenceShort-1906565bca5628e8",
+    "revisionId": "cbi-slv-presenceShort-a27148d81011c6bf",
     "subject": "cbi-slv",
     "predicate": "presenceShort",
     "value": "Naturalisation approval required",
@@ -207,9 +207,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -217,7 +217,7 @@
   },
   {
     "id": "cbi-slv-feeNote",
-    "revisionId": "cbi-slv-feeNote-a0ae4cb4bc7a44b0",
+    "revisionId": "cbi-slv-feeNote-b8981d1b6a95ceba",
     "subject": "cbi-slv",
     "predicate": "feeNote",
     "value": "The official page lists US$999 administration per family member; no derived all-in family quote is published here.",
@@ -231,9 +231,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -241,7 +241,7 @@
   },
   {
     "id": "cbi-slv-keyNote",
-    "revisionId": "cbi-slv-keyNote-e153aa01432d82c7",
+    "revisionId": "cbi-slv-keyNote-67710b5a41f601e3",
     "subject": "cbi-slv",
     "predicate": "keyNote",
     "value": "Application approval, payment and naturalisation are separate stages.",
@@ -255,9 +255,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -265,7 +265,7 @@
   },
   {
     "id": "cbi-slv-familyScenario",
-    "revisionId": "cbi-slv-familyScenario-b5ff4925ff2067fb",
+    "revisionId": "cbi-slv-familyScenario-f9d1c6aa208a8d81",
     "subject": "cbi-slv",
     "predicate": "familyScenario",
     "value": "Principal, spouse and two children aged under 12; qualifying family only.",
@@ -279,9 +279,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -289,7 +289,7 @@
   },
   {
     "id": "cbi-slv-passportDelivery",
-    "revisionId": "cbi-slv-passportDelivery-701701887026abb7",
+    "revisionId": "cbi-slv-passportDelivery-9f3e1e9b89874e93",
     "subject": "cbi-slv",
     "predicate": "passportDelivery",
     "value": "No independently verified end-to-end passport delivery time",
@@ -303,9 +303,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -313,7 +313,7 @@
   },
   {
     "id": "cbi-slv-routeType",
-    "revisionId": "cbi-slv-routeType-2920ca646e556bef",
+    "revisionId": "cbi-slv-routeType-a05a70bc910903d6",
     "subject": "cbi-slv",
     "predicate": "routeType",
     "value": "Contribution",
@@ -327,9 +327,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -337,7 +337,7 @@
   },
   {
     "id": "cbi-slv-amount",
-    "revisionId": "cbi-slv-amount-75f93feceff5f8b7",
+    "revisionId": "cbi-slv-amount-66bbbabc6ac8e982",
     "subject": "cbi-slv",
     "predicate": "amount",
     "value": {
@@ -354,9 +354,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -364,7 +364,7 @@
   },
   {
     "id": "cbi-slv-family-amount",
-    "revisionId": "cbi-slv-family-amount-172623274064d7a8",
+    "revisionId": "cbi-slv-family-amount-e655a730c02ca8de",
     "subject": "cbi-slv",
     "predicate": "family_amount",
     "value": {
@@ -381,9 +381,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -393,7 +393,7 @@
   },
   {
     "id": "cbi-slv-routes",
-    "revisionId": "cbi-slv-routes-8189ce5c69ff216e",
+    "revisionId": "cbi-slv-routes-1cf8dd9dd2675503",
     "subject": "cbi-slv",
     "predicate": "routes",
     "value": [
@@ -414,9 +414,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -424,7 +424,7 @@
   },
   {
     "id": "cbi-slv-legal-outcome",
-    "revisionId": "cbi-slv-legal-outcome-8922b2bb7e7e4659",
+    "revisionId": "cbi-slv-legal-outcome-c6c041984525fd61",
     "subject": "cbi-slv",
     "predicate": "legal_outcome",
     "value": "Citizenship through investment subject to government approval, naturalisation or registration, followed by a separate passport process.",
@@ -438,9 +438,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -448,7 +448,7 @@
   },
   {
     "id": "cbi-slv-intake-observation",
-    "revisionId": "cbi-slv-intake-observation-32a17da85df497ea",
+    "revisionId": "cbi-slv-intake-observation-6f36e3026284624c",
     "subject": "cbi-slv",
     "predicate": "intake_observation",
     "value": {
@@ -467,9 +467,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-20",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -480,7 +480,7 @@
   },
   {
     "id": "cbi-slv-travel-gbr",
-    "revisionId": "cbi-slv-travel-gbr-cf900b3a10c0a998",
+    "revisionId": "cbi-slv-travel-gbr-7987a5826f63b35c",
     "subject": "cbi-slv",
     "predicate": "travel_gbr",
     "value": {
@@ -497,9 +497,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "UK visitor visa-national list, ordinary passports. Check ETA eligibility separately.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -510,7 +510,7 @@
   },
   {
     "id": "cbi-slv-travel-usa",
-    "revisionId": "cbi-slv-travel-usa-7d529689e0ffbec0",
+    "revisionId": "cbi-slv-travel-usa-af206615d5b12d0b",
     "subject": "cbi-slv",
     "predicate": "travel_usa",
     "value": {
@@ -527,9 +527,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "State Department VWP list and applicable issuance suspensions. Exceptions depend on individual circumstances.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -540,7 +540,7 @@
   },
   {
     "id": "cbi-slv-travel-can",
-    "revisionId": "cbi-slv-travel-can-ba10c79b25e15a8a",
+    "revisionId": "cbi-slv-travel-can-ff59398165058822",
     "subject": "cbi-slv",
     "predicate": "travel_can",
     "value": {
@@ -557,9 +557,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IRCC entry list and air eTA criteria. Preserve document, travel mode and status conditions.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -570,7 +570,7 @@
   },
   {
     "id": "cbi-slv-travel-schengen-short-stay",
-    "revisionId": "cbi-slv-travel-schengen-short-stay-b36b5be95b797070",
+    "revisionId": "cbi-slv-travel-schengen-short-stay-275a69d0f3897bb0",
     "subject": "cbi-slv",
     "predicate": "travel_schengen_short_stay",
     "value": {
@@ -587,9 +587,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "EU 2018/1806 annexes and qualifying footnotes. Separate visa policy from document recognition.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -603,7 +603,7 @@
     "subject": "cbi-slv",
     "predicate": "editorial_update",
     "value": {
-      "checked": "2026-10-24",
+      "checked": "2026-12-20",
       "guides": [],
       "timingSummary": "Up to 6 weeks: application approval target",
       "items": [
@@ -624,14 +624,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-24",
-    "reviewDueAt": "2026-11-07",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-24",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-slv-editorial-update-551eba37e62248d3"
+    "revisionId": "cbi-slv-editorial-update-73ec8367fa51f5a2"
   },
   {
     "id": "cbi-slv-scenario-item-24",
@@ -661,14 +661,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-24",
-    "reviewDueAt": "2026-11-07",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-slv-scenario-item-24-645dd96181a83d9f"
+    "revisionId": "cbi-slv-scenario-item-24-9cf10cea700551fe"
   },
   {
     "id": "cbi-slv-scenario-item-25",
@@ -698,13 +698,13 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-24",
-    "reviewDueAt": "2026-11-07",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Official portal FAQ on payment, family administration, initial approval and separate naturalisation. No comprehensive family quote.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-slv-scenario-item-25-f6ff802aaa27d3fb"
+    "revisionId": "cbi-slv-scenario-item-25-95f03112185303a1"
   }
 ]

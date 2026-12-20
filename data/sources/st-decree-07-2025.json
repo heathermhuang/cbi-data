@@ -15,14 +15,14 @@
     "rationale": "Review exact legal/operational scope; retrieval cannot refresh the factual review."
   },
   "retrieval": {
-    "retrievedAt": "2026-11-24T13:21:47Z",
-    "lastAttempt": "2026-11-24T13:21:47Z",
-    "method": "original_document_and_sha256",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "official_pdf_read",
     "health": "available",
     "hash": "0377d0c9b7542771d33dbfab51be3528297d56ad2b2d67e61a1e6b648d846fbc"
   },
   "reviewObservation": {
-    "date": "2026-11-24",
-    "method": "Reviewed annex I paragraphs 2 and 3 for the fund contribution and per-application screening and processing fee."
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   }
 }

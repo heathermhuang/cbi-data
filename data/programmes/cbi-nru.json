@@ -22,7 +22,7 @@
       "label": "Treasury contribution",
       "classification": "contribution",
       "amountClaimId": "cbi-nru-routes",
-      "conditions": "Temporary 2026 offer; non-refundable"
+      "conditions": "Temporary contribution. The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing."
     }
   ],
   "fields": {
@@ -175,7 +175,7 @@
   },
   "qualifications": [
     "Published single-applicant government items total US$102,700 before agent/document costs: 90 k + 5 k + 6 k + 1.2 k + 0.5 k. Recheck tariff after offer expiry.",
-    "Offer expires 31 December 2026. Benefactor, agent, document and any additional charges excluded.",
+    "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Benefactor, agent, document and additional charges excluded.",
     "No independently verified end-to-end passport delivery time"
   ]
 }

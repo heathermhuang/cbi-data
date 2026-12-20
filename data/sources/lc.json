@@ -11,18 +11,18 @@
     "basis": "Original compilation; no upstream republication licence asserted"
   },
   "retrieval": {
-    "retrievedAt": "2026-11-24T13:21:47Z",
-    "lastAttempt": "2026-11-24T13:21:47Z",
-    "method": "original_document_and_sha256",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "public_page_read",
     "health": "available",
-    "hash": "ec25413b67a6585baeeb5c493646667c694ab68b25cb2ed9be43f1bf7725390c"
+    "hash": "ed36c9d2f587de6f9e282bd20158a9fd8bd0245eb490a30a156848bb8836479d"
   },
   "manualReview": {
     "intervalDays": 14,
     "rationale": "Review exact claim and source applicability; retrieval success alone cannot refresh claims."
   },
   "reviewObservation": {
-    "date": "2026-11-24",
-    "method": "Reviewed the NEF investment and application processing and due diligence fee sections only."
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   }
 }

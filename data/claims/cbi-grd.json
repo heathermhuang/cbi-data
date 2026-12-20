@@ -1,7 +1,7 @@
 [
   {
     "id": "cbi-grd-capital",
-    "revisionId": "cbi-grd-capital-262576e972dbd19a",
+    "revisionId": "cbi-grd-capital-2678c1810e6554d5",
     "subject": "cbi-grd",
     "predicate": "capital",
     "value": "US$235,000 NTF contribution",
@@ -15,9 +15,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -25,7 +25,7 @@
   },
   {
     "id": "cbi-grd-capitalType",
-    "revisionId": "cbi-grd-capitalType-1d8ca934821cba22",
+    "revisionId": "cbi-grd-capitalType-f93c8c599bdc5002",
     "subject": "cbi-grd",
     "predicate": "capitalType",
     "value": "Non-refundable contribution",
@@ -39,9 +39,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -49,7 +49,7 @@
   },
   {
     "id": "cbi-grd-hold",
-    "revisionId": "cbi-grd-hold-b7e046e80c6f8054",
+    "revisionId": "cbi-grd-hold-fdf7339f8e7f3d2a",
     "subject": "cbi-grd",
     "predicate": "hold",
     "value": "Approved property/project alternatives; confirm applicable hold",
@@ -63,9 +63,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -73,10 +73,10 @@
   },
   {
     "id": "cbi-grd-presence",
-    "revisionId": "cbi-grd-presence-58d72d1fdd737415",
+    "revisionId": "cbi-grd-presence-11b85ad091924645",
     "subject": "cbi-grd",
     "predicate": "presence",
-    "value": "A secondary report describes deferral of planned residence commencement; current duties and applicant-cohort applicability have not been verified against the circular.",
+    "value": "Current residence requirements and affected applicant cohorts require separate confirmation from IMA.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
@@ -87,17 +87,17 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
-    "observedAt": "2026-10-13",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-grd-family",
-    "revisionId": "cbi-grd-family-3a78c16d33911489",
+    "revisionId": "cbi-grd-family-4902b05aa48087b4",
     "subject": "cbi-grd",
     "predicate": "family",
     "value": "US$235,000 standard family up to 4; certain relatives cost extra",
@@ -111,9 +111,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -121,36 +121,36 @@
   },
   {
     "id": "cbi-grd-caveat",
-    "revisionId": "cbi-grd-caveat-9acb40cda462ff9b",
+    "revisionId": "cbi-grd-caveat-e5252c90db61dc58",
     "subject": "cbi-grd",
     "predicate": "caveat",
-    "value": "Official fiscal review identifies EU phase-out pressure and revenue risk. Residence change is based on specialist reporting of an IMA circular; obtain the circular for current obligations.",
+    "value": "Grenada is discussing an EU proposal. The dates are proposed, not agreed. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030. Current residence requirements and affected applicant cohorts require separate confirmation from IMA.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
       {
+        "sourceId": "transition-gd-proposal",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-01 notice.",
+        "scope": "Grenada is discussing an EU proposal. The dates are proposed, not agreed."
+      },
+      {
         "sourceId": "gd",
         "locator": "NTF US$235,000; approved-project investment options; fees, interview and personal requirements.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "transition-gd-fiscal-review",
-        "locator": "Printed pages 54–55 (PDF pages 54–55), section 12.1.2: EU phase-out pressure, due diligence, ECCIRA and diversification.",
-        "scope": "Dated announced government position only; not a final closure instrument or travel guarantee."
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-grd-alert",
-    "revisionId": "cbi-grd-alert-ecf0bd2274776dfb",
+    "revisionId": "cbi-grd-alert-cd48843dfc8bf183",
     "subject": "cbi-grd",
     "predicate": "alert",
     "value": "",
@@ -164,9 +164,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -174,7 +174,7 @@
   },
   {
     "id": "cbi-grd-processing",
-    "revisionId": "cbi-grd-processing-d7bb343f587bd2f9",
+    "revisionId": "cbi-grd-processing-c0676c35d2dc0ea8",
     "subject": "cbi-grd",
     "predicate": "processing",
     "value": "Not published here",
@@ -188,9 +188,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -198,7 +198,7 @@
   },
   {
     "id": "cbi-grd-presenceShort",
-    "revisionId": "cbi-grd-presenceShort-1a5b2adba7e7fe72",
+    "revisionId": "cbi-grd-presenceShort-2e4c7d8d77d16957",
     "subject": "cbi-grd",
     "predicate": "presenceShort",
     "value": "Current presence terms unconfirmed",
@@ -212,9 +212,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -222,7 +222,7 @@
   },
   {
     "id": "cbi-grd-feeNote",
-    "revisionId": "cbi-grd-feeNote-29b2c16b4b1a0c88",
+    "revisionId": "cbi-grd-feeNote-fa546f475ae959c6",
     "subject": "cbi-grd",
     "predicate": "feeNote",
     "value": "Based on the programme fee table: USD 5,000 diligence plus USD 1,000 interview per adult. Another agency FAQ groups diligence differently. Passport, document, sponsor-interview and agent charges can remain extra.",
@@ -236,9 +236,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -246,31 +246,31 @@
   },
   {
     "id": "cbi-grd-keyNote",
-    "revisionId": "cbi-grd-keyNote-dd95d72b5feefc2b",
+    "revisionId": "cbi-grd-keyNote-7c2df7d7a9505333",
     "subject": "cbi-grd",
     "predicate": "keyNote",
-    "value": "Official fiscal review identifies EU phase-out pressure and revenue risk.",
+    "value": "Grenada is discussing an EU proposal. The dates are proposed, not agreed. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "transition-gd-fiscal-review",
-        "locator": "Printed pages 54–55 (PDF pages 54–55), section 12.1.2: EU phase-out pressure, due diligence, ECCIRA and diversification.",
-        "scope": "Dated announced government position only; not a final closure instrument or travel guarantee."
+        "sourceId": "transition-gd-proposal",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-01 notice.",
+        "scope": "Grenada is discussing an EU proposal. The dates are proposed, not agreed."
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-grd-familyScenario",
-    "revisionId": "cbi-grd-familyScenario-31e6f641bd1345ad",
+    "revisionId": "cbi-grd-familyScenario-1e96f5a6ff180fad",
     "subject": "cbi-grd",
     "predicate": "familyScenario",
     "value": "Principal, spouse and two children aged under 12; qualifying family only.",
@@ -284,9 +284,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -294,7 +294,7 @@
   },
   {
     "id": "cbi-grd-passportDelivery",
-    "revisionId": "cbi-grd-passportDelivery-0c3783ab389ef162",
+    "revisionId": "cbi-grd-passportDelivery-a85f1df7ff5caf4e",
     "subject": "cbi-grd",
     "predicate": "passportDelivery",
     "value": "No independently verified end-to-end passport delivery time",
@@ -308,9 +308,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -318,7 +318,7 @@
   },
   {
     "id": "cbi-grd-routeType",
-    "revisionId": "cbi-grd-routeType-689647c84cb0dade",
+    "revisionId": "cbi-grd-routeType-70139ea45cf65b68",
     "subject": "cbi-grd",
     "predicate": "routeType",
     "value": "Contribution",
@@ -332,9 +332,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -342,7 +342,7 @@
   },
   {
     "id": "cbi-grd-amount",
-    "revisionId": "cbi-grd-amount-98b1cb0eedda0af1",
+    "revisionId": "cbi-grd-amount-aedaea349694340b",
     "subject": "cbi-grd",
     "predicate": "amount",
     "value": {
@@ -359,9 +359,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -369,7 +369,7 @@
   },
   {
     "id": "cbi-grd-family-amount",
-    "revisionId": "cbi-grd-family-amount-255374418f765d5c",
+    "revisionId": "cbi-grd-family-amount-80cc5d3f3447f353",
     "subject": "cbi-grd",
     "predicate": "family_amount",
     "value": {
@@ -386,9 +386,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -398,7 +398,7 @@
   },
   {
     "id": "cbi-grd-routes",
-    "revisionId": "cbi-grd-routes-e00a17623e858a54",
+    "revisionId": "cbi-grd-routes-70d614d9a4c5c6e3",
     "subject": "cbi-grd",
     "predicate": "routes",
     "value": [
@@ -425,9 +425,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -435,7 +435,7 @@
   },
   {
     "id": "cbi-grd-legal-outcome",
-    "revisionId": "cbi-grd-legal-outcome-372f58c0bb6220a6",
+    "revisionId": "cbi-grd-legal-outcome-983b64cc4f29fce9",
     "subject": "cbi-grd",
     "predicate": "legal_outcome",
     "value": "Citizenship through investment subject to government approval, naturalisation or registration, followed by a separate passport process.",
@@ -449,9 +449,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -459,7 +459,7 @@
   },
   {
     "id": "cbi-grd-intake-observation",
-    "revisionId": "cbi-grd-intake-observation-9ee737dc327e912c",
+    "revisionId": "cbi-grd-intake-observation-f0f5d27111e5303c",
     "subject": "cbi-grd",
     "predicate": "intake_observation",
     "value": {
@@ -470,17 +470,24 @@
     },
     "verification": "partial",
     "valueStatus": "known",
-    "conditions": [],
+    "conditions": [
+      "Grenada is discussing an EU proposal. The dates are proposed, not agreed. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030."
+    ],
     "evidence": [
+      {
+        "sourceId": "transition-gd-proposal",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-01 notice.",
+        "scope": "Grenada is discussing an EU proposal. The dates are proposed, not agreed."
+      },
       {
         "sourceId": "gd",
         "locator": "NTF US$235,000; approved-project investment options; fees, interview and personal requirements.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-20",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -491,7 +498,7 @@
   },
   {
     "id": "cbi-grd-travel-gbr",
-    "revisionId": "cbi-grd-travel-gbr-4eac067622a0cd34",
+    "revisionId": "cbi-grd-travel-gbr-b441321dd73bcddf",
     "subject": "cbi-grd",
     "predicate": "travel_gbr",
     "value": {
@@ -508,9 +515,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "UK visitor visa-national list, ordinary passports. Check ETA eligibility separately.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -521,7 +528,7 @@
   },
   {
     "id": "cbi-grd-travel-usa",
-    "revisionId": "cbi-grd-travel-usa-bf47e659d59d90b1",
+    "revisionId": "cbi-grd-travel-usa-fd02c2349dc35fe7",
     "subject": "cbi-grd",
     "predicate": "travel_usa",
     "value": {
@@ -538,9 +545,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "State Department VWP list and applicable issuance suspensions. Exceptions depend on individual circumstances.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -551,7 +558,7 @@
   },
   {
     "id": "cbi-grd-travel-can",
-    "revisionId": "cbi-grd-travel-can-179968dbc8305e5d",
+    "revisionId": "cbi-grd-travel-can-e054669da10b4b5e",
     "subject": "cbi-grd",
     "predicate": "travel_can",
     "value": {
@@ -568,9 +575,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IRCC entry list and air eTA criteria. Preserve document, travel mode and status conditions.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -581,7 +588,7 @@
   },
   {
     "id": "cbi-grd-travel-schengen-short-stay",
-    "revisionId": "cbi-grd-travel-schengen-short-stay-604827d789f044fe",
+    "revisionId": "cbi-grd-travel-schengen-short-stay-6f8f1d99cc2f92b3",
     "subject": "cbi-grd",
     "predicate": "travel_schengen_short_stay",
     "value": {
@@ -598,9 +605,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "EU 2018/1806 annexes and qualifying footnotes. Separate visa policy from document recognition.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -645,14 +652,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-21",
-    "reviewDueAt": "2026-11-04",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-21",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-process-stages-195b792f8e994930"
+    "revisionId": "cbi-grd-process-stages-592a2466662f3fb0"
   },
   {
     "id": "cbi-grd-dated-single-fee-0",
@@ -680,14 +687,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-dated-single-fee-0-12989d819b8a37dc"
+    "revisionId": "cbi-grd-dated-single-fee-0-7de99345f52f364c"
   },
   {
     "id": "cbi-grd-dated-single-fee-1",
@@ -715,14 +722,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-dated-single-fee-1-2c1eff986ea4d198"
+    "revisionId": "cbi-grd-dated-single-fee-1-ec75f0f62adb63cb"
   },
   {
     "id": "cbi-grd-dated-single-fee-2",
@@ -750,14 +757,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-dated-single-fee-2-14a57a1212a2f9cf"
+    "revisionId": "cbi-grd-dated-single-fee-2-e481a8f689d0a8c4"
   },
   {
     "id": "cbi-grd-dated-single-fee-3",
@@ -785,14 +792,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-dated-single-fee-3-273cfde8584bd722"
+    "revisionId": "cbi-grd-dated-single-fee-3-ed9557da88a55827"
   },
   {
     "id": "cbi-grd-dated-single-fee-4",
@@ -820,14 +827,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-dated-single-fee-4-988f8f3ad5c1b7d8"
+    "revisionId": "cbi-grd-dated-single-fee-4-6802115e072da6fe"
   },
   {
     "id": "cbi-grd-scenario-item-29",
@@ -857,14 +864,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-scenario-item-29-bceb88ad32a986cc"
+    "revisionId": "cbi-grd-scenario-item-29-e0407a9f389b1450"
   },
   {
     "id": "cbi-grd-scenario-item-30",
@@ -894,14 +901,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-scenario-item-30-22b9f791d323feca"
+    "revisionId": "cbi-grd-scenario-item-30-145f40a4bbb023de"
   },
   {
     "id": "cbi-grd-scenario-item-31",
@@ -931,14 +938,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-scenario-item-31-221993fcdcda41d2"
+    "revisionId": "cbi-grd-scenario-item-31-3d0e076f8eecbc41"
   },
   {
     "id": "cbi-grd-scenario-item-32",
@@ -968,14 +975,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-scenario-item-32-f0c992b5eb5f8321"
+    "revisionId": "cbi-grd-scenario-item-32-f599f8fc83bfe445"
   },
   {
     "id": "cbi-grd-scenario-item-33",
@@ -1005,14 +1012,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-scenario-item-33-9d27cacfee058b0e"
+    "revisionId": "cbi-grd-scenario-item-33-42835389f142784e"
   },
   {
     "id": "cbi-grd-scenario-item-34",
@@ -1042,28 +1049,28 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-grd-scenario-item-34-dc11bc4173c7c959"
+    "revisionId": "cbi-grd-scenario-item-34-2b05af30fe0f9f73"
   },
   {
     "id": "cbi-grd-editorial-transition",
-    "revisionId": "cbi-grd-editorial-transition-023472fbe08b05ac",
+    "revisionId": "cbi-grd-editorial-transition-9a690156ff76345d",
     "subject": "cbi-grd",
     "predicate": "editorial_update",
     "value": {
-      "checked": "2026-11-14",
+      "checked": "2026-12-20",
       "items": [
         {
-          "label": "Government transition position",
-          "text": "Grenada’s 2026 Mid-Year Economic Review identifies the EU’s efforts to encourage CBI phase-outs as a risk to programme competitiveness and government revenue. It describes stronger due diligence, regulatory oversight through ECCIRA and economic diversification as responses. This fiscal report supplies no final closure date or application cutoff. It does not verify a later political statement, an agreed EU exemption or continued future Schengen access.",
-          "source": "transition-gd-fiscal-review",
-          "checked": "2026-11-14"
+          "label": "Proposed transition",
+          "text": "Grenada is discussing an EU proposal. The dates are proposed, not agreed. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030. This does not establish a change to destination entry rules.",
+          "source": "transition-gd-proposal",
+          "checked": "2026-12-20"
         }
       ],
       "guides": [
@@ -1077,15 +1084,15 @@
     ],
     "evidence": [
       {
-        "sourceId": "transition-gd-fiscal-review",
-        "locator": "Printed pages 54–55 (PDF pages 54–55), section 12.1.2: EU phase-out pressure, due diligence, ECCIRA and diversification.",
-        "scope": "Primary-source statement and its express limits."
+        "sourceId": "transition-gd-proposal",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-01 notice.",
+        "scope": "Grenada is discussing an EU proposal. The dates are proposed, not agreed."
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "IMA contribution, fee bands and order of payment. Circular 4 is a proposal. Residence commencement unresolved.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [

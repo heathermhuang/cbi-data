@@ -1,7 +1,7 @@
 [
   {
     "id": "cbi-tur-capital",
-    "revisionId": "cbi-tur-capital-2369c98b91c2b80c",
+    "revisionId": "cbi-tur-capital-99f10dd059b93288",
     "subject": "cbi-tur",
     "predicate": "capital",
     "value": "US$400,000 property",
@@ -15,9 +15,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -25,7 +25,7 @@
   },
   {
     "id": "cbi-tur-capitalType",
-    "revisionId": "cbi-tur-capitalType-1c2acf2712c41793",
+    "revisionId": "cbi-tur-capitalType-71b864c8e95fabac",
     "subject": "cbi-tur",
     "predicate": "capitalType",
     "value": "Asset investment",
@@ -39,9 +39,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -49,7 +49,7 @@
   },
   {
     "id": "cbi-tur-hold",
-    "revisionId": "cbi-tur-hold-75f92ad42a4bc00a",
+    "revisionId": "cbi-tur-hold-4eadc7f4c719c4c9",
     "subject": "cbi-tur",
     "predicate": "hold",
     "value": "Three-year title restriction; US$500,000 financial alternatives",
@@ -63,9 +63,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -73,7 +73,7 @@
   },
   {
     "id": "cbi-tur-presence",
-    "revisionId": "cbi-tur-presence-1bf8e4cfc76ec352",
+    "revisionId": "cbi-tur-presence-552e26b2678ee495",
     "subject": "cbi-tur",
     "predicate": "presence",
     "value": "Exceptional process linked to investor residence permit; no ordinary multi-year naturalisation wait shown",
@@ -87,9 +87,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -97,7 +97,7 @@
   },
   {
     "id": "cbi-tur-family",
-    "revisionId": "cbi-tur-family-9633e0882a693828",
+    "revisionId": "cbi-tur-family-de3ab57e44224d62",
     "subject": "cbi-tur",
     "predicate": "family",
     "value": "Confirm spouse/child categories and nationality-specific exclusions",
@@ -111,9 +111,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -121,7 +121,7 @@
   },
   {
     "id": "cbi-tur-caveat",
-    "revisionId": "cbi-tur-caveat-eaa27f13ef5d635e",
+    "revisionId": "cbi-tur-caveat-4090b2bfab0afc97",
     "subject": "cbi-tur",
     "predicate": "caveat",
     "value": "Property is capital at risk, not a government donation. Valuation, title, foreign-exchange and nationality rules apply; approval is discretionary.",
@@ -135,9 +135,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -145,7 +145,7 @@
   },
   {
     "id": "cbi-tur-alert",
-    "revisionId": "cbi-tur-alert-befa0db2a9acf80f",
+    "revisionId": "cbi-tur-alert-446ad9230f24a8ca",
     "subject": "cbi-tur",
     "predicate": "alert",
     "value": "",
@@ -159,9 +159,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -169,7 +169,7 @@
   },
   {
     "id": "cbi-tur-processing",
-    "revisionId": "cbi-tur-processing-43933a10bba54197",
+    "revisionId": "cbi-tur-processing-d42556a217adc7a6",
     "subject": "cbi-tur",
     "predicate": "processing",
     "value": "Not published here",
@@ -183,9 +183,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -193,7 +193,7 @@
   },
   {
     "id": "cbi-tur-presenceShort",
-    "revisionId": "cbi-tur-presenceShort-f462c7f9f6793077",
+    "revisionId": "cbi-tur-presenceShort-3d46cd27decc46b2",
     "subject": "cbi-tur",
     "predicate": "presenceShort",
     "value": "Investor residence permit step",
@@ -207,9 +207,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -217,7 +217,7 @@
   },
   {
     "id": "cbi-tur-feeNote",
-    "revisionId": "cbi-tur-feeNote-8a7af269bf13499b",
+    "revisionId": "cbi-tur-feeNote-63c62ecc364fc674",
     "subject": "cbi-tur",
     "predicate": "feeNote",
     "value": "Property, tax, valuation, title, translation, residence and professional costs apply.",
@@ -231,9 +231,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -241,7 +241,7 @@
   },
   {
     "id": "cbi-tur-keyNote",
-    "revisionId": "cbi-tur-keyNote-5192558efd58754f",
+    "revisionId": "cbi-tur-keyNote-9c0d7223c1725640",
     "subject": "cbi-tur",
     "predicate": "keyNote",
     "value": "Capital remains invested in an asset; value can fall.",
@@ -255,9 +255,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -265,7 +265,7 @@
   },
   {
     "id": "cbi-tur-familyScenario",
-    "revisionId": "cbi-tur-familyScenario-12a8634ee9e44646",
+    "revisionId": "cbi-tur-familyScenario-2a807d685bfa93f2",
     "subject": "cbi-tur",
     "predicate": "familyScenario",
     "value": "Principal, spouse and two children aged under 12; qualifying family only.",
@@ -279,9 +279,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -289,7 +289,7 @@
   },
   {
     "id": "cbi-tur-passportDelivery",
-    "revisionId": "cbi-tur-passportDelivery-be04610485592a38",
+    "revisionId": "cbi-tur-passportDelivery-5edad205585495f3",
     "subject": "cbi-tur",
     "predicate": "passportDelivery",
     "value": "No independently verified end-to-end passport delivery time",
@@ -303,9 +303,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -313,7 +313,7 @@
   },
   {
     "id": "cbi-tur-routeType",
-    "revisionId": "cbi-tur-routeType-72d27f751cba4f64",
+    "revisionId": "cbi-tur-routeType-10ea264bba7b40ad",
     "subject": "cbi-tur",
     "predicate": "routeType",
     "value": "Property",
@@ -327,9 +327,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -337,7 +337,7 @@
   },
   {
     "id": "cbi-tur-amount",
-    "revisionId": "cbi-tur-amount-e335f1d47b32949f",
+    "revisionId": "cbi-tur-amount-0104b8e83b44bafe",
     "subject": "cbi-tur",
     "predicate": "amount",
     "value": {
@@ -354,9 +354,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -364,7 +364,7 @@
   },
   {
     "id": "cbi-tur-family-amount",
-    "revisionId": "cbi-tur-family-amount-1d6f00e085227dac",
+    "revisionId": "cbi-tur-family-amount-2b0c7e3ef3cbb935",
     "subject": "cbi-tur",
     "predicate": "family_amount",
     "value": null,
@@ -378,9 +378,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -390,7 +390,7 @@
   },
   {
     "id": "cbi-tur-routes",
-    "revisionId": "cbi-tur-routes-cb373a11317b8db6",
+    "revisionId": "cbi-tur-routes-af56b55402693c87",
     "subject": "cbi-tur",
     "predicate": "routes",
     "value": [
@@ -417,9 +417,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -427,7 +427,7 @@
   },
   {
     "id": "cbi-tur-legal-outcome",
-    "revisionId": "cbi-tur-legal-outcome-19c72870712e0d28",
+    "revisionId": "cbi-tur-legal-outcome-dbf6587c00e612d0",
     "subject": "cbi-tur",
     "predicate": "legal_outcome",
     "value": "Citizenship through investment subject to government approval, naturalisation or registration, followed by a separate passport process.",
@@ -441,9 +441,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -451,7 +451,7 @@
   },
   {
     "id": "cbi-tur-intake-observation",
-    "revisionId": "cbi-tur-intake-observation-9a5bf00d2695136f",
+    "revisionId": "cbi-tur-intake-observation-6da6510a9a0ec315",
     "subject": "cbi-tur",
     "predicate": "intake_observation",
     "value": {
@@ -470,9 +470,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-20",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -483,7 +483,7 @@
   },
   {
     "id": "cbi-tur-travel-gbr",
-    "revisionId": "cbi-tur-travel-gbr-d8720b0ef046921c",
+    "revisionId": "cbi-tur-travel-gbr-0af712aa25f47fb0",
     "subject": "cbi-tur",
     "predicate": "travel_gbr",
     "value": {
@@ -500,9 +500,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "UK visitor visa-national list, ordinary passports. Check ETA eligibility separately.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -513,7 +513,7 @@
   },
   {
     "id": "cbi-tur-travel-usa",
-    "revisionId": "cbi-tur-travel-usa-0b9b7a0abe1ab465",
+    "revisionId": "cbi-tur-travel-usa-190c59e07144bc34",
     "subject": "cbi-tur",
     "predicate": "travel_usa",
     "value": {
@@ -530,9 +530,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "State Department VWP list and applicable issuance suspensions. Exceptions depend on individual circumstances.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -543,7 +543,7 @@
   },
   {
     "id": "cbi-tur-travel-can",
-    "revisionId": "cbi-tur-travel-can-0d482aea673dc69c",
+    "revisionId": "cbi-tur-travel-can-7f4e62aeffeee9e9",
     "subject": "cbi-tur",
     "predicate": "travel_can",
     "value": {
@@ -560,9 +560,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IRCC entry list and air eTA criteria. Preserve document, travel mode and status conditions.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -573,7 +573,7 @@
   },
   {
     "id": "cbi-tur-travel-schengen-short-stay",
-    "revisionId": "cbi-tur-travel-schengen-short-stay-1536732fa85216ed",
+    "revisionId": "cbi-tur-travel-schengen-short-stay-d9793940da8fd66c",
     "subject": "cbi-tur",
     "predicate": "travel_schengen_short_stay",
     "value": {
@@ -590,9 +590,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "EU 2018/1806 annexes and qualifying footnotes. Separate visa policy from document recognition.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -603,7 +603,7 @@
   },
   {
     "id": "cbi-tur-cost-17",
-    "revisionId": "cbi-tur-cost-17-49ee133388aef66a",
+    "revisionId": "cbi-tur-cost-17-bafbb535924764da",
     "subject": "cbi-tur",
     "predicate": "cost_17",
     "value": {
@@ -628,9 +628,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Investment Office thresholds, title restriction and investor residence route. No family subtotal established. Prior enforcement statement remains historical.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -644,8 +644,9 @@
       "items": [
         {
           "label": "Post-grant enforcement",
-          "text": "The Interior Ministry’s 4 August 2026 statement reports cancellation or withdrawal affecting 6,134 people including family members. Irregular investment/valuation cases and public-order/security cases are separate groups. The notice supplies no programme-wide denominator.",
-          "source": "update-tr-enforcement"
+          "text": "Historical report only, original notice unavailable at recheck. The Interior Ministry’s 4 August 2026 statement reports cancellation or withdrawal affecting 6,134 people including family members. Irregular investment/valuation cases and public-order/security cases are separate groups. The notice supplies no programme-wide denominator.",
+          "source": "update-tr-enforcement",
+          "checked": "2026-10-22"
         }
       ],
       "guides": [
@@ -653,23 +654,25 @@
       ],
       "checked": "2026-10-22"
     },
-    "verification": "partial",
+    "verification": "unverified",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
       {
         "sourceId": "update-tr-enforcement",
-        "locator": "4 August 2026 statement distinguishes 1,150 investors/5,391 family members affected by irregular transactions from 263 investors/743 family members on security grounds; combined 6,134 people. No total-programme denominator is provided.",
+        "locator": "4 August 2026 notice, previously reviewed. Combined count includes family members and two separate grounds. No programme denominator.",
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-22",
-    "reviewDueAt": "2026-11-05",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-23",
+    "reviewMethod": "Historical attribution rechecked against secondary reporting. Primary publication unavailable. Treat the dated figure as unverified.",
     "observedAt": "2026-10-22",
     "effectiveFrom": null,
     "effectiveUntil": null,
-    "limitations": [],
-    "revisionId": "cbi-tur-editorial-update-179330419fa668dc"
+    "limitations": [
+      "Historical report only. The original notice was inaccessible during this review. The figures are not a current enforcement total."
+    ],
+    "revisionId": "cbi-tur-editorial-update-7f5bf6e2d9e0269a"
   }
 ]

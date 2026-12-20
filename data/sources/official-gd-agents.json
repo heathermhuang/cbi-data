@@ -11,11 +11,11 @@
     "basis": "CBI original compilation; upstream rights retained"
   },
   "retrieval": {
-    "retrievedAt": null,
-    "lastAttempt": "2026-10-25T08:37:07.920Z",
-    "method": "not_extracted",
-    "health": "unavailable",
-    "hash": null
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "public_page_read",
+    "health": "available",
+    "hash": "7632527e4fa55d8298526142973cb25f6711f3c492ae661bb4913f87ffd8610b"
   },
   "manualReview": {
     "intervalDays": 14,

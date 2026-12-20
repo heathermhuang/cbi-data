@@ -1,0 +1,28 @@
+{
+  "id": "transition-gd-proposal",
+  "publisher": "Investment Migration Agency Grenada",
+  "title": "Grenada is discussing an EU proposal. The dates are proposed, not agreed",
+  "url": "https://imagrenada.gd/wp-content/uploads/2026/12/Circular-No-4-of-2026-Grenadas-Citizenship-by-Investment-Programme-%E2%80%93-European-Commission-Communication.pdf",
+  "authorityType": "Programme authority publication",
+  "documentDate": "2026-12-01",
+  "rights": {
+    "disposition": "link_only",
+    "use": "Original factual paraphrases and source pointers only; no source documents or transcripts distributed.",
+    "basis": "Original compilation; linked publications retain their own rights"
+  },
+  "retrieval": {
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "official_notice_read",
+    "health": "available",
+    "hash": "4b3c708d6791f5f1a87a1eebd619070772a11a48492eb9eca3af959b9f3fc197"
+  },
+  "manualReview": {
+    "intervalDays": 7,
+    "rationale": "Transition positions can change quickly; an announcement does not establish operative closure or a destination rule."
+  },
+  "reviewObservation": {
+    "date": "2026-12-20",
+    "method": "Reviewed the application, processing and end dates separately from their legal status. Grenada is discussing an EU proposal. The dates are proposed, not agreed."
+  }
+}
