@@ -11,9 +11,9 @@
     "basis": "Original compilation; no upstream republication licence asserted"
   },
   "retrieval": {
-    "retrievedAt": "2026-10-25T08:26:36.066Z",
-    "lastAttempt": "2026-10-25T08:26:36.066Z",
-    "method": "manual_pdf_review_required",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "official_pdf_read",
     "health": "available",
     "hash": "df89de95e70277f7e34e3e53ca54fe417edfa51b4c85ed6eb3a4da4826b1afd2"
   },
@@ -22,7 +22,7 @@
     "rationale": "Review exact claim and source applicability; retrieval success alone cannot refresh claims."
   },
   "reviewObservation": {
-    "date": "2026-10-12",
-    "method": "Official indexed text reviewed"
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   }
 }

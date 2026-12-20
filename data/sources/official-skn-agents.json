@@ -12,8 +12,8 @@
   },
   "retrieval": {
     "retrievedAt": null,
-    "lastAttempt": "2026-10-25T08:37:07.920Z",
-    "method": "not_extracted",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "direct_request_unavailable",
     "health": "unavailable",
     "hash": null
   },

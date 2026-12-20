@@ -1,7 +1,7 @@
 [
   {
     "id": "cbi-nru-capital",
-    "revisionId": "cbi-nru-capital-3bee3c08652ef92a",
+    "revisionId": "cbi-nru-capital-2f78286091652c10",
     "subject": "cbi-nru",
     "predicate": "capital",
     "value": "US$90,000 limited-time contribution",
@@ -11,23 +11,23 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
     "limitations": [
-      "Limited offer; exact filing cutoff timezone not established. No price is returned as current after earliest day boundary."
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
     ]
   },
   {
     "id": "cbi-nru-capitalType",
-    "revisionId": "cbi-nru-capitalType-4862198b51802ff0",
+    "revisionId": "cbi-nru-capitalType-ef74d53b6ad01fd5",
     "subject": "cbi-nru",
     "predicate": "capitalType",
     "value": "Non-refundable contribution",
@@ -37,18 +37,13 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -56,36 +51,31 @@
   },
   {
     "id": "cbi-nru-hold",
-    "revisionId": "cbi-nru-hold-bc28ee4d727d721e",
+    "revisionId": "cbi-nru-hold-8c98d9a0f11295b6",
     "subject": "cbi-nru",
     "predicate": "hold",
-    "value": "Offer for applications filed before 31 December 2026",
+    "value": "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
-    "observedAt": "2026-10-13",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-nru-presence",
-    "revisionId": "cbi-nru-presence-75a4559779ba07db",
+    "revisionId": "cbi-nru-presence-fe1984be5ad5c45b",
     "subject": "cbi-nru",
     "predicate": "presence",
     "value": "No residence under 2025 IMF description; office advertises 3–4 months",
@@ -95,7 +85,7 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution, application, diligence, bank and passport fee schedule. The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
@@ -104,9 +94,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -114,7 +104,7 @@
   },
   {
     "id": "cbi-nru-family",
-    "revisionId": "cbi-nru-family-7dee1b838524187d",
+    "revisionId": "cbi-nru-family-63f99c61b614f9bc",
     "subject": "cbi-nru",
     "predicate": "family",
     "value": "Per-dependant application fees; 16 + contribution and due diligence additions",
@@ -124,18 +114,13 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -143,7 +128,7 @@
   },
   {
     "id": "cbi-nru-caveat",
-    "revisionId": "cbi-nru-caveat-17c656d63e3c1edc",
+    "revisionId": "cbi-nru-caveat-69925d1ab213452d",
     "subject": "cbi-nru",
     "predicate": "caveat",
     "value": "Published single-applicant government items total US$102,700 before agent/document costs: 90 k + 5 k + 6 k + 1.2 k + 0.5 k. Recheck tariff after offer expiry.",
@@ -153,7 +138,7 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
@@ -162,9 +147,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -172,36 +157,31 @@
   },
   {
     "id": "cbi-nru-alert",
-    "revisionId": "cbi-nru-alert-32111517b67c857e",
+    "revisionId": "cbi-nru-alert-8167f9dc924751b8",
     "subject": "cbi-nru",
     "predicate": "alert",
-    "value": "Temporary offer ends 31 December 2026; fees are additional.",
+    "value": "Conflicting filing dates. The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
-    "observedAt": "2026-10-13",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-nru-processing",
-    "revisionId": "cbi-nru-processing-793483a052afdc0e",
+    "revisionId": "cbi-nru-processing-f757d51fe57d88d8",
     "subject": "cbi-nru",
     "predicate": "processing",
     "value": "3–4 months to approval (office target)",
@@ -211,18 +191,13 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -230,7 +205,7 @@
   },
   {
     "id": "cbi-nru-presenceShort",
-    "revisionId": "cbi-nru-presenceShort-11ec4b299caedd5e",
+    "revisionId": "cbi-nru-presenceShort-2af81f22d4e771e6",
     "subject": "cbi-nru",
     "predicate": "presenceShort",
     "value": "No residence requirement",
@@ -240,7 +215,7 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution, application, diligence, bank and passport fee schedule. The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
@@ -249,9 +224,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -259,46 +234,41 @@
   },
   {
     "id": "cbi-nru-feeNote",
-    "revisionId": "cbi-nru-feeNote-3422ab833a31c429",
+    "revisionId": "cbi-nru-feeNote-c3b78b75f3dee68d",
     "subject": "cbi-nru",
     "predicate": "feeNote",
-    "value": "Offer expires 31 December 2026. Benefactor, agent, document and any additional charges excluded.",
+    "value": "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Benefactor, agent, document and additional charges excluded.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
-    "observedAt": "2026-10-13",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-nru-keyNote",
-    "revisionId": "cbi-nru-keyNote-053c882ec6832216",
+    "revisionId": "cbi-nru-keyNote-3671c6477c8b38ec",
     "subject": "cbi-nru",
     "predicate": "keyNote",
-    "value": "US$90,000 offer ends 31 December 2026.",
+    "value": "US$90,000 offer. The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
@@ -307,17 +277,17 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
-    "observedAt": "2026-10-13",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-nru-familyScenario",
-    "revisionId": "cbi-nru-familyScenario-b749dfc34075ff2c",
+    "revisionId": "cbi-nru-familyScenario-574ce017cfb00718",
     "subject": "cbi-nru",
     "predicate": "familyScenario",
     "value": "Principal, spouse and two children aged under 12; qualifying family only.",
@@ -327,18 +297,13 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -346,7 +311,7 @@
   },
   {
     "id": "cbi-nru-passportDelivery",
-    "revisionId": "cbi-nru-passportDelivery-c2eb9460c8584568",
+    "revisionId": "cbi-nru-passportDelivery-c99a919620536430",
     "subject": "cbi-nru",
     "predicate": "passportDelivery",
     "value": "No independently verified end-to-end passport delivery time",
@@ -356,18 +321,13 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -375,7 +335,7 @@
   },
   {
     "id": "cbi-nru-routeType",
-    "revisionId": "cbi-nru-routeType-2049b501dc1e7a0a",
+    "revisionId": "cbi-nru-routeType-86db4c895edd9ccc",
     "subject": "cbi-nru",
     "predicate": "routeType",
     "value": "Contribution",
@@ -385,18 +345,13 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -404,7 +359,7 @@
   },
   {
     "id": "cbi-nru-amount",
-    "revisionId": "cbi-nru-amount-99bf99532ec8c099",
+    "revisionId": "cbi-nru-amount-4564375b4d13da61",
     "subject": "cbi-nru",
     "predicate": "amount",
     "value": {
@@ -417,23 +372,23 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
     "limitations": [
-      "Limited offer; exact filing cutoff timezone not established. No price is returned as current after earliest day boundary."
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
     ]
   },
   {
     "id": "cbi-nru-family-amount",
-    "revisionId": "cbi-nru-family-amount-b3b03af1f5c642c1",
+    "revisionId": "cbi-nru-family-amount-9e07d81451cf51f5",
     "subject": "cbi-nru",
     "predicate": "family_amount",
     "value": {
@@ -446,7 +401,7 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
@@ -455,20 +410,19 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
     "limitations": [
-      "An amount alone does not establish dependant eligibility.",
-      "Limited offer; exact filing cutoff timezone not established. No price is returned as current after earliest day boundary."
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
     ]
   },
   {
     "id": "cbi-nru-routes",
-    "revisionId": "cbi-nru-routes-fbf72a2194832182",
+    "revisionId": "cbi-nru-routes-7b2f33acf7f238b8",
     "subject": "cbi-nru",
     "predicate": "routes",
     "value": [
@@ -476,7 +430,7 @@
         "label": "Treasury contribution",
         "amount": "90000",
         "currency": "USD",
-        "conditions": "Temporary 2026 offer; non-refundable"
+        "conditions": "Temporary contribution. The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing."
       }
     ],
     "verification": "partial",
@@ -485,7 +439,7 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
@@ -494,19 +448,19 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
-    "observedAt": "2026-10-13",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
     "limitations": [
-      "Limited offer; exact filing cutoff timezone not established. No price is returned as current after earliest day boundary."
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
     ]
   },
   {
     "id": "cbi-nru-legal-outcome",
-    "revisionId": "cbi-nru-legal-outcome-55f523092a3650cf",
+    "revisionId": "cbi-nru-legal-outcome-97bd7367f05e11c9",
     "subject": "cbi-nru",
     "predicate": "legal_outcome",
     "value": "Citizenship through investment subject to government approval, naturalisation or registration, followed by a separate passport process.",
@@ -516,18 +470,13 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -535,7 +484,7 @@
   },
   {
     "id": "cbi-nru-intake-observation",
-    "revisionId": "cbi-nru-intake-observation-a17304ccb2a5264f",
+    "revisionId": "cbi-nru-intake-observation-0bceba06bda69744",
     "subject": "cbi-nru",
     "predicate": "intake_observation",
     "value": {
@@ -550,18 +499,13 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "nr-imf",
-        "locator": "2024 launch; no residence; original contribution terms; not current pricing.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-20",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -572,7 +516,7 @@
   },
   {
     "id": "cbi-nru-travel-gbr",
-    "revisionId": "cbi-nru-travel-gbr-ed6fd800edbd27f4",
+    "revisionId": "cbi-nru-travel-gbr-ecd2ccbf9b784232",
     "subject": "cbi-nru",
     "predicate": "travel_gbr",
     "value": {
@@ -589,9 +533,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "UK visitor visa-national list, ordinary passports. Check ETA eligibility separately.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -602,7 +546,7 @@
   },
   {
     "id": "cbi-nru-travel-usa",
-    "revisionId": "cbi-nru-travel-usa-dfb5544527a8fa1c",
+    "revisionId": "cbi-nru-travel-usa-0206aa03b5bc9251",
     "subject": "cbi-nru",
     "predicate": "travel_usa",
     "value": {
@@ -619,9 +563,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "State Department VWP list and applicable issuance suspensions. Exceptions depend on individual circumstances.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -632,7 +576,7 @@
   },
   {
     "id": "cbi-nru-travel-can",
-    "revisionId": "cbi-nru-travel-can-b4fde8e0bf34a721",
+    "revisionId": "cbi-nru-travel-can-ec14ef2832825023",
     "subject": "cbi-nru",
     "predicate": "travel_can",
     "value": {
@@ -649,9 +593,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IRCC entry list and air eTA criteria. Preserve document, travel mode and status conditions.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -662,7 +606,7 @@
   },
   {
     "id": "cbi-nru-travel-schengen-short-stay",
-    "revisionId": "cbi-nru-travel-schengen-short-stay-69d281ebb514c187",
+    "revisionId": "cbi-nru-travel-schengen-short-stay-59e5f87d711e21b9",
     "subject": "cbi-nru",
     "predicate": "travel_schengen_short_stay",
     "value": {
@@ -689,9 +633,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "EU 2018/1806 annexes and qualifying footnotes. Separate visa policy from document recognition.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -702,7 +646,7 @@
   },
   {
     "id": "cbi-nru-cost-10",
-    "revisionId": "cbi-nru-cost-10-af052c9d2fc9f5d5",
+    "revisionId": "cbi-nru-cost-10-70eee1300f049aff",
     "subject": "cbi-nru",
     "predicate": "cost_10",
     "value": {
@@ -723,23 +667,23 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-25",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
     "limitations": [
-      "Offer applies to filing before 31 December 2026; exact cutoff timezone not established. Query suppresses at the earliest day boundary."
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
     ]
   },
   {
     "id": "cbi-nru-cost-11",
-    "revisionId": "cbi-nru-cost-11-cfd52bf204732b9d",
+    "revisionId": "cbi-nru-cost-11-cb2d19be5e9f8f3f",
     "subject": "cbi-nru",
     "predicate": "cost_11",
     "value": {
@@ -760,23 +704,23 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-25",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
     "limitations": [
-      "Offer applies to filing before 31 December 2026; exact cutoff timezone not established. Query suppresses at the earliest day boundary."
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
     ]
   },
   {
     "id": "cbi-nru-cost-12",
-    "revisionId": "cbi-nru-cost-12-4e5e792607253bda",
+    "revisionId": "cbi-nru-cost-12-57ab720c4fd11186",
     "subject": "cbi-nru",
     "predicate": "cost_12",
     "value": {
@@ -797,23 +741,23 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-25",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
     "limitations": [
-      "Offer applies to filing before 31 December 2026; exact cutoff timezone not established. Query suppresses at the earliest day boundary."
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
     ]
   },
   {
     "id": "cbi-nru-cost-13",
-    "revisionId": "cbi-nru-cost-13-6741ab7cae0187e7",
+    "revisionId": "cbi-nru-cost-13-03e96e8af0e32f4b",
     "subject": "cbi-nru",
     "predicate": "cost_13",
     "value": {
@@ -834,23 +778,23 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-25",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
     "limitations": [
-      "Offer applies to filing before 31 December 2026; exact cutoff timezone not established. Query suppresses at the earliest day boundary."
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
     ]
   },
   {
     "id": "cbi-nru-cost-14",
-    "revisionId": "cbi-nru-cost-14-43314a02b723e143",
+    "revisionId": "cbi-nru-cost-14-9bffdc3d081b05a7",
     "subject": "cbi-nru",
     "predicate": "cost_14",
     "value": {
@@ -871,18 +815,18 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "US$90,000 offer through 31 December 2026; US$5,000 application, US$6,000 due diligence, US$1,200 bank charge and US$500 passport.",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-25",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
     "limitations": [
-      "Offer applies to filing before 31 December 2026; exact cutoff timezone not established. Query suppresses at the earliest day boundary."
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
     ]
   },
   {
@@ -909,18 +853,20 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "Published contribution and fee schedule; applicant age bands and per-person/application distinctions",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
-    "limitations": [],
-    "revisionId": "cbi-nru-scenario-item-28-6105143d399a22ee"
+    "limitations": [
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
+    ],
+    "revisionId": "cbi-nru-scenario-item-28-d6779fa5a9106090"
   },
   {
     "id": "cbi-nru-scenario-item-29",
@@ -946,18 +892,20 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "Published contribution and fee schedule; applicant age bands and per-person/application distinctions",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
-    "limitations": [],
-    "revisionId": "cbi-nru-scenario-item-29-5f2ba8b2ca735d40"
+    "limitations": [
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
+    ],
+    "revisionId": "cbi-nru-scenario-item-29-bec087a14ffd3494"
   },
   {
     "id": "cbi-nru-scenario-item-30",
@@ -983,18 +931,20 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "Published contribution and fee schedule; applicant age bands and per-person/application distinctions",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
-    "limitations": [],
-    "revisionId": "cbi-nru-scenario-item-30-46467b041dab7740"
+    "limitations": [
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
+    ],
+    "revisionId": "cbi-nru-scenario-item-30-e15c3fff70af546c"
   },
   {
     "id": "cbi-nru-scenario-item-31",
@@ -1020,18 +970,20 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "Published contribution and fee schedule; applicant age bands and per-person/application distinctions",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
-    "limitations": [],
-    "revisionId": "cbi-nru-scenario-item-31-3cec434cfb661e21"
+    "limitations": [
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
+    ],
+    "revisionId": "cbi-nru-scenario-item-31-2137068f606e3357"
   },
   {
     "id": "cbi-nru-scenario-item-32",
@@ -1057,18 +1009,20 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "Published contribution and fee schedule; applicant age bands and per-person/application distinctions",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
-    "limitations": [],
-    "revisionId": "cbi-nru-scenario-item-32-fbc5b139e10df4fc"
+    "limitations": [
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
+    ],
+    "revisionId": "cbi-nru-scenario-item-32-eeecfa9d353d05cc"
   },
   {
     "id": "cbi-nru-scenario-item-33",
@@ -1094,18 +1048,20 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "Published contribution and fee schedule; applicant age bands and per-person/application distinctions",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
-    "limitations": [],
-    "revisionId": "cbi-nru-scenario-item-33-0dd07b4e74c5df80"
+    "limitations": [
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
+    ],
+    "revisionId": "cbi-nru-scenario-item-33-5f12607bb083110f"
   },
   {
     "id": "cbi-nru-scenario-item-34",
@@ -1131,17 +1087,19 @@
     "evidence": [
       {
         "sourceId": "nr",
-        "locator": "Published contribution and fee schedule; applicant age bands and per-person/application distinctions",
+        "locator": "Contribution and fee tables. Main terms and secondary notice give conflicting filing deadlines.",
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Programme tariff, filing language, age bands and dated IMF context. Conflicting notices warrant a conservative cutoff.",
     "observedAt": "2026-10-13",
     "effectiveFrom": "2026-02-03",
     "effectiveUntil": "2026-12-31",
-    "limitations": [],
-    "revisionId": "cbi-nru-scenario-item-34-3f6b7e87f024285c"
+    "limitations": [
+      "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing. Stop quoting at the earlier boundary unless reconfirmed."
+    ],
+    "revisionId": "cbi-nru-scenario-item-34-32477114c87d38d3"
   }
 ]

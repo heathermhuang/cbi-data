@@ -1,7 +1,7 @@
 {
   "id": "nr",
   "publisher": "Naoero Program Office",
-  "title": "Citizenship programme costs",
+  "title": "Programme contribution and fee schedule with conflicting filing notices",
   "url": "https://www.ecrcp.gov.nr/contribution",
   "authorityType": "Government guidance",
   "documentDate": null,
@@ -11,18 +11,18 @@
     "basis": "Original compilation; no upstream republication licence asserted"
   },
   "retrieval": {
-    "retrievedAt": "2026-10-25T08:26:36.066Z",
-    "lastAttempt": "2026-10-25T08:26:36.066Z",
-    "method": "retrieval_hash_only",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "public_page_read",
     "health": "available",
-    "hash": "5e0a76477a00ba9780dca07b953cc5408b563d581de28cedfb062ac5dc3609ec"
+    "hash": "3c10ba15f01c5f7e1f3a64a0f90d1fbb10db90ba281b63689892fba73fdc546f"
   },
   "manualReview": {
     "intervalDays": 14,
     "rationale": "Review exact claim and source applicability; retrieval success alone cannot refresh claims."
   },
   "reviewObservation": {
-    "date": "2026-10-13",
-    "method": "Rechecked relevant published claims; source-specific limits and conflicting terms remain explicit."
+    "date": "2026-12-20",
+    "method": "The main tariff says file before 30 June 2027. A separate notice still says before 31 December 2026. Confirm the cutoff in writing."
   }
 }

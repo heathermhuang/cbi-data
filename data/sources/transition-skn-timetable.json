@@ -11,18 +11,18 @@
     "basis": "Original compilation; linked publications retain their own rights"
   },
   "retrieval": {
-    "retrievedAt": "2026-11-27T15:12:16Z",
-    "lastAttempt": "2026-11-27T15:12:16Z",
-    "method": "official_page_read",
-    "health": "not_monitored",
-    "hash": null
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "public_page_read",
+    "health": "available",
+    "hash": "55f6ad97de7a59a1848425917396de1c6cf0e13f16586f943b580d86128924a6"
   },
   "manualReview": {
     "intervalDays": 7,
     "rationale": "Transition positions can change quickly; an announcement does not establish operative closure or a destination rule."
   },
   "reviewObservation": {
-    "date": "2026-11-27",
-    "method": "Original PMO statement published by SKNIS read for the application cutoff and processing timetable. Other facts retain their source dates."
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   }
 }

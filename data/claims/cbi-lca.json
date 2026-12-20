@@ -1,7 +1,7 @@
 [
   {
     "id": "cbi-lca-capital",
-    "revisionId": "cbi-lca-capital-a5071164db6d648e",
+    "revisionId": "cbi-lca-capital-1ac89ac718481890",
     "subject": "cbi-lca",
     "predicate": "capital",
     "value": "US$240,000 NEF contribution",
@@ -15,9 +15,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -25,7 +25,7 @@
   },
   {
     "id": "cbi-lca-capitalType",
-    "revisionId": "cbi-lca-capitalType-1e99b7527dcdfad2",
+    "revisionId": "cbi-lca-capitalType-bf32fe5f7395ec01",
     "subject": "cbi-lca",
     "predicate": "capitalType",
     "value": "Non-refundable contribution",
@@ -37,21 +37,11 @@
         "sourceId": "lc",
         "locator": "NEF US$240,000 up to four; bonds US$300,000 plus US$50,000 administration; other options.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-old",
-        "locator": "Conflicting older US$100,000 price; used only to document official-page inconsistency.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-uk",
-        "locator": "Saint Lucia visit visas required from 5 March 2026; transitional period has ended.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -59,7 +49,7 @@
   },
   {
     "id": "cbi-lca-hold",
-    "revisionId": "cbi-lca-hold-e08dd0925d889d85",
+    "revisionId": "cbi-lca-hold-794a771a1d606f32",
     "subject": "cbi-lca",
     "predicate": "hold",
     "value": "National Action Bonds: 5 years from first issue plus US$50,000 non-refundable administration. Built property under regulation 10A: at least 5 years after citizenship, with separate ownership-evidence duties.",
@@ -88,9 +78,9 @@
         "scope": "Updated exact duty/resource/option scope; no individual eligibility or operational project availability inferred."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-24",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -98,7 +88,7 @@
   },
   {
     "id": "cbi-lca-presence",
-    "revisionId": "cbi-lca-presence-b716bf2168868910",
+    "revisionId": "cbi-lca-presence-f199ddc2b55a0f89",
     "subject": "cbi-lca",
     "predicate": "presence",
     "value": "Section 30A requires prescribed residency and genuine-link compliance from 1 January 2026. The reviewed official materials do not establish a universal day count; obtain the applicable Unit instructions for your file.",
@@ -127,9 +117,9 @@
         "scope": "Updated exact duty/resource/option scope; no individual eligibility or operational project availability inferred."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-24",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -137,7 +127,7 @@
   },
   {
     "id": "cbi-lca-family",
-    "revisionId": "cbi-lca-family-4fe7d8a0c53904b1",
+    "revisionId": "cbi-lca-family-05330e2907de8729",
     "subject": "cbi-lca",
     "predicate": "family",
     "value": "US$240,000 covers the principal and up to 3 qualifying dependants. Act 22/2025 defines eligible relationships, ages and support; family-of-four pricing alone does not establish eligibility.",
@@ -166,9 +156,9 @@
         "scope": "Updated exact duty/resource/option scope; no individual eligibility or operational project availability inferred."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-24",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -178,11 +168,16 @@
     "id": "cbi-lca-caveat",
     "subject": "cbi-lca",
     "predicate": "caveat",
-    "value": "EU response sent; its contents were withheld at the briefing. A sworn declaration of at least US$350,000 in financial resources is an eligibility requirement, separate from the US$240,000 NEF contribution and government fees. Apply the amended dependant and prior-visa-refusal rules. Built-property legislation does not by itself establish available projects. The listed NEF charges follow the gazetted schedules.",
+    "value": "Saint Lucia’s board intends to follow this timetable while negotiations continue. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030. A sworn declaration of at least US$350,000 in financial resources is an eligibility requirement, separate from the US$240,000 NEF contribution and government fees. Apply the amended dependant and prior-visa-refusal rules. Built-property legislation does not by itself establish available projects. The listed NEF charges follow the gazetted schedules.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
+      {
+        "sourceId": "transition-lc-board",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-07 notice.",
+        "scope": "Saint Lucia’s board intends to follow this timetable while negotiations continue."
+      },
       {
         "sourceId": "lc-act-2025",
         "locator": "Sections 3 and 7–10: dependant definitions, application documents, residency/genuine link from 1 January 2026, denial grounds and name changes. Read with the 2023 revised Act and current regulations.",
@@ -204,28 +199,23 @@
         "scope": "Updated exact duty/resource/option scope; no individual eligibility or operational project availability inferred."
       },
       {
-        "sourceId": "transition-lc-briefing",
-        "locator": "1:27:19–1:33:07: response deadline extension, letter sent, contents withheld and continuing dialogue.",
-        "scope": "Dated announced government position only; not a final closure instrument or travel guarantee."
-      },
-      {
         "sourceId": "lc-si-106-2024",
         "locator": "Regulation 5, replacement Schedule 2 paragraph 1: US$240,000 for an applicant with up to three qualifying dependants, in force from 1 July 2024.",
         "scope": "Evidence for the stated cost component only."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
-    "observedAt": "2026-11-24",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-lca-caveat-682325b5d2e6051b"
+    "revisionId": "cbi-lca-caveat-adeeb91639740af2"
   },
   {
     "id": "cbi-lca-alert",
-    "revisionId": "cbi-lca-alert-f7dacd57828ae082",
+    "revisionId": "cbi-lca-alert-644353f397dad2bb",
     "subject": "cbi-lca",
     "predicate": "alert",
     "value": "2025–2026 amendments add resources, biometrics and route-specific duties.",
@@ -254,9 +244,9 @@
         "scope": "Updated exact duty/resource/option scope; no individual eligibility or operational project availability inferred."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-24",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -264,7 +254,7 @@
   },
   {
     "id": "cbi-lca-processing",
-    "revisionId": "cbi-lca-processing-2fc92bb6cecac07f",
+    "revisionId": "cbi-lca-processing-246da5541271972e",
     "subject": "cbi-lca",
     "predicate": "processing",
     "value": "Not published here",
@@ -276,21 +266,11 @@
         "sourceId": "lc",
         "locator": "NEF US$240,000 up to four; bonds US$300,000 plus US$50,000 administration; other options.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-old",
-        "locator": "Conflicting older US$100,000 price; used only to document official-page inconsistency.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-uk",
-        "locator": "Saint Lucia visit visas required from 5 March 2026; transitional period has ended.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -298,7 +278,7 @@
   },
   {
     "id": "cbi-lca-presenceShort",
-    "revisionId": "cbi-lca-presenceShort-83a9bb3747d53678",
+    "revisionId": "cbi-lca-presenceShort-b5fb3e847c4e6abc",
     "subject": "cbi-lca",
     "predicate": "presenceShort",
     "value": "Residency / genuine link: prescribed rules; day count unresolved",
@@ -327,9 +307,9 @@
         "scope": "Updated exact duty/resource/option scope; no individual eligibility or operational project availability inferred."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-24",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -360,42 +340,42 @@
         "scope": "Evidence for the stated cost component only."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-lca-feeNote-9fc1891abefe11cb"
+    "revisionId": "cbi-lca-feeNote-a3704c412813807f"
   },
   {
     "id": "cbi-lca-keyNote",
-    "revisionId": "cbi-lca-keyNote-481d69595f3147c1",
+    "revisionId": "cbi-lca-keyNote-4e217f0e848c1c07",
     "subject": "cbi-lca",
     "predicate": "keyNote",
-    "value": "EU response sent; its contents were withheld at the briefing.",
+    "value": "Saint Lucia’s board intends to follow this timetable while negotiations continue. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "transition-lc-briefing",
-        "locator": "1:27:19–1:33:07: response deadline extension, letter sent, contents withheld and continuing dialogue.",
-        "scope": "Dated announced government position only; not a final closure instrument or travel guarantee."
+        "sourceId": "transition-lc-board",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-07 notice.",
+        "scope": "Saint Lucia’s board intends to follow this timetable while negotiations continue."
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original speaker’s statement on the government/national-broadcaster channel reviewed via timestamped automatic transcript; transcription names normalized. Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-lca-familyScenario",
-    "revisionId": "cbi-lca-familyScenario-2128642d269f7609",
+    "revisionId": "cbi-lca-familyScenario-3b91b249a8a300cd",
     "subject": "cbi-lca",
     "predicate": "familyScenario",
     "value": "Principal, spouse and two children aged under 12; qualifying family only.",
@@ -407,21 +387,11 @@
         "sourceId": "lc",
         "locator": "NEF US$240,000 up to four; bonds US$300,000 plus US$50,000 administration; other options.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-old",
-        "locator": "Conflicting older US$100,000 price; used only to document official-page inconsistency.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-uk",
-        "locator": "Saint Lucia visit visas required from 5 March 2026; transitional period has ended.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -429,7 +399,7 @@
   },
   {
     "id": "cbi-lca-passportDelivery",
-    "revisionId": "cbi-lca-passportDelivery-68f5a83611c34316",
+    "revisionId": "cbi-lca-passportDelivery-72229f6c00d163f7",
     "subject": "cbi-lca",
     "predicate": "passportDelivery",
     "value": "No independently verified end-to-end passport delivery time",
@@ -441,21 +411,11 @@
         "sourceId": "lc",
         "locator": "NEF US$240,000 up to four; bonds US$300,000 plus US$50,000 administration; other options.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-old",
-        "locator": "Conflicting older US$100,000 price; used only to document official-page inconsistency.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-uk",
-        "locator": "Saint Lucia visit visas required from 5 March 2026; transitional period has ended.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -463,7 +423,7 @@
   },
   {
     "id": "cbi-lca-routeType",
-    "revisionId": "cbi-lca-routeType-d8f6d5a4ce71c7e1",
+    "revisionId": "cbi-lca-routeType-63525fa86fd678c3",
     "subject": "cbi-lca",
     "predicate": "routeType",
     "value": "Contribution",
@@ -475,21 +435,11 @@
         "sourceId": "lc",
         "locator": "NEF US$240,000 up to four; bonds US$300,000 plus US$50,000 administration; other options.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-old",
-        "locator": "Conflicting older US$100,000 price; used only to document official-page inconsistency.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-uk",
-        "locator": "Saint Lucia visit visas required from 5 March 2026; transitional period has ended.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -523,16 +473,16 @@
         "scope": "Historical website discrepancy, resolved for the stated charges by the later gazetted schedules."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": "2024-07-01",
     "effectiveUntil": null,
     "limitations": [
       "This figure is the NEF contribution for the named household."
     ],
-    "revisionId": "cbi-lca-amount-7c93ea69ae620b81"
+    "revisionId": "cbi-lca-amount-f7d3436230f39266"
   },
   {
     "id": "cbi-lca-family-amount",
@@ -562,20 +512,20 @@
         "scope": "Historical website discrepancy, resolved for the stated charges by the later gazetted schedules."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": "2024-07-01",
     "effectiveUntil": null,
     "limitations": [
       "This figure is the NEF contribution for the named household."
     ],
-    "revisionId": "cbi-lca-family-amount-1f245e4b37a7fe27"
+    "revisionId": "cbi-lca-family-amount-968bb8e0e0e8cfbb"
   },
   {
     "id": "cbi-lca-routes",
-    "revisionId": "cbi-lca-routes-b7b0120ba224fcbf",
+    "revisionId": "cbi-lca-routes-932172ca90dc85f7",
     "subject": "cbi-lca",
     "predicate": "routes",
     "value": [
@@ -623,9 +573,9 @@
         "scope": "Updated exact duty/resource/option scope; no individual eligibility or operational project availability inferred."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-24",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -633,7 +583,7 @@
   },
   {
     "id": "cbi-lca-legal-outcome",
-    "revisionId": "cbi-lca-legal-outcome-af7d566dc9b2b727",
+    "revisionId": "cbi-lca-legal-outcome-f9e8235f00d905db",
     "subject": "cbi-lca",
     "predicate": "legal_outcome",
     "value": "Citizenship through investment subject to government approval, naturalisation or registration, followed by a separate passport process.",
@@ -645,21 +595,11 @@
         "sourceId": "lc",
         "locator": "NEF US$240,000 up to four; bonds US$300,000 plus US$50,000 administration; other options.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-old",
-        "locator": "Conflicting older US$100,000 price; used only to document official-page inconsistency.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-uk",
-        "locator": "Saint Lucia visit visas required from 5 March 2026; transitional period has ended.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -667,7 +607,7 @@
   },
   {
     "id": "cbi-lca-intake-observation",
-    "revisionId": "cbi-lca-intake-observation-fe70b85ce720533b",
+    "revisionId": "cbi-lca-intake-observation-70debe05469fd537",
     "subject": "cbi-lca",
     "predicate": "intake_observation",
     "value": {
@@ -678,27 +618,24 @@
     },
     "verification": "partial",
     "valueStatus": "known",
-    "conditions": [],
+    "conditions": [
+      "Saint Lucia’s board intends to follow this timetable while negotiations continue. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030."
+    ],
     "evidence": [
+      {
+        "sourceId": "transition-lc-board",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-07 notice.",
+        "scope": "Saint Lucia’s board intends to follow this timetable while negotiations continue."
+      },
       {
         "sourceId": "lc",
         "locator": "NEF US$240,000 up to four; bonds US$300,000 plus US$50,000 administration; other options.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-old",
-        "locator": "Conflicting older US$100,000 price; used only to document official-page inconsistency.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "lc-uk",
-        "locator": "Saint Lucia visit visas required from 5 March 2026; transitional period has ended.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-20",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -709,7 +646,7 @@
   },
   {
     "id": "cbi-lca-travel-gbr",
-    "revisionId": "cbi-lca-travel-gbr-64ae5851177346df",
+    "revisionId": "cbi-lca-travel-gbr-144a9b117ffddf33",
     "subject": "cbi-lca",
     "predicate": "travel_gbr",
     "value": {
@@ -726,9 +663,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "UK visitor visa-national list, ordinary passports. Check ETA eligibility separately.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -739,7 +676,7 @@
   },
   {
     "id": "cbi-lca-travel-usa",
-    "revisionId": "cbi-lca-travel-usa-f618fedf98ae648c",
+    "revisionId": "cbi-lca-travel-usa-c29e83519cfa395b",
     "subject": "cbi-lca",
     "predicate": "travel_usa",
     "value": {
@@ -756,9 +693,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "State Department VWP list and applicable issuance suspensions. Exceptions depend on individual circumstances.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -769,7 +706,7 @@
   },
   {
     "id": "cbi-lca-travel-can",
-    "revisionId": "cbi-lca-travel-can-0e9d057f4b00eb91",
+    "revisionId": "cbi-lca-travel-can-00335f76bd619edd",
     "subject": "cbi-lca",
     "predicate": "travel_can",
     "value": {
@@ -786,9 +723,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IRCC entry list and air eTA criteria. Preserve document, travel mode and status conditions.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -799,7 +736,7 @@
   },
   {
     "id": "cbi-lca-travel-schengen-short-stay",
-    "revisionId": "cbi-lca-travel-schengen-short-stay-e9c0fbdeb2b263b9",
+    "revisionId": "cbi-lca-travel-schengen-short-stay-e6747709b093fd8e",
     "subject": "cbi-lca",
     "predicate": "travel_schengen_short_stay",
     "value": {
@@ -816,9 +753,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "EU 2018/1806 annexes and qualifying footnotes. Separate visa policy from document recognition.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -863,16 +800,16 @@
         "scope": "Historical website discrepancy, resolved for the stated charges by the later gazetted schedules."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": "2024-07-01",
     "effectiveUntil": null,
     "limitations": [
       "The gazetted minimum applies to the applicant and up to three qualifying dependants."
     ],
-    "revisionId": "cbi-lca-cost-9-3679721dbdb77570"
+    "revisionId": "cbi-lca-cost-9-30c86ed94edef6e0"
   },
   {
     "id": "cbi-lca-cost-28",
@@ -910,16 +847,16 @@
         "scope": "Historical website discrepancy, resolved for the stated charges by the later gazetted schedules."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": "2024-07-01",
     "effectiveUntil": null,
     "limitations": [
       "The gazetted minimum applies to the applicant and up to three qualifying dependants."
     ],
-    "revisionId": "cbi-lca-cost-28-b3a5c4e5046fded8"
+    "revisionId": "cbi-lca-cost-28-84bf17e58f65a32e"
   },
   {
     "id": "cbi-lca-editorial-update",
@@ -942,7 +879,7 @@
       "guides": [
         "official-programme-statistics-and-processing"
       ],
-      "checked": "2026-10-22"
+      "checked": "2026-12-20"
     },
     "verification": "partial",
     "valueStatus": "known",
@@ -959,14 +896,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-22",
-    "reviewDueAt": "2026-11-05",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-22",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-lca-editorial-update-1b6c631cae294ed1"
+    "revisionId": "cbi-lca-editorial-update-db92eb258cf2c448"
   },
   {
     "id": "cbi-lca-scenario-item-26",
@@ -996,14 +933,14 @@
         "scope": "Evidence for the stated cost component only."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-lca-scenario-item-26-d6edcd2ff0a94218"
+    "revisionId": "cbi-lca-scenario-item-26-4a3e03aac21b528b"
   },
   {
     "id": "cbi-lca-scenario-item-27",
@@ -1043,14 +980,14 @@
         "scope": "Historical website discrepancy, resolved for the stated charges by the later gazetted schedules."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": "2026-03-23",
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-lca-scenario-item-27-1d0aa20e402f7945"
+    "revisionId": "cbi-lca-scenario-item-27-9f67311a7ed95cca"
   },
   {
     "id": "cbi-lca-scenario-item-28",
@@ -1080,14 +1017,14 @@
         "scope": "Evidence for the stated cost component only."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-lca-scenario-item-28-f23c22286f2895d6"
+    "revisionId": "cbi-lca-scenario-item-28-3b454dc6b09fb1b5"
   },
   {
     "id": "cbi-lca-scenario-item-29",
@@ -1127,14 +1064,14 @@
         "scope": "Historical website discrepancy, resolved for the stated charges by the later gazetted schedules."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": "2026-03-23",
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-lca-scenario-item-29-d5532c84029a8d4f"
+    "revisionId": "cbi-lca-scenario-item-29-5ce102881c3eb619"
   },
   {
     "id": "cbi-lca-scenario-item-30",
@@ -1164,14 +1101,14 @@
         "scope": "Evidence for the stated cost component only."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-lca-scenario-item-30-12bd25cbb1b57896"
+    "revisionId": "cbi-lca-scenario-item-30-dea4aa78cbcfb0be"
   },
   {
     "id": "cbi-lca-scenario-item-31",
@@ -1211,21 +1148,21 @@
         "scope": "Historical website discrepancy, resolved for the stated charges by the later gazetted schedules."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-11-24",
     "effectiveFrom": "2026-03-23",
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-lca-scenario-item-31-01c0a15a3eeb5967"
+    "revisionId": "cbi-lca-scenario-item-31-59829ba04f0cb13d"
   },
   {
     "id": "cbi-lca-obligations",
     "subject": "cbi-lca",
     "predicate": "obligations",
     "value": {
-      "checked": "2026-10-25",
+      "checked": "2026-12-20",
       "eligibilityResources": {
         "minimum": "350000",
         "currency": "USD",
@@ -1423,16 +1360,16 @@
         "scope": "Independent CBI primary-source review from 25 October 2026; older claims retain their own review dates."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-24",
-    "reviewMethod": "Migrated current independently reviewed CBI original factual compilation; primary document locators and scope retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [
       "Partial research; unresolved operational applicability, appointments, charges and document duties remain explicit."
     ],
-    "revisionId": "cbi-lca-obligations-590ad1d5b82256c9"
+    "revisionId": "cbi-lca-obligations-18172e08ab908577"
   },
   {
     "id": "cbi-lca-financial-resources",
@@ -1463,16 +1400,16 @@
         "scope": "Independent CBI primary-source review from 25 October 2026; older claims retain their own review dates."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-24",
-    "reviewMethod": "Migrated current independently reviewed CBI original factual compilation; primary document locators and scope retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [
       "Partial research; unresolved operational applicability, appointments, charges and document duties remain explicit."
     ],
-    "revisionId": "cbi-lca-financial-resources-e06c0edc9b24e873"
+    "revisionId": "cbi-lca-financial-resources-660d2787ea8255e6"
   },
   {
     "id": "cbi-lca-built-property-single_adult-capital",
@@ -1503,16 +1440,16 @@
         "scope": "USD500000 qualifying capital and USD30000 applicant administration; other fees are additional."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Original CBI primary legal-document review; operational availability remains unresolved",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [
       "No personal eligibility, inventory, contractual refund, asset quality or resale outcome is established."
     ],
-    "revisionId": "cbi-lca-built-property-single_adult-capital-de96def6c647475f"
+    "revisionId": "cbi-lca-built-property-single_adult-capital-9682fc1302b64c9a"
   },
   {
     "id": "cbi-lca-built-property-single_adult-government_charge",
@@ -1543,16 +1480,16 @@
         "scope": "USD500000 qualifying capital and USD30000 applicant administration; other fees are additional."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Original CBI primary legal-document review; operational availability remains unresolved",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [
       "No personal eligibility, inventory, contractual refund, asset quality or resale outcome is established."
     ],
-    "revisionId": "cbi-lca-built-property-single_adult-government_charge-4fa69aa82f57a53f"
+    "revisionId": "cbi-lca-built-property-single_adult-government_charge-798cda36d7896a49"
   },
   {
     "id": "cbi-lca-built-property-couple_two_children_under12-capital",
@@ -1583,16 +1520,16 @@
         "scope": "USD500000 qualifying capital and USD30000 applicant administration; other fees are additional."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Original CBI primary legal-document review; operational availability remains unresolved",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [
       "No personal eligibility, inventory, contractual refund, asset quality or resale outcome is established."
     ],
-    "revisionId": "cbi-lca-built-property-couple_two_children_under12-capital-dae91f3181571e30"
+    "revisionId": "cbi-lca-built-property-couple_two_children_under12-capital-73a5fe0061a07320"
   },
   {
     "id": "cbi-lca-built-property-couple_two_children_under12-government_charge",
@@ -1623,30 +1560,30 @@
         "scope": "USD500000 qualifying capital and USD30000 applicant administration; other fees are additional."
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Original CBI primary legal-document review; operational availability remains unresolved",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [
       "No personal eligibility, inventory, contractual refund, asset quality or resale outcome is established."
     ],
-    "revisionId": "cbi-lca-built-property-couple_two_children_under12-government_charge-d06732c449a31b1c"
+    "revisionId": "cbi-lca-built-property-couple_two_children_under12-government_charge-69855e2597f454cb"
   },
   {
     "id": "cbi-lca-editorial-transition",
-    "revisionId": "cbi-lca-editorial-transition-dc914fb1303eafb2",
+    "revisionId": "cbi-lca-editorial-transition-560975b153fd5427",
     "subject": "cbi-lca",
     "predicate": "editorial_update",
     "value": {
-      "checked": "2026-11-14",
+      "checked": "2026-12-20",
       "items": [
         {
-          "label": "Government transition position",
-          "text": "At the government briefing dated 9 November 2026, Prime Minister Philip J. Pierre said Saint Lucia had written to the EU after the response deadline was extended to 12 November. He declined to disclose the letter until receipt was acknowledged and said dialogue was continuing. A diplomatic response deadline is not an application cutoff. This briefing does not reveal whether Saint Lucia offered a phase-out or establish a programme closure or visa suspension.",
-          "source": "transition-lc-briefing",
-          "checked": "2026-11-14"
+          "label": "Board timetable",
+          "text": "Saint Lucia’s board intends to follow this timetable while negotiations continue. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030. This does not establish a change to destination entry rules.",
+          "source": "transition-lc-board",
+          "checked": "2026-12-20"
         },
         {
           "label": "Published processing guideline",
@@ -1672,9 +1609,9 @@
     ],
     "evidence": [
       {
-        "sourceId": "transition-lc-briefing",
-        "locator": "1:27:19–1:33:07: response deadline extension, letter sent, contents withheld and continuing dialogue.",
-        "scope": "Primary-source statement and its express limits."
+        "sourceId": "transition-lc-board",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-07 notice.",
+        "scope": "Saint Lucia’s board intends to follow this timetable while negotiations continue."
       },
       {
         "sourceId": "update-lc-faq",
@@ -1687,10 +1624,10 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original speaker’s statement on the government/national-broadcaster channel reviewed via timestamped automatic transcript; transcription names normalized. Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates. New primary transition item reviewed on 14 November; inherited items keep their own dated scope and partial verification.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "NEF schedule and SI 106, Act 22, SI 57 and 7 December board notice. Retain the unresolved day count and project availability.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [

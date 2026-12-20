@@ -11,11 +11,11 @@
     "basis": "Original compilation; no upstream republication licence asserted"
   },
   "retrieval": {
-    "retrievedAt": "2026-10-25T08:26:36.066Z",
-    "lastAttempt": "2026-10-25T08:26:36.066Z",
-    "method": "retrieval_hash_only",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "public_page_read",
     "health": "available",
-    "hash": "26ff33e5e8e270589b70bde042e7b9e7bb3cb020f35e496a10b8b6c4808b1f65"
+    "hash": "6342db1afe74d738fd7b816874ff4649a9e016e57baf4a4f75e37e1923c97fd8"
   },
   "manualReview": {
     "intervalDays": 14,

@@ -1,6 +1,6 @@
 # Releases and integrity
 
-API v1, schema 0.1.0, software 0.2.1, dataset 2026-11-27.2 are independently
+API v1, schema 0.1.0, software 0.2.1, dataset 2026-12-20.1 are independently
 versioned. A correction requires a new immutable dataset ID and GitHub tag.
 The manifest records the public canonical source commit, normalized-input hash,
 fixed generation time, build-tool/package versions, coverage and file SHA-256s.
@@ -13,7 +13,7 @@ Git tree, package tarball and dataset/source archives. A public release contains
 JSON shards, CSV, schemas, code/CLI, lockfile and reproducible instructions.
 No private source is required by public CI or examples.
 
-Releases 2026-11-14.1, 2026-10-25.2 and 2026-10-25.1 are hosted. Retain all public archives; host the
+The hosted index lists the currently queryable releases. Retain all public archives; host the
 current and previous seven once available. Withdrawn releases remain identifiable
 in the index and return 410. Older downloadable data need not remain query-hosted.
 A factual correction normally publishes another release rather than overwriting
@@ -39,3 +39,11 @@ Release 2026-11-24.1 adds published São Tomé and Príncipe and Saint Lucia hou
 Release 2026-11-27.1 adds the 26 November PMO-confirmed St Kitts application cutoff and processing timetable. It changes three scoped claims only; prices, other programmes and destination rules retain their dates. The previous eight snapshots remain downloadable; current and previous seven are query-hosted.
 
 Release 2026-11-27.2 aligns the prominent St Kitts key note with the same verified timetable. The first release remains immutable; no source facts or other claim dates change.
+
+## 2026-12-20.1
+
+All 354 programme claims were reviewed for their stated scope. Each record links to evidence locators, a review method and its next deadline. Review includes decisions to retain partial evidence, leave values unknown or flag an unresolved record. The activity series and historical observations retain their own dates.
+
+The November and December notices distinguish the agreed Antigua, Dominica and St Kitts timetables from the Saint Lucia board position and the Grenada proposal. New applications, processing and termination have separate dates. The Nauru tariff gives two filing cutoffs. The earlier boundary remains in force for calculations until clarified. The St Kitts production estimate has been withdrawn. The Turkish enforcement total remains a historical attribution pending direct confirmation and is marked unverified.
+
+The changes file maps each preceding revision to its successor. Monitor receipts describe access only and cannot advance evidence dates.

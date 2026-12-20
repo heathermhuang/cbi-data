@@ -15,11 +15,11 @@
     "method": "Independent primary-source CBI review; legal document locators and limitations recorded"
   },
   "retrieval": {
-    "retrievedAt": "2026-10-25T09:14:10.344Z",
-    "lastAttempt": "2026-10-25T09:14:10.344Z",
-    "method": "retrieval_hash_only",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "public_page_read",
     "health": "available",
-    "hash": "1a5b66469d74ca2ea86886dfb005593a9d6ed193ca302ab3bed1497344a49699"
+    "hash": "a033f28b23e64c96801a93bf0abf45af47a27b1b8d411f4a2dccde23b8af9f14"
   },
   "manualReview": {
     "intervalDays": 14,

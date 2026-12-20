@@ -1,7 +1,7 @@
 [
   {
     "id": "cbi-stp-capital",
-    "revisionId": "cbi-stp-capital-62ac471eb1b1a01d",
+    "revisionId": "cbi-stp-capital-6885ef617df187e9",
     "subject": "cbi-stp",
     "predicate": "capital",
     "value": "US$90,000 FNT contribution",
@@ -15,9 +15,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -25,7 +25,7 @@
   },
   {
     "id": "cbi-stp-capitalType",
-    "revisionId": "cbi-stp-capitalType-8682fa79795556a8",
+    "revisionId": "cbi-stp-capitalType-61a51a6df43fa4c7",
     "subject": "cbi-stp",
     "predicate": "capitalType",
     "value": "Non-refundable contribution",
@@ -34,24 +34,14 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "st-family",
-        "locator": "Adult dependant naturalisation/passport stage suspended pending new law; submission/approval can continue.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -59,7 +49,7 @@
   },
   {
     "id": "cbi-stp-hold",
-    "revisionId": "cbi-stp-hold-42f041ab707e373f",
+    "revisionId": "cbi-stp-hold-05aa8d70a4983acc",
     "subject": "cbi-stp",
     "predicate": "hold",
     "value": "No redeemable investment on cited fund option",
@@ -68,11 +58,6 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
@@ -83,9 +68,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -93,7 +78,7 @@
   },
   {
     "id": "cbi-stp-presence",
-    "revisionId": "cbi-stp-presence-22d5fc04b78c0e6b",
+    "revisionId": "cbi-stp-presence-07259721a175792e",
     "subject": "cbi-stp",
     "predicate": "presence",
     "value": "Consular guidance says no residence or visit",
@@ -102,11 +87,6 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
@@ -117,9 +97,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -127,7 +107,7 @@
   },
   {
     "id": "cbi-stp-family",
-    "revisionId": "cbi-stp-family-118ddc6af608f401",
+    "revisionId": "cbi-stp-family-c9b07f7f58275104",
     "subject": "cbi-stp",
     "predicate": "family",
     "value": "US$95,000 up to 4; adult dependant completion currently restricted",
@@ -136,11 +116,6 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
@@ -151,9 +126,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -161,7 +136,7 @@
   },
   {
     "id": "cbi-stp-caveat",
-    "revisionId": "cbi-stp-caveat-784d429d62e2d31f",
+    "revisionId": "cbi-stp-caveat-3aac80660e526b00",
     "subject": "cbi-stp",
     "predicate": "caveat",
     "value": "21 September 2026 notice: adult children 18–30 and dependent parents/grandparents 55 + can be processed/approved, but naturalisation and passport issuance pause pending law. Two-month target is not proven delivery.",
@@ -185,9 +160,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -195,7 +170,7 @@
   },
   {
     "id": "cbi-stp-alert",
-    "revisionId": "cbi-stp-alert-224ac78d1180ec99",
+    "revisionId": "cbi-stp-alert-c678137ef04b0613",
     "subject": "cbi-stp",
     "predicate": "alert",
     "value": "Affected adult dependant naturalisation and passports are paused pending new law.",
@@ -204,24 +179,14 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "st-price",
-        "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-family",
         "locator": "Adult dependant naturalisation/passport stage suspended pending new law; submission/approval can continue.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -229,7 +194,7 @@
   },
   {
     "id": "cbi-stp-processing",
-    "revisionId": "cbi-stp-processing-2b6fcb27fb8a1acb",
+    "revisionId": "cbi-stp-processing-319e5b802dd90858",
     "subject": "cbi-stp",
     "predicate": "processing",
     "value": "2 months (consular target)",
@@ -238,24 +203,14 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "st-family",
-        "locator": "Adult dependant naturalisation/passport stage suspended pending new law; submission/approval can continue.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -263,7 +218,7 @@
   },
   {
     "id": "cbi-stp-presenceShort",
-    "revisionId": "cbi-stp-presenceShort-30cf9b41d4e89e3d",
+    "revisionId": "cbi-stp-presenceShort-7eb34265c091735e",
     "subject": "cbi-stp",
     "predicate": "presenceShort",
     "value": "No residence / visit",
@@ -272,11 +227,6 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
@@ -287,9 +237,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -315,18 +265,18 @@
         "scope": "Evidence for the stated cost component only."
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-11-24",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-stp-feeNote-ac11e566bb16dac5"
+    "revisionId": "cbi-stp-feeNote-d9be9a6b20e7264e"
   },
   {
     "id": "cbi-stp-keyNote",
-    "revisionId": "cbi-stp-keyNote-559498a2a60b12a5",
+    "revisionId": "cbi-stp-keyNote-a18cdf8eacc077df",
     "subject": "cbi-stp",
     "predicate": "keyNote",
     "value": "Affected adult dependant completion is paused.",
@@ -350,9 +300,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -360,7 +310,7 @@
   },
   {
     "id": "cbi-stp-familyScenario",
-    "revisionId": "cbi-stp-familyScenario-3be8408500f08074",
+    "revisionId": "cbi-stp-familyScenario-6d8bcc1cc32fd274",
     "subject": "cbi-stp",
     "predicate": "familyScenario",
     "value": "Principal, spouse and two children aged under 12; qualifying family only.",
@@ -369,24 +319,14 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "st-family",
-        "locator": "Adult dependant naturalisation/passport stage suspended pending new law; submission/approval can continue.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -394,7 +334,7 @@
   },
   {
     "id": "cbi-stp-passportDelivery",
-    "revisionId": "cbi-stp-passportDelivery-0fcacbf5ddeeced3",
+    "revisionId": "cbi-stp-passportDelivery-3f471e946e9ab5a3",
     "subject": "cbi-stp",
     "predicate": "passportDelivery",
     "value": "No independently verified end-to-end passport delivery time",
@@ -403,24 +343,14 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "st-family",
-        "locator": "Adult dependant naturalisation/passport stage suspended pending new law; submission/approval can continue.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -428,7 +358,7 @@
   },
   {
     "id": "cbi-stp-routeType",
-    "revisionId": "cbi-stp-routeType-b1f8be22b2f4f844",
+    "revisionId": "cbi-stp-routeType-12efbe7d09ec4ee9",
     "subject": "cbi-stp",
     "predicate": "routeType",
     "value": "Contribution",
@@ -437,24 +367,14 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "st-family",
-        "locator": "Adult dependant naturalisation/passport stage suspended pending new law; submission/approval can continue.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -462,7 +382,7 @@
   },
   {
     "id": "cbi-stp-amount",
-    "revisionId": "cbi-stp-amount-b0f8605b417fab8b",
+    "revisionId": "cbi-stp-amount-4aaa8f3114f7ee6f",
     "subject": "cbi-stp",
     "predicate": "amount",
     "value": {
@@ -479,9 +399,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -489,7 +409,7 @@
   },
   {
     "id": "cbi-stp-family-amount",
-    "revisionId": "cbi-stp-family-amount-3fd1ff31084491c6",
+    "revisionId": "cbi-stp-family-amount-e948bb089594ed5a",
     "subject": "cbi-stp",
     "predicate": "family_amount",
     "value": {
@@ -516,9 +436,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -528,7 +448,7 @@
   },
   {
     "id": "cbi-stp-routes",
-    "revisionId": "cbi-stp-routes-7c8813121cb243a1",
+    "revisionId": "cbi-stp-routes-371895a457d32f60",
     "subject": "cbi-stp",
     "predicate": "routes",
     "value": [
@@ -559,9 +479,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -569,7 +489,7 @@
   },
   {
     "id": "cbi-stp-legal-outcome",
-    "revisionId": "cbi-stp-legal-outcome-f6104e5212911a4b",
+    "revisionId": "cbi-stp-legal-outcome-bcc23f67fa818662",
     "subject": "cbi-stp",
     "predicate": "legal_outcome",
     "value": "Citizenship through investment subject to government approval, naturalisation or registration, followed by a separate passport process.",
@@ -578,24 +498,14 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "st-family",
-        "locator": "Adult dependant naturalisation/passport stage suspended pending new law; submission/approval can continue.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -603,7 +513,7 @@
   },
   {
     "id": "cbi-stp-intake-observation",
-    "revisionId": "cbi-stp-intake-observation-8363d69e61e80436",
+    "revisionId": "cbi-stp-intake-observation-e49174289cc1e917",
     "subject": "cbi-stp",
     "predicate": "intake_observation",
     "value": {
@@ -617,11 +527,6 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "st",
-        "locator": "Government confirms citizenship program and National Transformation Fund.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "st-price",
         "locator": "US$90,000 single, US$95,000 up to four; no residence/visit; advertised timing, not a guarantee.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
@@ -632,9 +537,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-20",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -645,7 +550,7 @@
   },
   {
     "id": "cbi-stp-travel-gbr",
-    "revisionId": "cbi-stp-travel-gbr-8c21e9824ca6f3bc",
+    "revisionId": "cbi-stp-travel-gbr-40f8ab106177a724",
     "subject": "cbi-stp",
     "predicate": "travel_gbr",
     "value": {
@@ -662,9 +567,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "UK visitor visa-national list, ordinary passports. Check ETA eligibility separately.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -675,7 +580,7 @@
   },
   {
     "id": "cbi-stp-travel-usa",
-    "revisionId": "cbi-stp-travel-usa-bf9dd6884bdc673a",
+    "revisionId": "cbi-stp-travel-usa-00b4b100f3dda786",
     "subject": "cbi-stp",
     "predicate": "travel_usa",
     "value": {
@@ -692,9 +597,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "State Department VWP list and applicable issuance suspensions. Exceptions depend on individual circumstances.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -705,7 +610,7 @@
   },
   {
     "id": "cbi-stp-travel-can",
-    "revisionId": "cbi-stp-travel-can-7bbf35f97989e94d",
+    "revisionId": "cbi-stp-travel-can-74283984dc7a4b76",
     "subject": "cbi-stp",
     "predicate": "travel_can",
     "value": {
@@ -722,9 +627,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IRCC entry list and air eTA criteria. Preserve document, travel mode and status conditions.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -735,7 +640,7 @@
   },
   {
     "id": "cbi-stp-travel-schengen-short-stay",
-    "revisionId": "cbi-stp-travel-schengen-short-stay-6e2ef60a1d28e4cc",
+    "revisionId": "cbi-stp-travel-schengen-short-stay-22c8bc72067111de",
     "subject": "cbi-stp",
     "predicate": "travel_schengen_short_stay",
     "value": {
@@ -752,9 +657,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "EU 2018/1806 annexes and qualifying footnotes. Separate visa policy from document recognition.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -794,16 +699,16 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-11-24",
     "effectiveFrom": "2025-08-01",
     "effectiveUntil": null,
     "limitations": [
       "The family contribution applies to a two-to-four-person application subject to eligibility."
     ],
-    "revisionId": "cbi-stp-cost-8-2c21b4ef834ccae8"
+    "revisionId": "cbi-stp-cost-8-aacf3ac320a91dff"
   },
   {
     "id": "cbi-stp-cost-27",
@@ -836,16 +741,16 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-11-24",
     "effectiveFrom": "2025-08-01",
     "effectiveUntil": null,
     "limitations": [
       "The family contribution applies to a two-to-four-person application subject to eligibility."
     ],
-    "revisionId": "cbi-stp-cost-27-28a22a3e86af081a"
+    "revisionId": "cbi-stp-cost-27-080ecb8b01c91be7"
   },
   {
     "id": "cbi-stp-editorial-update",
@@ -862,7 +767,7 @@
       "guides": [
         "official-programme-statistics-and-processing"
       ],
-      "checked": "2026-10-23"
+      "checked": "2026-12-20"
     },
     "verification": "partial",
     "valueStatus": "known",
@@ -874,14 +779,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-23",
-    "reviewDueAt": "2026-11-06",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
     "observedAt": "2026-10-23",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-stp-editorial-update-564ec441f6d21c59"
+    "revisionId": "cbi-stp-editorial-update-2417bc0d17b6436c"
   },
   {
     "id": "cbi-stp-processing-single",
@@ -914,11 +819,11 @@
     "effectiveFrom": "2025-08-01",
     "effectiveUntil": null,
     "limitations": [],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
     "observedAt": "2026-11-24",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
-    "revisionId": "cbi-stp-processing-single-e9956760e4bb154e"
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
+    "revisionId": "cbi-stp-processing-single-cfe402a631146ee6"
   },
   {
     "id": "cbi-stp-processing-family",
@@ -951,10 +856,10 @@
     "effectiveFrom": "2025-08-01",
     "effectiveUntil": null,
     "limitations": [],
-    "reviewedAt": "2026-11-24",
-    "reviewDueAt": "2026-12-08",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
     "observedAt": "2026-11-24",
-    "reviewMethod": "Scoped review of the dated legislation and published fee schedule",
-    "revisionId": "cbi-stp-processing-family-1bb99148153bcf0a"
+    "reviewMethod": "Decree 07/2025 Annex I, consular family notice and application guidance. Do not infer adult dependant completion.",
+    "revisionId": "cbi-stp-processing-family-6c4d5aeed59a6759"
   }
 ]

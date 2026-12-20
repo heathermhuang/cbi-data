@@ -1,0 +1,28 @@
+{
+  "id": "transition-lc-board",
+  "publisher": "Saint Lucia CIU",
+  "title": "Saint Lucia’s board intends to follow this timetable while negotiations continue (mirrored notice)",
+  "url": "https://a.storyblok.com/f/176292/x/9c136ccc47/saint_lucia-s_citizenship_by_investment_programme_-_discussion_with.pdf",
+  "authorityType": "Programme authority publication via document mirror",
+  "documentDate": "2026-12-07",
+  "rights": {
+    "disposition": "link_only",
+    "use": "Original factual paraphrases and source pointers only; no source documents or transcripts distributed.",
+    "basis": "Original compilation; linked publications retain their own rights"
+  },
+  "retrieval": {
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "official_notice_read",
+    "health": "available",
+    "hash": "6fc1062f23b8f55a4bbc8939fc332694fc20947aa0b01f9318135f47fd89ed15"
+  },
+  "manualReview": {
+    "intervalDays": 7,
+    "rationale": "Transition positions can change quickly; an announcement does not establish operative closure or a destination rule."
+  },
+  "reviewObservation": {
+    "date": "2026-12-20",
+    "method": "Reviewed the application, processing and end dates separately from their legal status. Saint Lucia’s board intends to follow this timetable while negotiations continue."
+  }
+}

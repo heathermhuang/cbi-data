@@ -11,18 +11,18 @@
     "basis": "CBI original compilation; upstream rights retained"
   },
   "retrieval": {
-    "retrievedAt": null,
-    "lastAttempt": "2026-10-25T08:37:07.920Z",
-    "method": "not_extracted",
-    "health": "unavailable",
-    "hash": null
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "official_pdf_read",
+    "health": "available",
+    "hash": "85f9f53c04d6abc2a724155e31b0dd05f85c7d1cc4ab786bf5e74b40abf15fa7"
   },
   "manualReview": {
     "intervalDays": 14,
     "rationale": "Evidence interpretation requires editorial review; a successful fetch is not verification."
   },
   "reviewObservation": {
-    "date": "2026-10-22",
-    "method": "Downloaded from the official statistics page; page 19 extracted and visually checked. These are application counts, not people, matched cohorts or personal approval probabilities."
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   }
 }

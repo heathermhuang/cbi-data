@@ -1,7 +1,7 @@
 [
   {
     "id": "cbi-dma-capital",
-    "revisionId": "cbi-dma-capital-ffbc8341e5bb802f",
+    "revisionId": "cbi-dma-capital-60cd2a539f516952",
     "subject": "cbi-dma",
     "predicate": "capital",
     "value": "US$200,000 EDF contribution",
@@ -15,9 +15,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -25,7 +25,7 @@
   },
   {
     "id": "cbi-dma-capitalType",
-    "revisionId": "cbi-dma-capitalType-95f7752d3193948f",
+    "revisionId": "cbi-dma-capitalType-b10c6d10905bb526",
     "subject": "cbi-dma",
     "predicate": "capitalType",
     "value": "Non-refundable contribution",
@@ -37,21 +37,11 @@
         "sourceId": "dm",
         "locator": "US$200,000 single; US$250,000 up to four; additional fees and dependants.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-timing",
-        "locator": "Approval timing is not passport delivery; passport requires a separate application",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -59,7 +49,7 @@
   },
   {
     "id": "cbi-dma-hold",
-    "revisionId": "cbi-dma-hold-8176ca6c2008dfcb",
+    "revisionId": "cbi-dma-hold-250fcb76b37594bc",
     "subject": "cbi-dma",
     "predicate": "hold",
     "value": "Approved property USD 200,000; hold 3 years, or 5 years before resale to a subsequent CBI applicant.",
@@ -83,9 +73,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -93,7 +83,7 @@
   },
   {
     "id": "cbi-dma-presence",
-    "revisionId": "cbi-dma-presence-e4def1ce00ccfc28",
+    "revisionId": "cbi-dma-presence-f1e966dee8746310",
     "subject": "cbi-dma",
     "predicate": "presence",
     "value": "Direct naturalisation; current presence obligations must be checked for the applicant cohort",
@@ -107,19 +97,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "dm-timing",
         "locator": "Approval timing is not passport delivery; passport requires a separate application",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -127,7 +112,7 @@
   },
   {
     "id": "cbi-dma-family",
-    "revisionId": "cbi-dma-family-188b6184e77532d6",
+    "revisionId": "cbi-dma-family-2a7b9e5e4f25053a",
     "subject": "cbi-dma",
     "predicate": "family",
     "value": "US$250,000 main applicant + up to 3 qualifying dependants",
@@ -141,19 +126,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "dm-timing",
         "locator": "Approval timing is not passport delivery; passport requires a separate application",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -161,14 +141,19 @@
   },
   {
     "id": "cbi-dma-caveat",
-    "revisionId": "cbi-dma-caveat-c48cf01d8831d1e4",
+    "revisionId": "cbi-dma-caveat-6a71e293a22a51bc",
     "subject": "cbi-dma",
     "predicate": "caveat",
-    "value": "EU transition discussions; no final application date in the statement. Property attracts government fees from US$75,000. Screening, interview, documents and agent costs are extra.",
+    "value": "Dominica confirmed its transition timetable. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030. Property attracts government fees from US$75,000. Screening, interview, documents and agent costs are extra.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
+      {
+        "sourceId": "transition-dm-timetable",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-04 notice.",
+        "scope": "Dominica confirmed its transition timetable."
+      },
       {
         "sourceId": "dm",
         "locator": "US$200,000 single; US$250,000 up to four; additional fees and dependants.",
@@ -183,24 +168,19 @@
         "sourceId": "dm-timing",
         "locator": "Approval timing is not passport delivery; passport requires a separate application",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "transition-dm-statement",
-        "locator": "Statement dated 28 October 2026: June 2028 request, transition/support discussions and communication by 12 November.",
-        "scope": "Dated announced government position only; not a final closure instrument or travel guarantee."
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-dma-alert",
-    "revisionId": "cbi-dma-alert-708f8de80e979aa7",
+    "revisionId": "cbi-dma-alert-317a048d483fab1e",
     "subject": "cbi-dma",
     "predicate": "alert",
     "value": "",
@@ -212,21 +192,11 @@
         "sourceId": "dm",
         "locator": "US$200,000 single; US$250,000 up to four; additional fees and dependants.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-timing",
-        "locator": "Approval timing is not passport delivery; passport requires a separate application",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -234,7 +204,7 @@
   },
   {
     "id": "cbi-dma-processing",
-    "revisionId": "cbi-dma-processing-b8a3615002db9b64",
+    "revisionId": "cbi-dma-processing-dcf2e6788648b660",
     "subject": "cbi-dma",
     "predicate": "processing",
     "value": "3–6 months to approval (most complete files)",
@@ -243,24 +213,14 @@
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "dm",
-        "locator": "US$200,000 single; US$250,000 up to four; additional fees and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "dm-timing",
         "locator": "Approval timing is not passport delivery; passport requires a separate application",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -268,7 +228,7 @@
   },
   {
     "id": "cbi-dma-presenceShort",
-    "revisionId": "cbi-dma-presenceShort-0fb7914397dd791a",
+    "revisionId": "cbi-dma-presenceShort-3a6a1c1b2a66f6a6",
     "subject": "cbi-dma",
     "predicate": "presenceShort",
     "value": "Confirm current rules",
@@ -282,19 +242,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "dm-timing",
         "locator": "Approval timing is not passport delivery; passport requires a separate application",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -302,7 +257,7 @@
   },
   {
     "id": "cbi-dma-feeNote",
-    "revisionId": "cbi-dma-feeNote-f0b43e6c69335bae",
+    "revisionId": "cbi-dma-feeNote-a67bbd0f5785adc6",
     "subject": "cbi-dma",
     "predicate": "feeNote",
     "value": "Passport, document, agent and enhanced due diligence costs are not included.",
@@ -316,19 +271,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
         "sourceId": "dm-timing",
         "locator": "Approval timing is not passport delivery; passport requires a separate application",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -336,31 +286,31 @@
   },
   {
     "id": "cbi-dma-keyNote",
-    "revisionId": "cbi-dma-keyNote-20a580f6fc521d44",
+    "revisionId": "cbi-dma-keyNote-140dbc92fad850ae",
     "subject": "cbi-dma",
     "predicate": "keyNote",
-    "value": "EU transition discussions; no final application date in the statement.",
+    "value": "Dominica confirmed its transition timetable. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030.",
     "verification": "partial",
     "valueStatus": "known",
     "conditions": [],
     "evidence": [
       {
-        "sourceId": "transition-dm-statement",
-        "locator": "Statement dated 28 October 2026: June 2028 request, transition/support discussions and communication by 12 November.",
-        "scope": "Dated announced government position only; not a final closure instrument or travel guarantee."
+        "sourceId": "transition-dm-timetable",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-04 notice.",
+        "scope": "Dominica confirmed its transition timetable."
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": []
   },
   {
     "id": "cbi-dma-familyScenario",
-    "revisionId": "cbi-dma-familyScenario-03c9e6acb74c315a",
+    "revisionId": "cbi-dma-familyScenario-6b5e49b3f0cb5ba3",
     "subject": "cbi-dma",
     "predicate": "familyScenario",
     "value": "Principal, spouse and two children aged under 12; qualifying family only.",
@@ -372,21 +322,11 @@
         "sourceId": "dm",
         "locator": "US$200,000 single; US$250,000 up to four; additional fees and dependants.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-timing",
-        "locator": "Approval timing is not passport delivery; passport requires a separate application",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -394,7 +334,7 @@
   },
   {
     "id": "cbi-dma-passportDelivery",
-    "revisionId": "cbi-dma-passportDelivery-e83184660a7a4d5a",
+    "revisionId": "cbi-dma-passportDelivery-72c5fd65f9325646",
     "subject": "cbi-dma",
     "predicate": "passportDelivery",
     "value": "No independently verified end-to-end passport delivery time",
@@ -406,21 +346,11 @@
         "sourceId": "dm",
         "locator": "US$200,000 single; US$250,000 up to four; additional fees and dependants.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-timing",
-        "locator": "Approval timing is not passport delivery; passport requires a separate application",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -428,7 +358,7 @@
   },
   {
     "id": "cbi-dma-routeType",
-    "revisionId": "cbi-dma-routeType-95709d1da1d5fccf",
+    "revisionId": "cbi-dma-routeType-0940401a6b6eddc1",
     "subject": "cbi-dma",
     "predicate": "routeType",
     "value": "Contribution",
@@ -440,21 +370,11 @@
         "sourceId": "dm",
         "locator": "US$200,000 single; US$250,000 up to four; additional fees and dependants.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-timing",
-        "locator": "Approval timing is not passport delivery; passport requires a separate application",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -462,7 +382,7 @@
   },
   {
     "id": "cbi-dma-amount",
-    "revisionId": "cbi-dma-amount-5f593174d583f62a",
+    "revisionId": "cbi-dma-amount-8f64978a48610cf6",
     "subject": "cbi-dma",
     "predicate": "amount",
     "value": {
@@ -479,9 +399,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -489,7 +409,7 @@
   },
   {
     "id": "cbi-dma-family-amount",
-    "revisionId": "cbi-dma-family-amount-eda8468671b09c5e",
+    "revisionId": "cbi-dma-family-amount-b3d27b0c7e32c95f",
     "subject": "cbi-dma",
     "predicate": "family_amount",
     "value": {
@@ -516,9 +436,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -528,7 +448,7 @@
   },
   {
     "id": "cbi-dma-routes",
-    "revisionId": "cbi-dma-routes-28f12707ad161184",
+    "revisionId": "cbi-dma-routes-c37cd381269be9a2",
     "subject": "cbi-dma",
     "predicate": "routes",
     "value": [
@@ -565,9 +485,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -575,7 +495,7 @@
   },
   {
     "id": "cbi-dma-legal-outcome",
-    "revisionId": "cbi-dma-legal-outcome-64c350ad6fffa2c9",
+    "revisionId": "cbi-dma-legal-outcome-80fd79047bc0a58d",
     "subject": "cbi-dma",
     "predicate": "legal_outcome",
     "value": "Citizenship through investment subject to government approval, naturalisation or registration, followed by a separate passport process.",
@@ -587,21 +507,11 @@
         "sourceId": "dm",
         "locator": "US$200,000 single; US$250,000 up to four; additional fees and dependants.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-timing",
-        "locator": "Approval timing is not passport delivery; passport requires a separate application",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -609,7 +519,7 @@
   },
   {
     "id": "cbi-dma-intake-observation",
-    "revisionId": "cbi-dma-intake-observation-73451061a6405ab4",
+    "revisionId": "cbi-dma-intake-observation-ab56295e9fd0a1ad",
     "subject": "cbi-dma",
     "predicate": "intake_observation",
     "value": {
@@ -620,16 +530,18 @@
     },
     "verification": "partial",
     "valueStatus": "known",
-    "conditions": [],
+    "conditions": [
+      "Dominica confirmed its transition timetable. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030."
+    ],
     "evidence": [
+      {
+        "sourceId": "transition-dm-timetable",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-04 notice.",
+        "scope": "Dominica confirmed its transition timetable."
+      },
       {
         "sourceId": "dm",
         "locator": "US$200,000 single; US$250,000 up to four; additional fees and dependants.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "dm-property",
-        "locator": "Approved property US$200,000; three-year hold; government fees from US$75,000.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
@@ -638,9 +550,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-20",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -651,7 +563,7 @@
   },
   {
     "id": "cbi-dma-travel-gbr",
-    "revisionId": "cbi-dma-travel-gbr-b278408f7a0c94a3",
+    "revisionId": "cbi-dma-travel-gbr-eb24c41fc732bb2f",
     "subject": "cbi-dma",
     "predicate": "travel_gbr",
     "value": {
@@ -668,9 +580,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "UK visitor visa-national list, ordinary passports. Check ETA eligibility separately.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -681,7 +593,7 @@
   },
   {
     "id": "cbi-dma-travel-usa",
-    "revisionId": "cbi-dma-travel-usa-8ebd455ab4409ab3",
+    "revisionId": "cbi-dma-travel-usa-f6c2811968e0df53",
     "subject": "cbi-dma",
     "predicate": "travel_usa",
     "value": {
@@ -703,9 +615,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "State Department VWP list and applicable issuance suspensions. Exceptions depend on individual circumstances.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -716,7 +628,7 @@
   },
   {
     "id": "cbi-dma-travel-can",
-    "revisionId": "cbi-dma-travel-can-b46131982a69ba00",
+    "revisionId": "cbi-dma-travel-can-2bccfac0f5a19f16",
     "subject": "cbi-dma",
     "predicate": "travel_can",
     "value": {
@@ -733,9 +645,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IRCC entry list and air eTA criteria. Preserve document, travel mode and status conditions.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -746,7 +658,7 @@
   },
   {
     "id": "cbi-dma-travel-schengen-short-stay",
-    "revisionId": "cbi-dma-travel-schengen-short-stay-867cd8a6963c0ee7",
+    "revisionId": "cbi-dma-travel-schengen-short-stay-a37755fd3ae3453a",
     "subject": "cbi-dma",
     "predicate": "travel_schengen_short_stay",
     "value": {
@@ -763,9 +675,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "EU 2018/1806 annexes and qualifying footnotes. Separate visa policy from document recognition.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -776,7 +688,7 @@
   },
   {
     "id": "cbi-dma-cost-3",
-    "revisionId": "cbi-dma-cost-3-87f1e5b28498c1db",
+    "revisionId": "cbi-dma-cost-3-45be284467df93cb",
     "subject": "cbi-dma",
     "predicate": "cost_3",
     "value": {
@@ -801,9 +713,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -811,7 +723,7 @@
   },
   {
     "id": "cbi-dma-cost-22",
-    "revisionId": "cbi-dma-cost-22-cf2f88e7b4921a18",
+    "revisionId": "cbi-dma-cost-22-8c48221eeb240778",
     "subject": "cbi-dma",
     "predicate": "cost_22",
     "value": {
@@ -836,9 +748,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-25",
-    "reviewDueAt": "2026-11-08",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -869,14 +781,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-21",
-    "reviewDueAt": "2026-11-04",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-21",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-dma-process-stages-4f0d19892b17a268"
+    "revisionId": "cbi-dma-process-stages-6805fe430944288e"
   },
   {
     "id": "cbi-dma-dated-single-fee-2",
@@ -904,14 +816,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-dma-dated-single-fee-2-55076fe3ef0b178e"
+    "revisionId": "cbi-dma-dated-single-fee-2-17c2f9fea1dedb3b"
   },
   {
     "id": "cbi-dma-dated-single-fee-3",
@@ -939,14 +851,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-dma-dated-single-fee-3-f601ba002ce26e13"
+    "revisionId": "cbi-dma-dated-single-fee-3-ac5815c0475bd783"
   },
   {
     "id": "cbi-dma-dated-single-fee-4",
@@ -974,14 +886,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-dma-dated-single-fee-4-25527d9590574448"
+    "revisionId": "cbi-dma-dated-single-fee-4-d69118ec50535535"
   },
   {
     "id": "cbi-dma-dated-single-fee-5",
@@ -1009,14 +921,14 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-dma-dated-single-fee-5-946ead2744ad19ac"
+    "revisionId": "cbi-dma-dated-single-fee-5-afbd47e33c3da574"
   },
   {
     "id": "cbi-dma-scenario-item-30",
@@ -1046,14 +958,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-dma-scenario-item-30-2d8074d4587e3897"
+    "revisionId": "cbi-dma-scenario-item-30-f393ce28751df882"
   },
   {
     "id": "cbi-dma-scenario-item-31",
@@ -1083,14 +995,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-dma-scenario-item-31-fab68ca48594abd0"
+    "revisionId": "cbi-dma-scenario-item-31-54072f720caf30e4"
   },
   {
     "id": "cbi-dma-scenario-item-32",
@@ -1120,14 +1032,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-dma-scenario-item-32-9f216deaa72e6ff4"
+    "revisionId": "cbi-dma-scenario-item-32-a503ad072fb84e6e"
   },
   {
     "id": "cbi-dma-scenario-item-33",
@@ -1157,14 +1069,14 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-dma-scenario-item-33-6ad88a36fb7512ce"
+    "revisionId": "cbi-dma-scenario-item-33-686972bff81e4a1a"
   },
   {
     "id": "cbi-dma-scenario-item-34",
@@ -1194,28 +1106,28 @@
         "scope": "Dated fee evidence; eligibility, additional charges and refund terms remain separate"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Original CBI itemization, retaining source-specific limitations",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-dma-scenario-item-34-be50d6838306fe1f"
+    "revisionId": "cbi-dma-scenario-item-34-e677df76deae3db2"
   },
   {
     "id": "cbi-dma-editorial-transition",
-    "revisionId": "cbi-dma-editorial-transition-8c642e06f326501b",
+    "revisionId": "cbi-dma-editorial-transition-dc4f457a9b53ca60",
     "subject": "cbi-dma",
     "predicate": "editorial_update",
     "value": {
-      "checked": "2026-11-14",
+      "checked": "2026-12-20",
       "items": [
         {
-          "label": "Government transition position",
-          "text": "Dominica’s government statement of 28 October 2026 says the EU indicated that Dominica and other OECS CBI countries should transition away from their programmes by June 2028 to retain Schengen visa-free access. It describes discussions over realistic timeframes and financial and technical support, and says Dominica would communicate further by 12 November. This statement does not publish a final phase-out agreement or application cutoff, or confirm a later reply. A stated communication date does not itself close intake.",
-          "source": "transition-dm-statement",
-          "checked": "2026-11-14"
+          "label": "Agreed timetable",
+          "text": "Dominica confirmed its transition timetable. New applications through 31 January 2029, processing through 31 December 2029 and closure on 1 January 2030. This does not establish a change to destination entry rules.",
+          "source": "transition-dm-timetable",
+          "checked": "2026-12-20"
         }
       ],
       "guides": [
@@ -1229,15 +1141,15 @@
     ],
     "evidence": [
       {
-        "sourceId": "transition-dm-statement",
-        "locator": "Statement dated 28 October 2026: June 2028 request, transition/support discussions and communication by 12 November.",
-        "scope": "Primary-source statement and its express limits."
+        "sourceId": "transition-dm-timetable",
+        "locator": "Intake, processing and termination paragraphs of 2026-12-04 notice.",
+        "scope": "Dominica confirmed its transition timetable."
       }
     ],
-    "reviewedAt": "2026-11-14",
-    "reviewDueAt": "2026-11-21",
-    "reviewMethod": "Original official publication reviewed for the stated transition facts; prices, travel rules and unrelated claims retain their own dates.",
-    "observedAt": "2026-11-14",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "CBIU fund and property schedules, interviews from age 16, complete-file estimate and December transition notice.",
+    "observedAt": "2026-12-20",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [

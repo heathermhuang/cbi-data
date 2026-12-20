@@ -1,7 +1,7 @@
 [
   {
     "id": "cbi-egy-capital",
-    "revisionId": "cbi-egy-capital-09931f6759f98696",
+    "revisionId": "cbi-egy-capital-eee9b5aafbdff5e4",
     "subject": "cbi-egy",
     "predicate": "capital",
     "value": "US$250,000 Treasury contribution",
@@ -15,9 +15,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -25,7 +25,7 @@
   },
   {
     "id": "cbi-egy-capitalType",
-    "revisionId": "cbi-egy-capitalType-db37d34fea2c70cf",
+    "revisionId": "cbi-egy-capitalType-fc15139fd5dc2935",
     "subject": "cbi-egy",
     "predicate": "capitalType",
     "value": "Non-refundable contribution",
@@ -37,16 +37,11 @@
         "sourceId": "eg",
         "locator": "250000 contribution;300000 property;350000 project capital+100000 contribution;500000 three-year deposit with EGP repayment;five-year asset-retention conditions.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "eg-faq",
-        "locator": "Contribution/property instalments up to a year; citizenship only after full payment.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -54,7 +49,7 @@
   },
   {
     "id": "cbi-egy-hold",
-    "revisionId": "cbi-egy-hold-68b99d05aac5407e",
+    "revisionId": "cbi-egy-hold-746d8df2574f8028",
     "subject": "cbi-egy",
     "predicate": "hold",
     "value": "Property/project retention 5 years; project USD 350,000 capital+USD 100,000 Treasury payment. Deposit USD 500,000 for 3 years, repaid in EGP without interest.",
@@ -73,9 +68,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -83,7 +78,7 @@
   },
   {
     "id": "cbi-egy-presence",
-    "revisionId": "cbi-egy-presence-7ef57fe19e0d4517",
+    "revisionId": "cbi-egy-presence-2526c180f4930e10",
     "subject": "cbi-egy",
     "predicate": "presence",
     "value": "Naturalisation follows approval and completion of the applicable payments.",
@@ -102,9 +97,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -112,7 +107,7 @@
   },
   {
     "id": "cbi-egy-family",
-    "revisionId": "cbi-egy-family-a6f1b298d128a9d8",
+    "revisionId": "cbi-egy-family-b38934daee727687",
     "subject": "cbi-egy",
     "predicate": "family",
     "value": "Family eligibility and dependent fees require separate review",
@@ -131,9 +126,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -141,7 +136,7 @@
   },
   {
     "id": "cbi-egy-caveat",
-    "revisionId": "cbi-egy-caveat-f22fe6bac155b094",
+    "revisionId": "cbi-egy-caveat-6c5d6f6160ce5741",
     "subject": "cbi-egy",
     "predicate": "caveat",
     "value": "Current Cabinet programme page confirms the four investment routes. The deposit is repaid in Egyptian pounds without interest; FX and asset-retention conditions matter. No 6–12-month completion promise is made.",
@@ -160,9 +155,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -170,7 +165,7 @@
   },
   {
     "id": "cbi-egy-alert",
-    "revisionId": "cbi-egy-alert-9412463dbf756990",
+    "revisionId": "cbi-egy-alert-6d4dc56beec0d9be",
     "subject": "cbi-egy",
     "predicate": "alert",
     "value": "",
@@ -182,16 +177,11 @@
         "sourceId": "eg",
         "locator": "250000 contribution;300000 property;350000 project capital+100000 contribution;500000 three-year deposit with EGP repayment;five-year asset-retention conditions.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "eg-faq",
-        "locator": "Contribution/property instalments up to a year; citizenship only after full payment.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -199,7 +189,7 @@
   },
   {
     "id": "cbi-egy-processing",
-    "revisionId": "cbi-egy-processing-6b16a236953cfe43",
+    "revisionId": "cbi-egy-processing-491954f341472513",
     "subject": "cbi-egy",
     "predicate": "processing",
     "value": "Up to 3 months: initial decision from application submission",
@@ -213,14 +203,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "eg-faq",
-        "locator": "Contribution/property instalments up to a year; citizenship only after full payment.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
+        "sourceId": "comparison-eg-current",
+        "locator": "Five steps for applications, initial decision and final decision",
+        "scope": "Application fee and timing only"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -228,7 +218,7 @@
   },
   {
     "id": "cbi-egy-presenceShort",
-    "revisionId": "cbi-egy-presenceShort-1e8c3219b8b08ea5",
+    "revisionId": "cbi-egy-presenceShort-b2d80d55b1e2f8ef",
     "subject": "cbi-egy",
     "predicate": "presenceShort",
     "value": "Confirm application presence",
@@ -247,9 +237,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -257,7 +247,7 @@
   },
   {
     "id": "cbi-egy-feeNote",
-    "revisionId": "cbi-egy-feeNote-6e3867d69a445064",
+    "revisionId": "cbi-egy-feeNote-4b9c2370286864e0",
     "subject": "cbi-egy",
     "predicate": "feeNote",
     "value": "Published contribution and application fee; other personal/document charges are separate.",
@@ -274,11 +264,16 @@
         "sourceId": "eg-faq",
         "locator": "Contribution/property instalments up to a year; citizenship only after full payment.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
+      },
+      {
+        "sourceId": "comparison-eg-current",
+        "locator": "Five steps for applications, initial decision and final decision",
+        "scope": "Application fee and timing only"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -286,7 +281,7 @@
   },
   {
     "id": "cbi-egy-keyNote",
-    "revisionId": "cbi-egy-keyNote-1ceeb9c1551c89c8",
+    "revisionId": "cbi-egy-keyNote-7268f7696b9c4bb3",
     "subject": "cbi-egy",
     "predicate": "keyNote",
     "value": "Instalments delay citizenship until full payment.",
@@ -305,9 +300,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -315,7 +310,7 @@
   },
   {
     "id": "cbi-egy-familyScenario",
-    "revisionId": "cbi-egy-familyScenario-acd04a01e254e9c2",
+    "revisionId": "cbi-egy-familyScenario-e93c7bc0e48c81c2",
     "subject": "cbi-egy",
     "predicate": "familyScenario",
     "value": "Principal, spouse and two children aged under 12; qualifying family only.",
@@ -327,16 +322,11 @@
         "sourceId": "eg",
         "locator": "250000 contribution;300000 property;350000 project capital+100000 contribution;500000 three-year deposit with EGP repayment;five-year asset-retention conditions.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "eg-faq",
-        "locator": "Contribution/property instalments up to a year; citizenship only after full payment.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -344,7 +334,7 @@
   },
   {
     "id": "cbi-egy-passportDelivery",
-    "revisionId": "cbi-egy-passportDelivery-8b8dd6f254f9dcae",
+    "revisionId": "cbi-egy-passportDelivery-5f1ecd073c91e4d4",
     "subject": "cbi-egy",
     "predicate": "passportDelivery",
     "value": "No independently verified end-to-end passport delivery time",
@@ -358,14 +348,14 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       },
       {
-        "sourceId": "eg-faq",
-        "locator": "Contribution/property instalments up to a year; citizenship only after full payment.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
+        "sourceId": "comparison-eg-current",
+        "locator": "Five steps for applications, initial decision and final decision",
+        "scope": "Application fee and timing only"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -373,7 +363,7 @@
   },
   {
     "id": "cbi-egy-routeType",
-    "revisionId": "cbi-egy-routeType-36edd5645823be37",
+    "revisionId": "cbi-egy-routeType-5147df8ce3d0ffe4",
     "subject": "cbi-egy",
     "predicate": "routeType",
     "value": "Contribution",
@@ -385,16 +375,11 @@
         "sourceId": "eg",
         "locator": "250000 contribution;300000 property;350000 project capital+100000 contribution;500000 three-year deposit with EGP repayment;five-year asset-retention conditions.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "eg-faq",
-        "locator": "Contribution/property instalments up to a year; citizenship only after full payment.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -402,7 +387,7 @@
   },
   {
     "id": "cbi-egy-amount",
-    "revisionId": "cbi-egy-amount-bbf1c0cc886a48ea",
+    "revisionId": "cbi-egy-amount-344ad50c1f9c85f2",
     "subject": "cbi-egy",
     "predicate": "amount",
     "value": {
@@ -419,9 +404,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -429,7 +414,7 @@
   },
   {
     "id": "cbi-egy-family-amount",
-    "revisionId": "cbi-egy-family-amount-98851c92dd05191d",
+    "revisionId": "cbi-egy-family-amount-bbaa766867098324",
     "subject": "cbi-egy",
     "predicate": "family_amount",
     "value": null,
@@ -448,9 +433,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Scenario or evidence gap checked. No additional outcome inferred.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -460,7 +445,7 @@
   },
   {
     "id": "cbi-egy-routes",
-    "revisionId": "cbi-egy-routes-0fd72c5b62fdc50b",
+    "revisionId": "cbi-egy-routes-4f4eaf9d57bbd84e",
     "subject": "cbi-egy",
     "predicate": "routes",
     "value": [
@@ -504,9 +489,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -514,7 +499,7 @@
   },
   {
     "id": "cbi-egy-legal-outcome",
-    "revisionId": "cbi-egy-legal-outcome-880d3033373bf661",
+    "revisionId": "cbi-egy-legal-outcome-c88b7f48bf30c19b",
     "subject": "cbi-egy",
     "predicate": "legal_outcome",
     "value": "Citizenship through investment subject to government approval, naturalisation or registration, followed by a separate passport process.",
@@ -526,16 +511,11 @@
         "sourceId": "eg",
         "locator": "250000 contribution;300000 property;350000 project capital+100000 contribution;500000 three-year deposit with EGP repayment;five-year asset-retention conditions.",
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
-      },
-      {
-        "sourceId": "eg-faq",
-        "locator": "Contribution/property instalments up to a year; citizenship only after full payment.",
-        "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -543,7 +523,7 @@
   },
   {
     "id": "cbi-egy-intake-observation",
-    "revisionId": "cbi-egy-intake-observation-46b4b2086a710538",
+    "revisionId": "cbi-egy-intake-observation-a3c4a2ed41357fed",
     "subject": "cbi-egy",
     "predicate": "intake_observation",
     "value": {
@@ -567,9 +547,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-20",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -580,7 +560,7 @@
   },
   {
     "id": "cbi-egy-travel-gbr",
-    "revisionId": "cbi-egy-travel-gbr-6188ec0ed03f35c5",
+    "revisionId": "cbi-egy-travel-gbr-edfc999678489529",
     "subject": "cbi-egy",
     "predicate": "travel_gbr",
     "value": {
@@ -597,9 +577,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "UK visitor visa-national list, ordinary passports. Check ETA eligibility separately.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -610,7 +590,7 @@
   },
   {
     "id": "cbi-egy-travel-usa",
-    "revisionId": "cbi-egy-travel-usa-2558f942279ce60e",
+    "revisionId": "cbi-egy-travel-usa-71a075fd356389b3",
     "subject": "cbi-egy",
     "predicate": "travel_usa",
     "value": {
@@ -627,9 +607,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "State Department VWP list and applicable issuance suspensions. Exceptions depend on individual circumstances.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -640,7 +620,7 @@
   },
   {
     "id": "cbi-egy-travel-can",
-    "revisionId": "cbi-egy-travel-can-eae0b9c21af3b4b9",
+    "revisionId": "cbi-egy-travel-can-55286026a86f89d6",
     "subject": "cbi-egy",
     "predicate": "travel_can",
     "value": {
@@ -657,9 +637,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "IRCC entry list and air eTA criteria. Preserve document, travel mode and status conditions.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -670,7 +650,7 @@
   },
   {
     "id": "cbi-egy-travel-schengen-short-stay",
-    "revisionId": "cbi-egy-travel-schengen-short-stay-e8a5dc2a076b6592",
+    "revisionId": "cbi-egy-travel-schengen-short-stay-b284c9afea7de7d2",
     "subject": "cbi-egy",
     "predicate": "travel_schengen_short_stay",
     "value": {
@@ -687,9 +667,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-13",
-    "reviewDueAt": "2026-10-27",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "EU 2018/1806 annexes and qualifying footnotes. Separate visa policy from document recognition.",
     "observedAt": "2026-10-13",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -700,7 +680,7 @@
   },
   {
     "id": "cbi-egy-cost-15",
-    "revisionId": "cbi-egy-cost-15-d0e06bcbd0eddfd0",
+    "revisionId": "cbi-egy-cost-15-dc965a3d6589c937",
     "subject": "cbi-egy",
     "predicate": "cost_15",
     "value": {
@@ -730,9 +710,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-24",
-    "reviewDueAt": "2026-11-07",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -740,7 +720,7 @@
   },
   {
     "id": "cbi-egy-cost-16",
-    "revisionId": "cbi-egy-cost-16-a49ad706683488b3",
+    "revisionId": "cbi-egy-cost-16-c4f20d9e4b521b9d",
     "subject": "cbi-egy",
     "predicate": "cost_16",
     "value": {
@@ -765,9 +745,9 @@
         "scope": "Dated review of stated claim; not a complete legal or applicant assessment"
       }
     ],
-    "reviewedAt": "2026-10-24",
-    "reviewDueAt": "2026-11-07",
-    "reviewMethod": "Migrated CBI editorial review; source retrieval limitations retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2027-01-03",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-25",
     "effectiveFrom": null,
     "effectiveUntil": null,
@@ -778,7 +758,7 @@
     "subject": "cbi-egy",
     "predicate": "editorial_update",
     "value": {
-      "checked": "2026-10-24",
+      "checked": "2026-12-20",
       "guides": [],
       "timingSummary": "Up to 3 months: initial application decision",
       "items": [
@@ -799,13 +779,13 @@
         "scope": "Stated dated CBI claim only; no general legal clearance"
       }
     ],
-    "reviewedAt": "2026-10-24",
-    "reviewDueAt": "2026-11-07",
-    "reviewMethod": "Migrated original CBI primary-source observation; original scope and review limits retained",
+    "reviewedAt": "2026-12-20",
+    "reviewDueAt": "2026-12-27",
+    "reviewMethod": "Cabinet programme steps, investment options and instalment FAQ. Initial decision differs from final approval. No family subtotal established.",
     "observedAt": "2026-10-24",
     "effectiveFrom": null,
     "effectiveUntil": null,
     "limitations": [],
-    "revisionId": "cbi-egy-editorial-update-609a268e10d10c7b"
+    "revisionId": "cbi-egy-editorial-update-860786352ece9227"
   }
 ]

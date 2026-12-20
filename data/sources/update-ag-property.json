@@ -11,18 +11,18 @@
     "basis": "CBI original compilation; upstream rights retained"
   },
   "retrieval": {
-    "retrievedAt": "2026-10-25T08:37:07.920Z",
-    "lastAttempt": "2026-10-25T08:37:07.920Z",
-    "method": "retrieval_hash_only",
+    "retrievedAt": "2026-12-20T02:16:00Z",
+    "lastAttempt": "2026-12-20T02:16:00Z",
+    "method": "public_page_read",
     "health": "available",
-    "hash": "95cd7decef732dbbf31c164b29272098fa2fd3dc0b45f31052d2a2c397cc30f0"
+    "hash": "25ccca2bfef466c36182247fd78d78b1a1e2dc15ca16607016f0cdddeaed343c"
   },
   "manualReview": {
     "intervalDays": 14,
     "rationale": "Evidence interpretation requires editorial review; a successful fetch is not verification."
   },
   "reviewObservation": {
-    "date": "2026-10-22",
-    "method": "Official text reviewed for the stated claim; other programme terms were not re-audited."
+    "date": "2026-12-20",
+    "method": "Checked cited provisions and qualifications for this release."
   }
 }
