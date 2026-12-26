@@ -1,17 +1,9 @@
 {
-  "at": "2026-12-25T03:28:46.552Z",
+  "at": "2026-12-26T03:26:52.044Z",
   "requests": 89,
   "maximumRequests": 100,
   "sourceCount": 89,
   "observations": [
-    {
-      "sourceIds": [
-        "statistics:H4"
-      ],
-      "state": "unavailable",
-      "unchanged": false,
-      "bytes": 0
-    },
     {
       "sourceIds": [
         "us-restrictions"
@@ -30,24 +22,7 @@
     },
     {
       "sourceIds": [
-        "eu-nauru-condition"
-      ],
-      "state": "unavailable",
-      "unchanged": false,
-      "bytes": 0
-    },
-    {
-      "sourceIds": [
-        "eu-vanuatu-revoked",
-        "vu-eu"
-      ],
-      "state": "unavailable",
-      "unchanged": false,
-      "bytes": 0
-    },
-    {
-      "sourceIds": [
-        "statistics:H1"
+        "statistics:H4"
       ],
       "state": "unavailable",
       "unchanged": false,
@@ -56,30 +31,6 @@
     {
       "sourceIds": [
         "lc-act-2025"
-      ],
-      "state": "unavailable",
-      "unchanged": false,
-      "bytes": 0
-    },
-    {
-      "sourceIds": [
-        "statistics:J1"
-      ],
-      "state": "unavailable",
-      "unchanged": false,
-      "bytes": 0
-    },
-    {
-      "sourceIds": [
-        "statistics:J2"
-      ],
-      "state": "unavailable",
-      "unchanged": false,
-      "bytes": 0
-    },
-    {
-      "sourceIds": [
-        "statistics:H11"
       ],
       "state": "unavailable",
       "unchanged": false,
@@ -103,75 +54,51 @@
     },
     {
       "sourceIds": [
-        "official-gd-agents"
+        "statistics:H1"
       ],
-      "state": "changed_pending_review",
+      "state": "unavailable",
       "unchanged": false,
-      "bytes": 210841
-    },
-    {
-      "sourceIds": [
-        "gd",
-        "official-gd-process"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 227700
-    },
-    {
-      "sourceIds": [
-        "official-dm-agents"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 929975
-    },
-    {
-      "sourceIds": [
-        "transition-dm-timetable"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 398248
-    },
-    {
-      "sourceIds": [
-        "statistics:report-archive"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 195856
-    },
-    {
-      "sourceIds": [
-        "statistics:G1"
-      ],
-      "state": "available",
-      "unchanged": true,
       "bytes": 0
     },
     {
       "sourceIds": [
-        "statistics:G2"
+        "statistics:J1"
       ],
-      "state": "available",
-      "unchanged": true,
+      "state": "unavailable",
+      "unchanged": false,
       "bytes": 0
     },
     {
       "sourceIds": [
-        "statistics:G3"
+        "eu-nauru-condition"
       ],
-      "state": "available",
-      "unchanged": true,
+      "state": "unavailable",
+      "unchanged": false,
       "bytes": 0
     },
     {
       "sourceIds": [
-        "transition-gd-proposal"
+        "statistics:J2"
       ],
-      "state": "available",
-      "unchanged": true,
+      "state": "unavailable",
+      "unchanged": false,
+      "bytes": 0
+    },
+    {
+      "sourceIds": [
+        "eu-vanuatu-revoked",
+        "vu-eu"
+      ],
+      "state": "unavailable",
+      "unchanged": false,
+      "bytes": 0
+    },
+    {
+      "sourceIds": [
+        "statistics:H11"
+      ],
+      "state": "unavailable",
+      "unchanged": false,
       "bytes": 0
     },
     {
@@ -200,6 +127,14 @@
     },
     {
       "sourceIds": [
+        "statistics:NM1"
+      ],
+      "state": "available",
+      "unchanged": true,
+      "bytes": 0
+    },
+    {
+      "sourceIds": [
         "transition-ag-address"
       ],
       "state": "available",
@@ -213,14 +148,6 @@
       "state": "available",
       "unchanged": true,
       "bytes": 0
-    },
-    {
-      "sourceIds": [
-        "dm"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 470585
     },
     {
       "sourceIds": [
@@ -240,6 +167,15 @@
     },
     {
       "sourceIds": [
+        "official-skn-process",
+        "skn-presence"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 186169
+    },
+    {
+      "sourceIds": [
         "ag-current-forms"
       ],
       "state": "changed_pending_review",
@@ -248,19 +184,19 @@
     },
     {
       "sourceIds": [
-        "dm-property"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 478034
-    },
-    {
-      "sourceIds": [
         "ag-ndf"
       ],
       "state": "changed_pending_review",
       "unchanged": false,
       "bytes": 77673
+    },
+    {
+      "sourceIds": [
+        "official-skn-agents"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 213369
     },
     {
       "sourceIds": [
@@ -289,21 +225,11 @@
     },
     {
       "sourceIds": [
-        "dm-timing",
-        "official-dm-process"
+        "skn-biometric"
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 416032
-    },
-    {
-      "sourceIds": [
-        "official-skn-process",
-        "skn-presence"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 186004
+      "bytes": 197585
     },
     {
       "sourceIds": [
@@ -311,47 +237,7 @@
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 262259
-    },
-    {
-      "sourceIds": [
-        "official-skn-agents"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 213369
-    },
-    {
-      "sourceIds": [
-        "eg-faq"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 38125
-    },
-    {
-      "sourceIds": [
-        "skn-biometric"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 197420
-    },
-    {
-      "sourceIds": [
-        "eg"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 31712
-    },
-    {
-      "sourceIds": [
-        "statistics:NM1"
-      ],
-      "state": "unavailable",
-      "unchanged": false,
-      "bytes": 0
+      "bytes": 262001
     },
     {
       "sourceIds": [
@@ -363,19 +249,11 @@
     },
     {
       "sourceIds": [
-        "eu-visa-list"
+        "eg-faq"
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 392083
-    },
-    {
-      "sourceIds": [
-        "statistics:V1"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 215094
+      "bytes": 38125
     },
     {
       "sourceIds": [
@@ -387,6 +265,38 @@
     },
     {
       "sourceIds": [
+        "eg"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 31712
+    },
+    {
+      "sourceIds": [
+        "skn"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 148392
+    },
+    {
+      "sourceIds": [
+        "skn-fees"
+      ],
+      "state": "available",
+      "unchanged": true,
+      "bytes": 0
+    },
+    {
+      "sourceIds": [
+        "eu-visa-list"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 392084
+    },
+    {
+      "sourceIds": [
         "statistics:E1"
       ],
       "state": "available",
@@ -395,23 +305,56 @@
     },
     {
       "sourceIds": [
-        "skn"
+        "statistics:V1"
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 148227
+      "bytes": 215094
+    },
+    {
+      "sourceIds": [
+        "official-gd-agents"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 210848
+    },
+    {
+      "sourceIds": [
+        "gd",
+        "official-gd-process"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 227704
+    },
+    {
+      "sourceIds": [
+        "statistics:report-archive"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 195860
+    },
+    {
+      "sourceIds": [
+        "statistics:G1"
+      ],
+      "state": "available",
+      "unchanged": true,
+      "bytes": 0
     },
     {
       "sourceIds": [
         "lc-si-106-2024"
       ],
       "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 7274
+      "unchanged": true,
+      "bytes": 0
     },
     {
       "sourceIds": [
-        "skn-fees"
+        "statistics:G2"
       ],
       "state": "available",
       "unchanged": true,
@@ -427,7 +370,15 @@
     },
     {
       "sourceIds": [
-        "statistics:H8"
+        "statistics:G3"
+      ],
+      "state": "available",
+      "unchanged": true,
+      "bytes": 0
+    },
+    {
+      "sourceIds": [
+        "transition-gd-proposal"
       ],
       "state": "available",
       "unchanged": true,
@@ -439,7 +390,15 @@
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 108331
+      "bytes": 108332
+    },
+    {
+      "sourceIds": [
+        "statistics:H8"
+      ],
+      "state": "available",
+      "unchanged": true,
+      "bytes": 0
     },
     {
       "sourceIds": [
@@ -451,11 +410,19 @@
     },
     {
       "sourceIds": [
-        "st"
+        "st-family"
       ],
       "state": "changed_pending_review",
-      "unchanged": true,
-      "bytes": 0
+      "unchanged": false,
+      "bytes": 231996
+    },
+    {
+      "sourceIds": [
+        "st-price"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 159252
     },
     {
       "sourceIds": [
@@ -467,11 +434,11 @@
     },
     {
       "sourceIds": [
-        "st-family"
+        "st"
       ],
       "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 231996
+      "unchanged": true,
+      "bytes": 0
     },
     {
       "sourceIds": [
@@ -480,6 +447,15 @@
       "state": "changed_pending_review",
       "unchanged": false,
       "bytes": 44273
+    },
+    {
+      "sourceIds": [
+        "publication-sv-stages",
+        "sv"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": true,
+      "bytes": 0
     },
     {
       "sourceIds": [
@@ -500,14 +476,6 @@
     },
     {
       "sourceIds": [
-        "st-price"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 159252
-    },
-    {
-      "sourceIds": [
         "comparison-vu-dsp-tariff25",
         "vu-current"
       ],
@@ -525,12 +493,35 @@
     },
     {
       "sourceIds": [
-        "publication-sv-stages",
-        "sv"
+        "official-dm-agents"
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 1383
+      "bytes": 929974
+    },
+    {
+      "sourceIds": [
+        "publication-entry-nationality"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 66722
+    },
+    {
+      "sourceIds": [
+        "transition-dm-timetable"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 398028
+    },
+    {
+      "sourceIds": [
+        "ca-conditional-eta"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 30937
     },
     {
       "sourceIds": [
@@ -567,19 +558,19 @@
     },
     {
       "sourceIds": [
+        "dm"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 470585
+    },
+    {
+      "sourceIds": [
         "nr"
       ],
       "state": "changed_pending_review",
       "unchanged": false,
       "bytes": 41293
-    },
-    {
-      "sourceIds": [
-        "publication-entry-nationality"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 66725
     },
     {
       "sourceIds": [
@@ -599,14 +590,6 @@
     },
     {
       "sourceIds": [
-        "ca-conditional-eta"
-      ],
-      "state": "changed_pending_review",
-      "unchanged": false,
-      "bytes": 30940
-    },
-    {
-      "sourceIds": [
         "lc-uk"
       ],
       "state": "changed_pending_review",
@@ -615,11 +598,27 @@
     },
     {
       "sourceIds": [
+        "dm-property"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 478035
+    },
+    {
+      "sourceIds": [
         "uk-visits"
       ],
       "state": "changed_pending_review",
       "unchanged": false,
       "bytes": 75337
+    },
+    {
+      "sourceIds": [
+        "update-tr-enforcement"
+      ],
+      "state": "changed_pending_review",
+      "unchanged": false,
+      "bytes": 145587
     },
     {
       "sourceIds": [
@@ -643,7 +642,7 @@
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 321387
+      "bytes": 317251
     },
     {
       "sourceIds": [
@@ -651,7 +650,7 @@
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 319561
+      "bytes": 319595
     },
     {
       "sourceIds": [
@@ -663,19 +662,12 @@
     },
     {
       "sourceIds": [
-        "update-tr-enforcement"
+        "dm-timing",
+        "official-dm-process"
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 144978
-    },
-    {
-      "sourceIds": [
-        "statistics:AU1"
-      ],
-      "state": "available",
-      "unchanged": true,
-      "bytes": 0
+      "bytes": 416031
     },
     {
       "sourceIds": [
@@ -687,11 +679,19 @@
     },
     {
       "sourceIds": [
+        "statistics:AU1"
+      ],
+      "state": "available",
+      "unchanged": true,
+      "bytes": 0
+    },
+    {
+      "sourceIds": [
         "ch-nauru-visa"
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 218762
+      "bytes": 217011
     },
     {
       "sourceIds": [
@@ -699,7 +699,7 @@
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 455159
+      "bytes": 455191
     },
     {
       "sourceIds": [
@@ -707,7 +707,7 @@
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 171054
+      "bytes": 171052
     },
     {
       "sourceIds": [
@@ -715,7 +715,7 @@
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 175623
+      "bytes": 175621
     },
     {
       "sourceIds": [
@@ -723,11 +723,11 @@
       ],
       "state": "changed_pending_review",
       "unchanged": false,
-      "bytes": 201528
+      "bytes": 201524
     }
   ],
   "legalChangesConfirmed": 0,
   "claimReviewsAdvanced": 0,
   "weeklyDiscovery": "Manual review of official legislation and operational notices required; a retrieval hash is not discovery or legal interpretation.",
-  "workflowURL": "https://github.com/heathermhuang/cbi-data/actions/runs/51717127628"
+  "workflowURL": "https://github.com/heathermhuang/cbi-data/actions/runs/51890288292"
 }
