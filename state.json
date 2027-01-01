@@ -5,11 +5,11 @@
       "skn-presence"
     ],
     "health": "changed_pending_review",
-    "hash": "b755866cb0cf885e53994b4e09b7e55a0f79829009b71323378c70af3fed4ea8",
+    "hash": "b6bd54ae8acfb7d273baf895481ee92a7dc4c1fe5378fea1b0d8eb62a6cc3fc1",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -18,11 +18,11 @@
       "skn-biometric"
     ],
     "health": "changed_pending_review",
-    "hash": "080ebb19ceb49fa6c0f02d46349dc45c22fd57100bf948d6b2b710b4aa112282",
+    "hash": "537ff0355a91d0815a57d7f7ad43eaf196adc6593c5c3e8594d70f1c49d8d77f",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -31,11 +31,11 @@
       "ag"
     ],
     "health": "changed_pending_review",
-    "hash": "8bbc2d6ad3ed5460caaefeb8dbeac913f1089110ccf61354593edb0c0b252011",
+    "hash": "3e3d1a20eb56d82447de8aca4b5d22641ba97f8306f6b8e53545a59f9a825da1",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -44,11 +44,11 @@
       "skn-transition"
     ],
     "health": "changed_pending_review",
-    "hash": "a1136a37c904a3e0550314bee6bddfe0339e6807d155be26fd69b6af7c97fa10",
+    "hash": "de1aaa8701a4a7a7c94aaa3d18dc6ae05f78a4d76a9bd5de2d8d900cbfcb99b9",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -57,11 +57,11 @@
       "ag-ndf"
     ],
     "health": "changed_pending_review",
-    "hash": "235f4a5ebc6662a55e695a48833c29392aa507379cd38a08ce14330812ba12c5",
+    "hash": "597980cdc458c314137cb960cefeac0b5be223b4be128242344e724e288e055c",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -70,11 +70,11 @@
       "skn"
     ],
     "health": "changed_pending_review",
-    "hash": "fc2a61ae09ca7dee9babb6d47bbbeef91ae92e28d85808562e3cb0bdd7ec91d2",
+    "hash": "0e135ccd921545557473b492737b7c444481b37688590777c9988caec7ddf761",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -83,11 +83,11 @@
       "ag-fees"
     ],
     "health": "changed_pending_review",
-    "hash": "dc0c2854b9639fe1ad1343beefe3be0c16d0a11a38c0f6ce1785ddbff5a51364",
+    "hash": "fec5cb024f174f23dbd1d86f5d15d7207e4d4027a24feb2449dd3bd26f208112",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -99,8 +99,8 @@
     "hash": "3830e74bf523aabe72e4709c359cf76c4c5f86c4a17a8f8c2f8dce59a3b4561e",
     "etag": "\"69ec7-62b0603ee2200\"",
     "lastModified": "Mon, 06 Jan 2025 09:11:36 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -108,12 +108,12 @@
     "sourceIds": [
       "eu-visa-list"
     ],
-    "health": "unavailable",
-    "hash": "5a6284f752a194fb42fc744f3bcd9e0b615f84a668defb658c590627521a0b39",
+    "health": "changed_pending_review",
+    "hash": "7298b124c52cd709c9f25f6ade9e8286726b7bfec6e43575842f51fd27686e4f",
     "etag": "\"33312ef12fda2be963f71887c4b4f92d\"",
     "lastModified": "Sun, 27 Dec 2026 03:19:11 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-30T03:28:31.306Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -123,11 +123,11 @@
       "official-gd-process"
     ],
     "health": "changed_pending_review",
-    "hash": "6b3f8777715a9bcabd092748265c39050d19c2127d35ab4b3aa9d800afa940e1",
+    "hash": "618a9a981044bb7637f8404a4f02efe2c497d646a6179825f5b1706bb6d10423",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -139,8 +139,8 @@
     "hash": "50211cfb24656a67c5125b04d8e71b06dcf3fa2afafb6d152405171444c64b27",
     "etag": "W/\"5ef3-a2pEHS00/jbP+X1/bCbuajrjhQs\"",
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -149,11 +149,11 @@
       "st-family"
     ],
     "health": "changed_pending_review",
-    "hash": "bbdde583b13e76cc35b9ee02b6c8b1188798be13cc6f7e14c69cd11865f25150",
+    "hash": "1fcf63905823457bdd6d123a73a6dca9283e5560658990ba81702f0344300502",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -165,7 +165,7 @@
     "hash": null,
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": null,
     "nextEligibleAt": null,
     "extraction": "not_extracted"
@@ -178,7 +178,7 @@
     "hash": null,
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": null,
     "nextEligibleAt": null,
     "extraction": "not_extracted"
@@ -188,11 +188,11 @@
       "vu"
     ],
     "health": "changed_pending_review",
-    "hash": "4ada86c1d992de933251b2c0488b852f8b5eae735a2d828fa85d0ed4297b516c",
+    "hash": "16e06287bc551cbee55fad8474af03dd160da7c07d839a6c35a080f61f49e273",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 03:28:41 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastModified": "Fri, 01 Jan 2027 03:30:14 GMT",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -201,11 +201,11 @@
       "st-price"
     ],
     "health": "changed_pending_review",
-    "hash": "d4b7b86f4e56aff5d11aec1896aae42f5744b3fbd3581fce750c5dd1ba754e04",
+    "hash": "ac04d8f05dbf92f20ae0add444735dbc2762d9513d0b857b417564609228c455",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -218,8 +218,8 @@
     "hash": "015318dbd3f65ec26f832c069cdc7a32d09e09c26da4258f5f5d623985e2a4b4",
     "etag": "\"1f6116-663219fd9a52c\"",
     "lastModified": "Mon, 21 Dec 2026 09:38:47 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -231,8 +231,8 @@
     "hash": "0396e9d658a17f8cdc7564ebff81390e26b2496e4860c849d45ee6b3e39b6648",
     "etag": "\"9d2f6-663219fdfd33d\"",
     "lastModified": "Mon, 21 Dec 2026 09:38:47 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -242,11 +242,11 @@
       "vu-current"
     ],
     "health": "changed_pending_review",
-    "hash": "4b6657167aab3305437f0d5ffa6920fbc4b7b4322541eabdbb80650c934c4c37",
+    "hash": "3dc6055799acbbdf9862aeae578bcdb287499750f463d0c7f1afca55b3511257",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 03:28:42 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastModified": "Fri, 01 Jan 2027 03:30:15 GMT",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -259,8 +259,8 @@
     "hash": "99a06f9e2ff8fa37f7a0842809ed0ff1038b46c4039aeaf26bdbe02194a611de",
     "etag": "\"9b42624f5755a0e571220e3a9013f7ce\"",
     "lastModified": "Thu, 24 Dec 2026 07:10:37 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -269,11 +269,11 @@
       "publication-entry-nationality"
     ],
     "health": "changed_pending_review",
-    "hash": "9738234be7efb162f9c6e3731a514ae1c7be7815797a98d60c3a7fb10e122e07",
+    "hash": "c64f7e2c1a7d87209ef5db9c2f6f2310d92d2a77c0f6e0c9f175048deeb93aa5",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 01:38:59 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastModified": "Fri, 01 Jan 2027 00:18:41 GMT",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -282,11 +282,11 @@
       "dm"
     ],
     "health": "changed_pending_review",
-    "hash": "9db513e759a5c79aa58264ad2070c6b2a6f3ca980969ad70979bb5beb7ccaef6",
+    "hash": "33070f7d1f5c067811acf0b780963d326482a1d627980908d3adb14cc0caff30",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -295,11 +295,11 @@
       "dm-property"
     ],
     "health": "changed_pending_review",
-    "hash": "268c3709149fd34296932a5571e6d1630ca9e62a66dcc661f7c86cf8d86a654a",
+    "hash": "96ef97191ceabb80673221d08b4fa4bb823bfa0f0a6d61cc10f28288c98f1318",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -309,11 +309,11 @@
       "official-dm-process"
     ],
     "health": "changed_pending_review",
-    "hash": "7b510aa7a209fcb6b0854454763c74f2611ade0ae36b68c03c9d9c364413e3ea",
+    "hash": "b3b4cc3e10ac34c58bfa7f0bbe42722d8c53d0377b0086fd83adcbf173aff05a",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -322,11 +322,11 @@
       "ca-conditional-eta"
     ],
     "health": "changed_pending_review",
-    "hash": "fedade77a982ea9196f3d944b396f0b80281fc4c61c8a6cef38de584c7e7c1b8",
+    "hash": "cdb48cb60c45e23a87ec2fabf457052397d129f340ed06a3a96fb94284918cc0",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 00:35:48 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastModified": "Fri, 01 Jan 2027 01:29:20 GMT",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -338,7 +338,7 @@
     "hash": null,
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": null,
     "nextEligibleAt": null,
     "extraction": "not_extracted"
@@ -352,7 +352,7 @@
     "hash": null,
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": null,
     "nextEligibleAt": null,
     "extraction": "not_extracted"
@@ -362,11 +362,11 @@
       "lc"
     ],
     "health": "changed_pending_review",
-    "hash": "773f870639169c572423423b53aeff084ff67a96282b6d7a8aae8b97731d609d",
+    "hash": "9053fc6c81497fb3a75dda6ca9da98f2f8334ffb9a55700dc8f9e4ffee8c345a",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -376,11 +376,11 @@
       "update-lc-faq"
     ],
     "health": "changed_pending_review",
-    "hash": "5759422b122634a8a666c34faca408fe5522d3ad26d6caf987919f8a8b806472",
+    "hash": "e9674c9c53bc033c731e4019f98938b6ea6a56d3de77aaff7aa919f7f52edf67",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -389,11 +389,11 @@
       "nr"
     ],
     "health": "changed_pending_review",
-    "hash": "7fa309a503a40f3ea9beb9dac695d7cec8a57f1ccd3e0a4e336c4037bda013c2",
+    "hash": "ee8f804836ac9d82903f161acf1912b3ae40070c5ec3da5ca7b01e734a665cdf",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -415,11 +415,11 @@
       "lc-uk"
     ],
     "health": "changed_pending_review",
-    "hash": "5d8605270ed8e330c353d68418e4abb19eeb79392b0ef8824d4d925a758d871d",
-    "etag": "W/\"166f8b4fa58caa688ed84972eb374b97\"",
+    "hash": "e3b19d5fb93e433264703c79650affa8aed1eab538645ab097ef76efd05e2f5c",
+    "etag": "W/\"7db4457327e0352e02fefe9f98b7de59\"",
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -428,11 +428,11 @@
       "comparison-eg-current"
     ],
     "health": "changed_pending_review",
-    "hash": "1d0bc236fed640a07418835835b6afddf7866617983c67a4841db2a2bd3abe02",
+    "hash": "656c0458069fa43eed3ce4bebb70d634dc12739df8ac0e46156fee0f7a723d17",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -441,11 +441,11 @@
       "uk-visits"
     ],
     "health": "changed_pending_review",
-    "hash": "a02e6172948ea70c5da5e2f0ac2c93888fb0aa0de1444444326e22f51ef8fea8",
-    "etag": "W/\"aae1e900ecb0c10c863173ba230c0b6e\"",
+    "hash": "e88cf399f85d60b10d02f57c0e743f422505399a96e0a520c31c88a9f84fa95a",
+    "etag": "W/\"7b17054170ad5b9223e7ad7a40481b12\"",
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -457,8 +457,8 @@
     "hash": "df89de95e70277f7e34e3e53ca54fe417edfa51b4c85ed6eb3a4da4826b1afd2",
     "etag": "\"0x8DF1AB711D7874C\"",
     "lastModified": "Fri, 25 Sep 2026 03:42:49 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -470,8 +470,8 @@
     "hash": "6927b78db5000630a0b4f47bd3de75de3af177abb242b760ff4eabbd8c85196e",
     "etag": "\"0x8DF1AB7B70B184F\"",
     "lastModified": "Fri, 25 Sep 2026 03:47:26 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -480,11 +480,11 @@
       "tr"
     ],
     "health": "changed_pending_review",
-    "hash": "c758284b4c18bbb390181f222fa637aa72a002e84e0f57c9d9270fad354b81fa",
+    "hash": "61d0256f2b773c25cafd9a0717961fdcd303e17da2ddddccd6a1bacab67f1d48",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -506,11 +506,11 @@
       "skn-reform"
     ],
     "health": "changed_pending_review",
-    "hash": "d272fc16cb50b1feccd18f4ae369fb9beee024c40f93b973cb1cd8074b8e5037",
+    "hash": "d9b16ea2311b245e9d77cea8309ea8a91833356b35dc1576e98eb1f52c3a9f86",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -535,8 +535,8 @@
     "hash": "64dfc64a8453c0e12924e3be3dc609b71dd0ff252c05a918959d6e7e95f283c5",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -546,11 +546,11 @@
       "update-ag-property"
     ],
     "health": "changed_pending_review",
-    "hash": "a521b605373bba5d609a2f1fe08162959ef191e79d048474341a3291975671b5",
+    "hash": "d56b2812cce214337d0b53087bfe851656f8b2f7b9d1a80cbde871561e4aa43c",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -559,11 +559,11 @@
       "official-skn-agents"
     ],
     "health": "changed_pending_review",
-    "hash": "ff89b5cb18a0d319d90da04d787960c778cfa17655ab36f618c5a5f003c64f24",
+    "hash": "141524b971a72a1fc226c7912b569ec689f2bbe258e2d4551f8f569fee95398d",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -572,11 +572,11 @@
       "official-skn-passport"
     ],
     "health": "changed_pending_review",
-    "hash": "629d0c4219ceb56f67f053e159b4fcabbd4ae023350ea0d49cbe8f00b2450c6f",
+    "hash": "6938045e816b280017315095dc3c30efc301f20aa95cee1ed9f0f014a2bcf837",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -585,11 +585,11 @@
       "comparison-vu-distinct-formd25"
     ],
     "health": "changed_pending_review",
-    "hash": "5f8dfbb1467c7758691b026d32c7b6fff5db818fbd2b10c1368735f572790059",
+    "hash": "50643ebfb0204099383405ce1755744ab5b0c571e51a1a8c55dfef7cd5a6cd4a",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 03:28:43 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastModified": "Fri, 01 Jan 2027 03:30:16 GMT",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -598,11 +598,11 @@
       "official-dm-agents"
     ],
     "health": "changed_pending_review",
-    "hash": "436c89747095978ff1ddfc739c7df74236ddd20b7d0a5967cf262416036243c5",
+    "hash": "6d860f57f2a8e507cda7c97cc4cd9482613bcd84ac87732d1c13c1687ca53ed1",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -614,7 +614,7 @@
     "hash": null,
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": null,
     "nextEligibleAt": null,
     "extraction": "not_extracted"
@@ -624,11 +624,11 @@
       "update-tr-enforcement"
     ],
     "health": "changed_pending_review",
-    "hash": "01e16b0052efa33afc9b5ba19083054f1be961f4eaa84c79d4890bb435d9afdc",
+    "hash": "7a967420eb4920b9bb390e82e5e035d4a0bc468d9b55eb9c9fc37c7e028bd24d",
     "etag": null,
-    "lastModified": "Thu, 31 Dec 2026 03:29:34 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastModified": "Fri, 01 Jan 2027 03:31:06 GMT",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -637,11 +637,11 @@
       "alternative-st-reporting"
     ],
     "health": "changed_pending_review",
-    "hash": "4c12f60a1059549557bfc8b76a280649f62525c6b58e0e3a72e9307b166aba74",
+    "hash": "bfd6909d1f5094f56ef0fc0ab0ea45c17d848f81f223f934f8babc6be42c4329",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -650,11 +650,11 @@
       "official-gd-agents"
     ],
     "health": "changed_pending_review",
-    "hash": "b777b79be839aa2e01c9515df7508e2580ac6d632485ddc47b44131de4c433d2",
+    "hash": "46961fe1578e45a8573e8750310fb06718a100675acf60195a44aaaa00cc61ab",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -666,8 +666,8 @@
     "hash": "1a5b66469d74ca2ea86886dfb005593a9d6ed193ca302ab3bed1497344a49699",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -676,11 +676,11 @@
       "ag-passport-renewal"
     ],
     "health": "changed_pending_review",
-    "hash": "2d7293cc219b2d8b7e427aff23f8d3ac83b17cc36d02e2c48d7e2537814f4eba",
+    "hash": "cf6a225acf9074733b74d921029426f42c2cbb95b44b30d5fb09cd34a6600f9e",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -689,11 +689,11 @@
       "ag-current-forms"
     ],
     "health": "changed_pending_review",
-    "hash": "e93eb63fb80be072cc438ec07dec7cd85a36df93061b657818a3e297d4fe4681",
+    "hash": "95a6d92f6871e166d72ee81e03eb3379d3e2442aeddd97fc31a793dec91a683d",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -702,11 +702,11 @@
       "lc-legislation-index"
     ],
     "health": "changed_pending_review",
-    "hash": "bb9ff4897373ecdb65f2b7a643eed6b87aa609d2840929fb130ae34b6c7449f7",
+    "hash": "707640e5df32d8c11b1eac00b5699877d5d71300aa665f104908e3eb8d85a971",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -718,7 +718,7 @@
     "hash": null,
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": null,
     "nextEligibleAt": null,
     "extraction": "not_extracted"
@@ -731,7 +731,7 @@
     "hash": null,
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": null,
     "nextEligibleAt": null,
     "extraction": "not_extracted"
@@ -744,8 +744,8 @@
     "hash": "e4a9290694fd78a8ccfae6cb42729016aade4505a664001f5c2d2a037de82ecc",
     "etag": null,
     "lastModified": "Tue, 23 May 2023 18:06:45 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -754,11 +754,11 @@
       "lc-renewal-taipei"
     ],
     "health": "changed_pending_review",
-    "hash": "d85183a059a67e60953cc7f7ce6d7629cde5be0629be5968218560646e9e84d8",
-    "etag": "W/\"ecf3f9255ffefb57750d0381142c27da\"",
+    "hash": "1b635a9a11f8cdfe7dac1344bba6ff7928decee0955037c829cd3bc47f63024f",
+    "etag": "W/\"58aa560ffac285d616eebd959d1643b6\"",
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -770,8 +770,8 @@
     "hash": "d23270bedc0258ff04f7dc8b734582af92e00b90cf50bd12b55136a42b321703",
     "etag": "W/\"330b0-e7ee5c5adc426cb5\"",
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -780,11 +780,11 @@
       "statistics:H2"
     ],
     "health": "changed_pending_review",
-    "hash": "869bcf5f4caebf1b5c7710666f95b2c46e574a31caf2b66450900dc636d17b2f",
+    "hash": "f8cbcfec3bbca951eb2f8f59270b196f430538d50500f40f587a00602cf73d03",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -792,12 +792,12 @@
     "sourceIds": [
       "statistics:V1"
     ],
-    "health": "unavailable",
-    "hash": "71c2387e5ca92577e50ff2730f6fefae521ba26f9c06033b990389f3c5196cfe",
+    "health": "changed_pending_review",
+    "hash": "b382e86f1a0336186948cc500e8fa6944378dd3a7962d8d1902b5da64a681916",
     "etag": "\"33312ef12fda2be963f71887c4b4f92d\"",
     "lastModified": "Sun, 27 Dec 2026 03:19:11 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-30T03:28:31.306Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -805,13 +805,13 @@
     "sourceIds": [
       "statistics:NM1"
     ],
-    "health": "available",
+    "health": "unavailable",
     "hash": "cdba5022053c2ff5f29e558983e65fb2cd840bb60ec7f021f049657e622a12a9",
     "etag": null,
     "lastModified": "Mon, 24 Jul 2023 07:00:03 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
-    "nextEligibleAt": null,
+    "nextEligibleAt": "2027-01-01T03:30:36.714Z",
     "extraction": "manual_pdf_review_required"
   },
   "https://imagrenada.gd/reports-statistics/": {
@@ -819,11 +819,11 @@
       "statistics:report-archive"
     ],
     "health": "changed_pending_review",
-    "hash": "7b5e7a7a95972b77de3beec5d327d58e7bf568384694609ff4c1135f26074ef4",
+    "hash": "66b6866a57bad8e1695c52049d35d59e1cf0eb8c8898235b0eecb790ebc48654",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -835,9 +835,9 @@
     "hash": "801428f04ddd4e87273463bd99d18ab0f4af333a3bddda9282afbb6a450d36ce",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": "2026-12-30T03:28:31.306Z",
-    "nextEligibleAt": "2026-12-31T03:29:09.784Z",
+    "nextEligibleAt": "2027-01-01T03:30:36.714Z",
     "extraction": "manual_pdf_review_required"
   },
   "https://imagrenada.gd/wp-content/uploads/2025/01/IMA-Q4-Statistic-Report.pdf": {
@@ -848,8 +848,8 @@
     "hash": "862adf3fd685c4f9bdb58a4adea1fd8352655189f7637713769c397a3cf943fc",
     "etag": "\"678eaaef-1830d\"",
     "lastModified": "Mon, 20 Jan 2025 19:58:39 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -861,7 +861,7 @@
     "hash": null,
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": null,
     "nextEligibleAt": null,
     "extraction": "not_extracted"
@@ -874,8 +874,8 @@
     "hash": "9d98a27927fb81a434967765090c71a79018ce542ffdeb7bc6e04c959bd4eca7",
     "etag": "\"69862305-8730a\"",
     "lastModified": "Fri, 06 Feb 2026 17:21:09 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -887,8 +887,8 @@
     "hash": "0a1f06bada85fb051af23569411aaf3d4cffb826731e9ca5d50be344b6d97548",
     "etag": "\"6a1f306f-8e1b0\"",
     "lastModified": "Tue, 02 Jun 2026 19:35:11 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -900,7 +900,7 @@
     "hash": "0dd1a18f0498080d88a621131b3fc86a90ca3e21625c05c8423f4d35743730ed",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": "2026-12-13T03:34:31.282Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
@@ -913,7 +913,7 @@
     "hash": "2d1b491e720539461c5631edbebff4ab54e5a52724163ac08c2babcbf918fd71",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": "2026-12-13T03:34:31.282Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
@@ -926,8 +926,8 @@
     "hash": "6ac7f25083caad5e8235eced447d473ef5d3c7e31e28315a206ab2a0545ee4b9",
     "etag": "\"f08037a0e35e4766248ea7b04e67b557\"",
     "lastModified": "Wed, 03 Apr 2024 09:30:03 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -936,11 +936,11 @@
       "statistics:T1"
     ],
     "health": "changed_pending_review",
-    "hash": "769e4454fcae53224930f8c2392a16577e02e759a075b33b0758521c0ab209c9",
+    "hash": "a150ffa9f28facb57fdbb9ae84cced455f5fb6194f5bb08f96ac66cfb523756c",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -949,11 +949,11 @@
       "statistics:report-archive"
     ],
     "health": "changed_pending_review",
-    "hash": "ec6f35c763601463e8d1bfafbb6372a24f0a28b329beaf6e981efe8b83d8b8bf",
+    "hash": "29bcff841fb203eb52e175fa8c9f74ba87bb01ccb30f92232a8253e081d8d3ed",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -965,7 +965,7 @@
     "hash": null,
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": null,
     "nextEligibleAt": null,
     "extraction": "not_extracted"
@@ -978,7 +978,7 @@
     "hash": "c098a7deb3d1e405aad32139696f8186a99ddec73c5a7686146ab4d0b4585e13",
     "etag": "\"68ee933b-6b8c8\"",
     "lastModified": "Tue, 14 Oct 2025 18:15:23 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
     "lastSuccessfulRetrieval": "2026-12-15T03:33:49.423Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
@@ -988,11 +988,11 @@
       "statistics:H7"
     ],
     "health": "changed_pending_review",
-    "hash": "1a9e0425a1b3eb9c51a062772ab5a725a492c6344fc65eec2def85794977b9ec",
+    "hash": "76bef4ada3dfe1db44ac97891a70ebff02751c9bb22a72a74d21129b7495e1f1",
     "etag": null,
     "lastModified": "Fri, 25 Dec 2026 03:29:16 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -1004,8 +1004,8 @@
     "hash": "a23336379896d61bb8e71529b7348955932c832917ce7315af92ad544c116059",
     "etag": null,
     "lastModified": "Sat, 26 Dec 2026 03:27:21 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -1017,8 +1017,8 @@
     "hash": "3f3e4495f593036a4c5368c3dbfc765641f0bf5cf1b4ebe9d0444ed6e22efc8a",
     "etag": "\"6a9715c4-9cb45c\"",
     "lastModified": "Tue, 01 Sep 2026 18:13:24 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -1030,8 +1030,8 @@
     "hash": "cddef36be28197af53dbb636f2c1a3e209d64985399205a51b2cbc63824ec92f",
     "etag": "\"664e140a-5cec7\"",
     "lastModified": "Wed, 22 May 2024 15:49:30 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -1043,8 +1043,8 @@
     "hash": "8539693ed67d6a6b7573df356524a931200f9a32a3acc3872532c596c218496f",
     "etag": "\"1aa62f663b52508fdefa7d11fb6cf0e1\"",
     "lastModified": "Fri, 27 Nov 2026 08:30:22 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -1056,8 +1056,8 @@
     "hash": "6fc1062f23b8f55a4bbc8939fc332694fc20947aa0b01f9318135f47fd89ed15",
     "etag": "\"9d5212d5f4ac98e4f9f085fa6ba12ffc\"",
     "lastModified": "Tue, 08 Dec 2026 11:35:53 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -1069,8 +1069,8 @@
     "hash": "7eeb4410e7bda8856844cdde609857cac129f5b5422bb8fc695ab934b8fbd3e9",
     "etag": "\"84829ca306ddd1:0\"",
     "lastModified": "Thu, 05 Nov 2026 14:20:20 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -1082,8 +1082,8 @@
     "hash": "4b3c708d6791f5f1a87a1eebd619070772a11a48492eb9eca3af959b9f3fc197",
     "etag": "\"6b0f1982-48e2e\"",
     "lastModified": "Tue, 01 Dec 2026 19:01:22 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -1095,8 +1095,8 @@
     "hash": "284ea9e83a6f428b31f0ca89f825fd940cf51d0ad038230e49a85e942e88700e",
     "etag": "\"3200669-95f07-62982215378ea\"",
     "lastModified": "Wed, 18 Dec 2024 02:25:41 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -1105,11 +1105,11 @@
       "eg-faq"
     ],
     "health": "changed_pending_review",
-    "hash": "2554fa44b0e39afd84460f8b177542f216b338212783dd8bcd3b7d4cb399a5cc",
+    "hash": "692fbb3b79500326086a9f3b9bd3e488a895e847e402564493f1c551af415575",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -1118,11 +1118,11 @@
       "transition-dm-statement"
     ],
     "health": "changed_pending_review",
-    "hash": "6a2687b30f3408263bde11706bba2dcd3d89a004a6b266a212669ad63c062d06",
+    "hash": "2ee250dea93c03d77e13fd044c16e385ed5079e382168a924b0d5a10036c80a6",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -1131,11 +1131,11 @@
       "eg"
     ],
     "health": "changed_pending_review",
-    "hash": "ddb0a183e6eebae3ff491b6ed6280d26b508d62c2add98b13d9effa852af236f",
+    "hash": "c004e72727f8f867a124a0f0be430d053919fc5c4dd52f076bee306f34395e25",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -1147,8 +1147,8 @@
     "hash": "0377d0c9b7542771d33dbfab51be3528297d56ad2b2d67e61a1e6b648d846fbc",
     "etag": null,
     "lastModified": "Mon, 11 Aug 2025 21:18:22 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -1160,8 +1160,8 @@
     "hash": "e10e4fed103c0193bd3ea848de0859c248f40a6cb9e60287c6cc94b9a9a706b5",
     "etag": "\"6aa2db28-14f859\"",
     "lastModified": "Thu, 10 Sep 2026 16:30:32 GMT",
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "manual_pdf_review_required"
   },
@@ -1170,11 +1170,11 @@
       "transition-dm-timetable"
     ],
     "health": "changed_pending_review",
-    "hash": "63a9b2f4b153017b4bdc1be01d552176175f843a5bb6d7b5411005054d5f3d7e",
+    "hash": "b466ae294d8e5482e97e0c0f1d53fe9af9e41be4527d70c2fe267191e5588457",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -1183,11 +1183,11 @@
       "ch-nauru-visa"
     ],
     "health": "changed_pending_review",
-    "hash": "3731a88e9b6cc4757b45fe51d19646c8b57e86cf7cc684e81b418079f112098b",
+    "hash": "756862e392317c64d2aa9f79c653c44ba732924d684ebc4af8b2f8d69a918794",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   },
@@ -1196,11 +1196,11 @@
       "transition-skn-timetable"
     ],
     "health": "changed_pending_review",
-    "hash": "5544e19c9c5d4e5385ddaea8339a4943a6361afa43e071fbd59d33eef5783ad2",
+    "hash": "da06c3e35fa293fdee014881e63dbc6389dc35ce51fed4ee86c06f439f308be4",
     "etag": null,
     "lastModified": null,
-    "lastAttempt": "2026-12-31T03:29:09.784Z",
-    "lastSuccessfulRetrieval": "2026-12-31T03:29:09.784Z",
+    "lastAttempt": "2027-01-01T03:30:36.714Z",
+    "lastSuccessfulRetrieval": "2027-01-01T03:30:36.714Z",
     "nextEligibleAt": null,
     "extraction": "retrieval_hash_only"
   }
